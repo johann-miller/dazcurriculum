@@ -1,3 +1,40 @@
-dummy: true # Dummy data. Not written yet.
+id: E21
 title: Balancing Toys
 bands: [elementary]
+minutes: 30
+
+objective: Balance a paper bird on a fingertip by changing where its weight is.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: penny, qty: 2 }
+  - { item: masking-tape, qty: 20 }
+  - { item: scissors, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: crayons, qty: 1 }
+
+steps:
+  - Fold the card in half. Draw half of the bird along the fold. The wing must reach in front of the beak.
+  - Cut it out and open it.
+  - Try to balance the beak on your finger.
+  - Tape one penny under the tip of each wing. Try again.
+  - Move the pennies near the tail. See what changes.
+bonus: Color the bird. Balance it on the end of a pencil.
+
+figure: An open paper bird seen from above. The wings curve forward so that their tips are in front of the beak, with a penny taped under each tip.
+
+results:
+  label: Does it balance?
+  columns: ["Yes or no"]
+  rows: [No pennies, Pennies at wing tips, Pennies near tail]
+
+questions:
+  - Where did the pennies work best?
+  - Why did they help?
+  - How does a person on a tightrope balance?
+
+notes: The wing tips must reach in front of the beak; this is the usual cause of failure. Count the pennies back in.
+answers: >-
+  Question 1: at the wing tips.
+  Question 2: they move the balance point (center of mass) forward to the beak.
+  Question 3: a long pole or outstretched arms help keep the center of mass over the rope.

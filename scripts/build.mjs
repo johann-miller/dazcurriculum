@@ -51,6 +51,7 @@ async function latex(dir, name) {
 async function build(a) {
 	const about = {
 		slug: a.slug,
+		id: a.id,
 		title: a.title,
 		subject: a.subject,
 		topic: topicName(a.topic),
@@ -88,12 +89,15 @@ async function build(a) {
 			time: `${a.minutes} minutes`,
 			objective: a.objective,
 			materials: a.materials.length ? a.materials : undefined,
+			allergens: a.allergens.length ? a.allergens : undefined,
 			steps: a.steps,
 			bonus: a.bonus,
 			figure,
 			results: a.results,
 			questions: a.questions.length ? a.questions.map((q) => q.ask) : undefined,
 			notes: a.notes,
+			prepare: a.prepare,
+			answers: a.answers,
 			pdf: `${a.slug}.pdf`
 		};
 	} finally {
@@ -125,5 +129,5 @@ await Promise.all(
 if (!process.exitCode)
 	writeFileSync(
 		join(dist, 'activities.json'),
-		JSON.stringify({ format: 2, materials, activities: built, schedule }, null, '\t') + '\n'
+		JSON.stringify({ format: 3, materials, activities: built, schedule }, null, '\t') + '\n'
 	);

@@ -1,3 +1,38 @@
-dummy: true # Dummy data. Not written yet.
+id: E22
 title: Sink or Float
 bands: [elementary]
+minutes: 30
+
+objective: Predict and test what sinks, then make a sinker float.
+
+materials:
+  - { item: tub, qty: 1 }
+  - { item: test-objects, qty: 1 }
+  - { item: modeling-clay, qty: 30 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Fill the tub half full of water.
+  - Pick 4 objects. Guess if each will sink or float.
+  - Test each one.
+  - Roll the clay into a ball. Test it.
+  - Shape the same clay so that it floats.
+
+results:
+  label: Sink or float?
+  columns: [My guess, What happened]
+  rows: [Object 1, Object 2, Object 3, Object 4, Clay ball, Clay boat]
+
+questions:
+  - Which guess was wrong?
+  - Do big things always sink?
+  - How did you make the clay float?
+
+notes: Dry spilled water at once. Dry the clay before storing it.
+prepare: >-
+  Make one set of 8 objects per kit: coin, cork, paper clip, plastic lid, crayon, eraser, small wood block and key.
+  The same sets are used in Density Column (middle school).
+answers: >-
+  Usually the cork, plastic lid and wood block float, and the coin, paper clip, eraser and key sink. Crayons vary by brand.
+  Question 2: no. A large wood block floats and a small coin sinks.
+  Question 3: a wide, hollow shape pushes aside more water, which holds up the same weight.

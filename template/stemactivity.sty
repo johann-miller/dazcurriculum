@@ -22,11 +22,11 @@
 \pagestyle{brand}
 
 % ---------- header ----------
-% \activityheader{Title}{Subject}{Levels}{Minutes}
+% \activityheader{ID}{Title}{Subject}{Levels}{Minutes}
 % One line; if the title is too long for that, the details move to the next, at the right.
-\newcommand{\activityheader}[4]{%
- {\noindent{\Large\bfseries #1}\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil
-  \hbox{\small #2 \textperiodcentered\ #3 \textperiodcentered\ #4 min}%
+\newcommand{\activityheader}[5]{%
+ {\noindent{\Large\bfseries #2}\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil
+  \hbox{\small #1 \textperiodcentered\ #3 \textperiodcentered\ #4 \textperiodcentered\ #5 min}%
   \parfillskip=0pt\hyphenpenalty=10000\emergencystretch=3em\par}%
  \vspace{4pt}\hrule height 0.8pt\vspace{12pt}%
  \noindent{\small Name\enspace\hrulefill\quad Date\enspace\rule{1.4in}{0.4pt}}\par}
@@ -43,7 +43,8 @@
 
 \newenvironment{objective}{\worksection{Objective}}{}
 \setlength{\multicolsep}{0pt}
-\newenvironment{materials}{\worksection{Materials}\begin{multicols}{3}}{\end{multicols}}
+\newenvironment{materials}{\worksection{Materials}\begin{multicols}{3}\raggedright\interlinepenalty=10000 }{\end{multicols}}
+\newcommand{\contains}[1]{\vspace{3pt}\noindent\textbf{Contains:} #1\par}
 \newenvironment{procedure}{\worksection{Procedure}}{}
 \newcommand{\procfig}{}
 \newenvironment{procedurefig}[1]{\renewcommand{\procfig}{#1}\worksection{Procedure}\noindent\begin{minipage}[t]{0.57\textwidth}}{\end{minipage}\hfill\begin{minipage}[t]{0.40\textwidth}\centering\procfig\end{minipage}\par}
@@ -57,6 +58,9 @@
  boxrule=0.5pt,arc=0pt,sharp corners,title={\bfseries Instructor notes},fonttitle=\small,
  before upper={\small},left=5pt,right=5pt,top=3pt,bottom=3pt,toptitle=1pt,bottomtitle=1pt,
  before skip=0pt,after skip=0pt}
+% Printed when an activity has a "prepare" section, which is only on the website.
+\newcommand{\preparenote}[1]{\textbf{Advance preparation required.} Instructions:
+ \href{https://\brandsite/activities/#1}{\brandsite/activities/#1}\par\vspace{3pt}}
 % Only for links, which look like the text around them. Without implicit=false,
 % it also changes lists, which adds a gap above the steps.
 \RequirePackage[implicit=false,hidelinks]{hyperref}

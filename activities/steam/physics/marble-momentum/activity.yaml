@@ -1,3 +1,36 @@
-dummy: true # Dummy data. Not written yet.
+id: H24
 title: Marble Momentum
 bands: [high]
+minutes: 30
+
+objective: Test whether momentum is conserved in collisions.
+
+materials:
+  - { item: marble, qty: 8 }
+  - { item: marble-large, qty: 1 }
+  - { item: ruler-grooved, qty: 2 }
+  - { item: masking-tape, qty: 20 }
+
+steps:
+  - Tape the rulers end to end on a level table to make one long groove.
+  - Set 5 small marbles touching in the middle of the groove.
+  - Roll 1 marble into the row. Record how many leave the other end.
+  - Reset the row. Roll in 2 marbles that are touching, then 3.
+  - Clear the groove. Roll the large marble into 1 small marble, then the small one into the large one.
+
+results:
+  label: Collision
+  columns: [Marbles that left, "Speed out: slower, same or faster"]
+  rows: [1 marble in, 2 marbles in, 3 marbles in, Large into small, Small into large]
+
+questions:
+  - { ask: "Why does 1 marble in give 1 marble out, and not 2 at half the speed?", lines: 2 }
+  - What happened to the speed when the large marble hit the small one? Use momentum to explain.
+  - Where is energy lost in these collisions?
+
+notes: The groove must be level, and the marbles in the row must touch. Count the marbles back in.
+answers: >-
+  Usually the number of marbles out matches the number in, slightly slower.
+  Question 1: two marbles at half the speed would conserve momentum, but would have only half the kinetic energy.
+  Question 2: the small marble leaves faster than the large one arrived, because it has less mass. In the last test the large marble moves slowly and the small one may bounce back.
+  Question 3: to sound, heat, and friction with the groove.

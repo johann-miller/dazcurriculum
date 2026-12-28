@@ -14,7 +14,10 @@ paper-clips:
   pack: { size: 100, name: [box, boxes] }
 ruler:
   name: Ruler
+  reusable: true
 scissors:
   name: Scissors
+  reusable: true
 timer:
   name: Timer or phone
+  reusable: true

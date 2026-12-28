@@ -1,3 +1,35 @@
-dummy: true # Dummy data. Not written yet.
+id: M22
 title: Inertia Tricks
 bands: [middle]
+minutes: 30
+
+objective: Use quick motions to show that objects at rest tend to stay at rest.
+
+materials:
+  - { item: index-card, qty: 1 }
+  - { item: cup-plastic, qty: 1 }
+  - { item: penny, qty: 10 }
+  - { item: paper, qty: 1 }
+
+steps:
+  - Put the card on the cup and a penny on the card. Flick the card sideways, fast.
+  - Set it up again. Pull the card away slowly.
+  - Put 9 pennies in the cup and set it on a sheet of paper. Pull the paper out fast and level, then try it slowly.
+  - Stack 8 pennies on the table. Slide another penny fast into the bottom one.
+bonus: Balance a penny on your raised elbow. Drop your arm and catch the penny with the same hand.
+
+results:
+  label: What happened?
+  columns: [Fast, Slow]
+  rows: [Penny on the card, Cup on the paper]
+
+questions:
+  - Why did the penny drop straight down when the card was flicked?
+  - What force moved the penny in the slow pull?
+  - How does a seat belt relate to this?
+
+notes: Slide coins along the table only, away from faces. Use a plastic cup, not glass.
+answers: >-
+  Question 1: the card moved away too quickly for friction to move the penny much, so the penny stayed in place and then fell.
+  Question 2: friction between the card and the penny.
+  Question 3: when a car stops, a person keeps moving forward; the belt provides the force that stops them.

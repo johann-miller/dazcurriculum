@@ -3,6 +3,7 @@
 #   name  what people see
 #   unit  what one is called, when the name alone isn't clear: [one, many]
 #   pack  how it's sold, if not singly: { size, name: [one, many] }
+#   reusable  true if it comes back afterward, such as scissors
 #   buy   a link to where to buy it (optional)
 
 paper:
@@ -14,7 +15,111 @@ paper-clips:
   pack: { size: 100, name: [box, boxes] }
 ruler:
   name: Ruler
+  reusable: true
 scissors:
   name: Scissors
+  reusable: true
 timer:
   name: Timer or phone
+  reusable: true
+aluminum-foil:
+  name: Aluminum foil, 30 cm piece
+balloon:
+  name: Balloon, 30 cm, non-latex
+bottle-cap-pop-up:
+  name: Pop-up bottle cap
+  reusable: true
+box-small:
+  name: Small cardboard box
+  reusable: true
+calculator:
+  name: Calculator
+  reusable: true
+cardboard-large:
+  name: Cardboard, 40 x 60 cm
+  reusable: true
+cardstock:
+  name: Cardstock
+  unit: [sheet, sheets]
+cd:
+  name: Old CD or DVD
+  reusable: true
+corn-syrup:
+  name: Corn syrup
+  unit: [mL, mL]
+crayons:
+  name: Crayons
+  unit: [box, boxes]
+  reusable: true
+cup-clear-small:
+  name: Clear plastic cup, small
+cup-paper:
+  name: Paper cup
+cup-plastic:
+  name: Plastic cup
+  reusable: true
+dish-soap:
+  name: Dish soap
+  unit: [mL, mL]
+dropper:
+  name: Dropper
+  reusable: true
+food-coloring:
+  name: Food coloring
+glue-dots:
+  name: Glue dots
+graph-paper:
+  name: Graph paper, 1 cm
+  unit: [sheet, sheets]
+index-card:
+  name: Index card
+marble:
+  name: Marble
+  reusable: true
+marble-large:
+  name: Large marble
+  reusable: true
+masking-tape:
+  name: Masking tape
+  unit: [cm, cm]
+modeling-clay:
+  name: Modeling clay
+  unit: [g, g]
+  reusable: true
+paper-towel:
+  name: Paper towel
+  unit: [sheet, sheets]
+pencil:
+  name: Pencil
+  reusable: true
+penny:
+  name: Penny
+  reusable: true
+rubber-band-large:
+  name: Large rubber band
+ruler-grooved:
+  name: Ruler with a groove
+  reusable: true
+safety-goggles:
+  name: Safety goggles
+  reusable: true
+spring-toy:
+  name: Long metal spring toy
+  reusable: true
+straw-jumbo:
+  name: Jumbo straw, at least 18 cm
+tape-measure:
+  name: Tape measure
+  reusable: true
+test-objects:
+  name: Set of 8 small test objects
+  reusable: true
+textbook:
+  name: Textbook
+  reusable: true
+toy-car:
+  name: Toy car
+  reusable: true
+tub:
+  name: Plastic tub
+  reusable: true

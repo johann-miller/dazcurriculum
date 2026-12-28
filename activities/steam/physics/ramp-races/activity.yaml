@@ -1,3 +1,36 @@
-dummy: true # Dummy data. Not written yet.
+id: E20
 title: Ramp Races
 bands: [elementary]
+minutes: 30
+
+objective: Find out how the height of a ramp changes how far a car rolls.
+
+materials:
+  - { item: toy-car, qty: 1 }
+  - { item: cardboard-large, qty: 1 }
+  - { item: textbook, qty: 3 }
+  - { item: tape-measure, qty: 1 }
+  - { item: masking-tape, qty: 20 }
+
+steps:
+  - Put one end of the cardboard on 1 book to make a ramp. Tape the low end to the floor.
+  - Hold the car at the top and let it go. Do not push it.
+  - Measure how far it rolls past the end of the ramp.
+  - Do it 2 more times.
+  - Try again with 2 books, then with 3 books.
+
+results:
+  label: Distance (cm)
+  columns: [Roll 1, Roll 2, Roll 3]
+  rows: [1 book, 2 books, 3 books]
+
+questions:
+  - Which ramp sent the car farthest?
+  - Why is it fair to let go and not push?
+  - What might happen on carpet?
+
+notes: Use books of similar thickness and a smooth floor with 3 m of space.
+answers: >-
+  Question 1: usually the highest ramp, because the car starts higher and is moving faster at the bottom.
+  Question 2: a push would be different each time, so the height would not be the only change.
+  Question 3: the car stops sooner, because carpet has more friction.

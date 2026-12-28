@@ -7,11 +7,16 @@ import { unsupported } from './latex.mjs';
 export const BANDS = { elementary: 'Elementary', middle: 'Middle', high: 'High school' };
 const PROGRAMS = ['academic', 'summer'];
 const MAX_MINUTES = 30;
+const ID = /^[EMH]\d{2,}$/;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const REQUIRED = ['title', 'bands', 'minutes', 'objective', 'steps'];
+const REQUIRED = ['id', 'title', 'bands', 'minutes', 'objective', 'steps'];
 /** A dummy only holds a place: no PDF, and the website says it's in progress. */
-const DUMMY_REQUIRED = ['title', 'bands'];
-const OPTIONAL = ['dummy', 'materials', 'bonus', 'figure', 'results', 'questions', 'notes'];
+const DUMMY_REQUIRED = ['id', 'title', 'bands'];
+const OPTIONAL = [
+	'dummy', 'materials', 'allergens', 'bonus', 'figure', 'results', 'questions', 'notes', 'prepare', 'answers'
+];
+/** What an activity may contain, if it says so. Peanuts, tree nuts, eggs and the like aren't used at all. */
+const ALLERGENS = ['milk', 'soy', 'wheat'];
 
 const isObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
@@ -25,10 +30,11 @@ const folders = (dir) =>
 				.sort()
 		: [];
 
-/** "Paper (1 sheet)", "Paper clips (3)", "Scissors" */
-export const label = (material, qty) => {
-	if (material.unit) return `${material.name} (${qty} ${material.unit[qty === 1 ? 0 : 1]})`;
-	return qty === 1 ? material.name : `${material.name} (${qty})`;
+/** "Paper (1 sheet)", "Paper clips (3)", "Scissors", "Fan (shared)" */
+export const label = ({ name, unit }, qty, shared = false) => {
+	const amount = unit ? `${qty} ${unit[qty === 1 ? 0 : 1]}` : qty === 1 ? '' : String(qty);
+	const details = [amount, shared ? 'shared' : ''].filter(Boolean).join(', ');
+	return details ? `${name} (${details})` : name;
 };
 
 export function load(root) {
@@ -61,7 +67,8 @@ export function load(root) {
 			continue;
 		}
 		for (const key of Object.keys(m))
-			if (!['name', 'unit', 'pack', 'buy'].includes(key)) bad(`"${key}" isn't a known field`);
+			if (!['name', 'unit', 'pack', 'buy', 'reusable'].includes(key)) bad(`"${key}" isn't a known field`);
+		if (m.reusable !== undefined && typeof m.reusable !== 'boolean') bad('reusable must be true or false');
 		if (m.unit !== undefined && !isPair(m.unit)) {
 			bad('unit must look like [sheet, sheets]');
 			delete m.unit;
@@ -96,6 +103,7 @@ export function load(root) {
 			if (!a) continue;
 			if (!SLUG.test(slug)) bad('name the folder with lowercase letters, numbers and dashes');
 			if (a.dummy !== undefined && a.dummy !== true) bad('remove "dummy" once this is real');
+			if (a.id != null && !ID.test(a.id)) bad(`id must look like E20, M05 or H14`);
 			for (const key of a.dummy ? DUMMY_REQUIRED : REQUIRED) if (a[key] == null) bad(`"${key}" is missing`);
 			for (const key of Object.keys(a))
 				if (![...REQUIRED, ...OPTIONAL].includes(key)) bad(`"${key}" isn't a known field`);
@@ -106,7 +114,7 @@ export function load(root) {
 				const odd = unsupported(value);
 				if (odd.length) bad(`${name} has characters the PDF can't print: ${odd.join(' ')}`);
 			};
-			for (const key of ['title', 'objective', 'bonus', 'figure', 'notes'])
+			for (const key of ['title', 'objective', 'bonus', 'figure', 'notes', 'prepare', 'answers'])
 				text(a[key], key);
 			const list = (key) => {
 				if (a[key] == null) return [];
@@ -125,18 +133,30 @@ export function load(root) {
 				const { label, columns, rows, ...rest } = isObject(a.results) ? a.results : {};
 				for (const key of Object.keys(rest)) bad(`results: "${key}" isn't a known field`);
 				text(label, 'results label');
+				const cell = (t, name) => text(typeof t === 'number' ? String(t) : (t ?? ''), name);
 				const size = (list, name, most) => {
 					if (!Array.isArray(list) || !list.length || list.length > most)
 						return bad(`results needs ${name}: a list of 1 to ${most}`);
-					list.forEach((t, i) => text(typeof t === 'number' ? String(t) : (t ?? ''), `results ${name} ${i + 1}`));
+					list.forEach((t, i) => cell(t, `results ${name} ${i + 1}`));
 				};
 				size(columns, 'columns', 6);
-				size(rows, 'rows', 10);
+				// A row is its label, or [label, value, …] with some boxes already filled in.
+				const table = Array.isArray(rows) ? rows.map((r) => (Array.isArray(r) ? r : [r])) : rows;
+				size(Array.isArray(table) ? table.map((r) => r[0]) : table, 'rows', 10);
+				if (Array.isArray(table) && Array.isArray(columns))
+					table.forEach((r, i) => {
+						if (r.length > columns.length + 1) bad(`results row ${i + 1} has more values than columns`);
+						r.slice(1).forEach((v) => v != null && cell(v, `results row ${i + 1}`));
+					});
+				if (isObject(a.results)) a.results = { ...a.results, rows: table };
 			}
 			const bands = list('bands');
 			for (const b of bands)
 				if (!Object.hasOwn(BANDS, b))
 					bad(`"${b}" isn't a band; use ${Object.keys(BANDS).join(', ')}`);
+			const allergens = list('allergens');
+			for (const x of allergens)
+				if (!ALLERGENS.includes(x)) bad(`allergens can only be ${ALLERGENS.join(', ')}; "${x}" isn't used in activities`);
 			if (a.minutes != null && !(isCount(a.minutes) && a.minutes <= MAX_MINUTES))
 				bad(`minutes must be a whole number, at most ${MAX_MINUTES}`);
 
@@ -148,7 +168,7 @@ export function load(root) {
 					return [];
 				}
 				for (const key of Object.keys(m))
-					if (!['item', 'qty', 'reusable'].includes(key))
+					if (!['item', 'qty', 'reusable', 'shared'].includes(key))
 						bad(`${name}: "${key}" isn't a known field`);
 				if (!Object.hasOwn(materials, m.item)) {
 					bad(`"${m.item}" isn't in materials.yaml; add it there first`);
@@ -162,13 +182,17 @@ export function load(root) {
 				}
 				if (m.reusable !== undefined && typeof m.reusable !== 'boolean')
 					bad(`${name}: reusable must be true or false`);
+				if (m.shared !== undefined && typeof m.shared !== 'boolean')
+					bad(`${name}: shared must be true or false`);
+				const shared = m.shared === true;
 				text(materials[m.item].name, `the name of "${m.item}"`);
 				return [
 					{
 						item: m.item,
 						qty: m.qty,
-						reusable: m.reusable === true,
-						label: label(materials[m.item], m.qty)
+						reusable: m.reusable ?? materials[m.item].reusable ?? false,
+						shared,
+						label: label(materials[m.item], m.qty, shared)
 					}
 				];
 			});
@@ -181,11 +205,17 @@ export function load(root) {
 			if (!a.figure && pictures.length)
 				bad(`describe ${pictures[0]} for people who can't see it, in "figure"`);
 
-			activities.push({ ...a, slug, subject, topic, dir, bands, questions, materials: kit, picture: pictures[0] });
+			activities.push({ ...a, slug, subject, topic, dir, bands, questions, allergens, materials: kit, picture: pictures[0] });
 		}
 	}
 
-	// One page address each.
+	// One ID and one page address each.
+	const byId = new Map();
+	for (const a of activities) {
+		if (a.id == null) continue;
+		if (byId.has(a.id)) errors.push(`${a.slug}: the id ${a.id} is already used by ${byId.get(a.id)}`);
+		else byId.set(a.id, a.slug);
+	}
 	const bySlug = new Map();
 	for (const a of activities) {
 		const other = bySlug.get(a.slug);

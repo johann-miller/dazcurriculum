@@ -1,3 +1,42 @@
-dummy: true # Dummy data. Not written yet.
+id: H21
 title: Projectile Landing Spot
 bands: [high]
+minutes: 30
+
+objective: Predict where a marble will land before letting it fall.
+
+materials:
+  - { item: marble, qty: 1 }
+  - { item: ruler-grooved, qty: 1 }
+  - { item: textbook, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: calculator, qty: 1 }
+  - { item: aluminum-foil, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+
+steps:
+  - Tape the ruler as a ramp from the book to the table, with its low end 1 m from the edge.
+  - Release the marble from the top. Time it over the 1 m of table and catch it at the edge. Repeat 3 times.
+  - "Calculate v = 1 m / average time. Measure the table height h."
+  - "Calculate t = square root of (2h / 9.8). Then multiply: d = v × t."
+  - Tape the foil to the floor, centered at distance d from the edge. Release the marble once and find the dent.
+
+figure: A side view of a marble leaving a table of height h at speed v and landing on the floor at distance d.
+
+results:
+  label: Quantity
+  columns: [Value]
+  rows: [Speed v (m/s), Table height h (m), Fall time t (s), Predicted distance d (m), Actual distance (m)]
+
+questions:
+  - Did the sideways speed affect the fall time? Explain.
+  - What was the percent error?
+  - Name one source of error that would make every prediction too long.
+
+notes: Release from the same point every time. Do not test the fall before predicting. Keep the marble out of walkways.
+answers: >-
+  For a table 0.75 m high, t = 0.39 s.
+  Question 1: no. The vertical motion does not depend on the horizontal motion.
+  Question 2: 100 × (difference between predicted and actual) / actual.
+  Question 3: the marble slows down on the table, so its speed at the edge is less than its average speed.

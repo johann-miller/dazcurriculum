@@ -1,3 +1,4 @@
 dummy: true # Dummy data. Not written yet.
+id: M41
 title: Blind Spot Test
 bands: [middle]

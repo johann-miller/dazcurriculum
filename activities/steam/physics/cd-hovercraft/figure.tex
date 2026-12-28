@@ -1,0 +1,14 @@
+% cd-hovercraft
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \draw (0,2.9) circle (1.7);
+ \draw (-0.35,0.35) rectangle (0.35,1.22);
+ \draw (-3,0.15) rectangle (3,0.35);
+ \draw (-4,-0.3)--(4,-0.3);
+ \draw[-{Stealth[length=4pt]}] (0,2.6)--(0,0.6);
+ \draw[-{Stealth[length=4pt]}] (0.4,-0.08)--(3.7,-0.08);
+ \draw[-{Stealth[length=4pt]}] (-0.4,-0.08)--(-3.7,-0.08);
+ \node at (0,3.4) {balloon};
+ \draw[line width=0.3pt] (0.35,0.9)--(1.7,1.1); \node[anchor=west] at (1.7,1.1) {bottle cap};
+ \draw[line width=0.3pt] (-2.2,0.35)--(-2.4,1.0); \node[anchor=south] at (-2.4,1.0) {CD};
+ \node[anchor=north] at (0,-0.35) {air flows out under the CD};
+\end{tikzpicture}

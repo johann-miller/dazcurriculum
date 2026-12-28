@@ -1,3 +1,41 @@
-dummy: true # Dummy data. Not written yet.
+id: M21
 title: CD Hovercraft
 bands: [middle]
+minutes: 30
+
+objective: Reduce friction with a cushion of air and measure the effect.
+
+materials:
+  - { item: cd, qty: 1 }
+  - { item: bottle-cap-pop-up, qty: 1 }
+  - { item: glue-dots, qty: 6 }
+  - { item: balloon, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+
+steps:
+  - Stick the bottle cap over the hole of the CD with glue dots. Leave no gaps.
+  - Push the CD gently across a smooth table. Measure how far it goes.
+  - Close the cap. Inflate the balloon, twist its neck and stretch it over the cap.
+  - Set it down, untwist the balloon and open the cap. Give the same push. Measure again.
+  - Repeat both tests on two other surfaces.
+
+figure: A side view of the hovercraft. A balloon sits on a bottle cap in the center of a CD, and air flows down through the hole and out under the edges.
+
+results:
+  label: Distance (cm)
+  columns: [No air, With air]
+  rows: [Smooth table, "Surface 2:", "Surface 3:"]
+
+questions:
+  - What separates the CD from the table?
+  - Which surface worked worst, and why?
+  - Where is low friction useful, and where is it dangerous?
+
+notes: If the CD does not glide, air is leaking around the cap. Keep the push the same each time.
+prepare: >-
+  Collect old discs and pop-up caps (from sports drink or dish soap bottles). Wash the caps and check that air passes through them.
+  For a better seal, staff can attach the caps with low-temperature hot glue; the bases can then be reused.
+answers: >-
+  Question 1: a thin layer of moving air.
+  Question 2: usually a rough or soft surface such as carpet, because the air escapes and the CD touches the surface.
+  Question 3: examples are air hockey and machine parts; ice on a road is dangerous.

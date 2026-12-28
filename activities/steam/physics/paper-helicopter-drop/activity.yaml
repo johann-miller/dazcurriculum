@@ -1,5 +1,6 @@
+id: M50
 title: Paper Helicopter Drop
-bands: [middle, high]
+bands: [middle]
 minutes: 30
 
 objective: Investigate how wing length affects the time it takes a paper helicopter to fall.

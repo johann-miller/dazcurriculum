@@ -1,3 +1,39 @@
-dummy: true # Dummy data. Not written yet.
+id: H22
 title: Rubber Band Energy
 bands: [high]
+minutes: 30
+
+objective: Find how the energy stored in a rubber band depends on its stretch.
+
+materials:
+  - { item: rubber-band-large, qty: 1 }
+  - { item: box-small, qty: 1 }
+  - { item: penny, qty: 50 }
+  - { item: ruler, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+  - { item: graph-paper, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Put on goggles. Loop the rubber band around 2 legs of a heavy chair, near the floor.
+  - Put the pennies in the box and tape it shut. Set it against the band and mark this start line with tape.
+  - Push the box back 2 cm against the band and release it. Measure how far it slides from the start line. Do this 3 times.
+  - Repeat at 4, 6 and 8 cm.
+  - Graph the average distance against the stretch, then against the stretch squared.
+
+results:
+  label: Slide (cm)
+  columns: [Trial 1, Trial 2, Trial 3, Average]
+  rows: [2 cm, 4 cm, 6 cm, 8 cm]
+
+questions:
+  - Which graph is closer to a straight line?
+  - Why can the slide distance be used to measure energy?
+  - Rubber does not follow Hooke's law exactly. Where does your graph show this?
+
+notes: Goggles are required. Check the band for cracks. Someone sits on the chair to hold it still. Keep the slide path clear.
+answers: >-
+  Question 1: usually the graph against stretch squared, since the stored energy is about 1/2 k x squared.
+  Question 2: friction is nearly constant, so the work it does, force times distance, equals the energy released.
+  Question 3: where the points bend away from the straight line, usually at the smallest or largest stretch.

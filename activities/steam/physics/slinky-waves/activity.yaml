@@ -1,3 +1,37 @@
-dummy: true # Dummy data. Not written yet.
+id: H20
 title: Slinky Waves
 bands: [high]
+minutes: 30
+
+objective: Relate the frequency, wavelength and speed of a wave with standing waves.
+
+materials:
+  - { item: spring-toy, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: masking-tape, qty: 20 }
+  - { item: calculator, qty: 1 }
+
+steps:
+  - Mark two points on the floor 3 m apart with tape. Stretch the spring between them and keep the ends there.
+  - Send one sideways pulse. Time 3 round trips (18 m). Calculate the speed.
+  - Shake one end sideways, steadily, until one hump stands in place. Time 10 full shakes.
+  - Shake faster to make 2 humps, then 3. Time 10 shakes for each.
+  - "Calculate: frequency = 10 / time, and speed = wavelength × frequency."
+
+results:
+  label: Standing wave
+  columns: [Wavelength (m), Time for 10 shakes (s), Frequency (Hz), Speed (m/s)]
+  rows: [[1 hump, 6], [2 humps, 3], [3 humps, 2]]
+
+questions:
+  - What happens to the wavelength when the frequency doubles?
+  - Compare the three speeds with the speed of the single pulse.
+  - What could you change to make the wave travel faster?
+
+notes: Each group needs 4 m of clear floor. Do not let go of a stretched spring. If the pulse fades, time 1 or 2 round trips.
+answers: >-
+  Question 1: it is halved.
+  Question 2: all four should be about the same, because the speed depends on the spring and how far it is stretched, not on the frequency.
+  Question 3: stretch the spring farther.
+  One hump is half a wavelength, so 3 m of spring gives 6, 3 and 2 m.

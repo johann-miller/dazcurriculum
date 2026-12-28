@@ -27,11 +27,12 @@ Copy an existing `activity.yaml` into it and change what it says. New topics go
 in [`subjects.yaml`](subjects.yaml).
 
 **Dummy activities** (`dummy: true`) hold a place until they are written: they
-have a title and levels, no PDF, and show as "in progress". To write one, delete
+have an ID, a title and levels, no PDF, and show as "in progress". To write one, delete
 the `dummy` line and fill in the fields below.
 
 | Field | |
 |---|---|
+| `id` | A short code, printed on the sheet: E, M or H (elementary, middle, high school) and the next unused number, such as `E51`. It never changes, even if the title or level does, and is not reused |
 | `title`, `objective` | |
 | `bands` | Any of `elementary`, `middle`, `high` |
 | `minutes` | How long it takes: at most 30 |
@@ -39,16 +40,26 @@ the `dummy` line and fill in the fields below.
 | `materials` | Optional. What's in one kit (below) |
 | `results` | Optional. A table to fill in (below) |
 | `bonus`, `questions`, `notes` | Optional. `notes` are for instructors |
+| `prepare` | Optional. Work to do before the session. Only on the website; the sheet says it is there |
+| `answers` | Optional. Answers and expected results. Only on the website, never on the sheet |
+| `allergens` | Any of `milk`, `soy`, `wheat`, if a material contains it. Printed on the sheet |
 | `figure` | Optional. Describes the picture for people who can't see it |
 
 Put text in `"quotes"` if it has a colon followed by a space.
 
 **Materials.** Quantities are for **one kit**. Each `item` is a short name from
-[`materials.yaml`](materials.yaml); add it there if it's new. Mark things you
-get back, such as scissors, `reusable: true`.
+[`materials.yaml`](materials.yaml); add it there if it's new. Things that come
+back afterward, such as scissors, are marked `reusable: true` in that file and
+listed apart from what has to be bought. For something the whole room uses once,
+such as a fan, add `shared: true`: it isn't multiplied by the number of kits.
+
+**Rules for materials.** No peanuts, tree nuts, eggs, fish, shellfish or sesame.
+Food that is eaten may contain milk but no other common allergen. No activity
+that leaves waste needing special disposal or a large cleanup.
 
 **Results table.** `columns` and `rows` are lists of labels; `label` is what's
-measured, such as `Fall time (seconds)`. At most 6 columns and 10 rows.
+measured, such as `Fall time (seconds)`. At most 6 columns and 10 rows. To fill in
+boxes in advance, write the row as a list: `- [Dubhe, 123]`.
 
 **Question lines.** For more than one line to write on, use
 `- { ask: "Why?", lines: 3 }`.

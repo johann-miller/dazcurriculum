@@ -1,3 +1,4 @@
 dummy: true # Dummy data. Not written yet.
+id: H05
 title: Wind Turbine Blades
 bands: [high]

@@ -37,6 +37,8 @@ test('the real content has no mistakes', () => {
 
 test('says what is wrong', () => {
 	assert.match(edit('minutes: 30\n', ''), /"minutes" is missing/);
+	assert.match(edit('id: M', 'id: X'), /id must look like/);
+	assert.match(edit('id: M', 'id: M01 # '), /already used by/);
 	assert.match(edit('bonus:', 'bonsu:'), /"bonsu" isn't a known field/);
 	assert.match(edit('item: ruler', 'item: rulers'), /"rulers" isn't in materials.yaml/);
 	assert.match(edit('item: ruler', 'item: paper'), /"paper" is listed twice/);
@@ -51,6 +53,10 @@ test('says what is wrong', () => {
 	assert.match(edit('3 cm wide', '3 ㎝ wide'), /can't print: ㎝/);
 	assert.match(edit('steps:', 'steps: ['), /activity\.yaml/);
 	assert.match(edit('name: Ruler', 'name: Ruler\n  buy: http://x.test', 'materials.yaml'), /https/);
+	assert.match(edit('steps:', 'allergens: [peanuts]\nsteps:'), /"peanuts" isn't used/);
+	assert.match(edit('rows: [Long wings', 'rows: [[Long wings, 1, 2, 3, 4]'), /more values than columns/);
+	assert.match(edit('qty: 3 }', 'qty: 3, shared: 1 }'), /shared must be/);
+	assert.match(edit('reusable: true', 'reusable: 1', 'materials.yaml'), /reusable must be/);
 	assert.match(edit('size: 100', 'size: lots', 'materials.yaml'), /pack must look like/);
 });
 
@@ -91,6 +97,8 @@ test('labels', () => {
 	assert.equal(label(paper, 2), 'Paper (2 sheets)');
 	assert.equal(label({ name: 'Paper clips' }, 3), 'Paper clips (3)');
 	assert.equal(label({ name: 'Ruler' }, 1), 'Ruler');
+	assert.equal(label({ name: 'Fan' }, 1, true), 'Fan (shared)');
+	assert.equal(label({ name: 'Clips' }, 12, true), 'Clips (12, shared)');
 });
 
 test('text is only ever text in LaTeX', () => {
@@ -103,4 +111,30 @@ test('without a picture, the steps use the whole width', () => {
 	const a = load(fixture).activities.find((x) => x.picture);
 	assert.match(document(a, 'STEAM'), /\\begin\{procedurefig\}/);
 	assert.match(document({ ...a, picture: undefined }, 'STEAM'), /\\begin\{procedure\}/);
+});
+
+test('the sheet has filled-in boxes and allergens, and points to the website for preparation', () => {
+	const a = load(fixture).activities.find((x) => x.picture);
+	const sheet = document(
+		{
+			...a,
+			allergens: ['milk'],
+			prepare: 'Boil the water.',
+			answers: 'The long wings.',
+			results: { label: 'Star', columns: ['Distance', 'String'], rows: [['Dubhe', 123], ['Merak']] }
+		},
+		'STEAM'
+	);
+	assert.match(sheet, /Dubhe & 123 & {2}\\\\/);
+	assert.match(sheet, /\\activityheader\{M\d\d\}\{Paper Helicopter Drop\}/);
+	assert.match(sheet, /\\contains\{milk\}/);
+	assert.match(sheet, /\\preparenote\{paper-helicopter-drop\}/);
+	assert.doesNotMatch(sheet, /Boil the water|The long wings\./);
+	assert.doesNotMatch(document(a, 'STEAM'), /preparenote|contains/);
+});
+
+test('reusable comes from materials.yaml unless the activity says otherwise', () => {
+	const kit = load(fixture).activities.find((x) => x.picture).materials;
+	assert.equal(kit.find((m) => m.item === 'scissors').reusable, true);
+	assert.equal(kit.find((m) => m.item === 'paper').reusable, false);
 });

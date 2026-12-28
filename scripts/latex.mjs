@@ -42,7 +42,12 @@ const table = ({ label = '', columns, rows }) => {
 		'resultstable',
 		[
 			cells(label && bold(label), columns.map(bold)),
-			...rows.map((r) => cells(escape(String(r)), columns.map(() => '')))
+			...rows.map(([name, ...values]) =>
+				cells(
+					escape(String(name)),
+					columns.map((_, i) => escape(String(values[i] ?? '')))
+				)
+			)
 		].join('\n'),
 		`{${columns.length}}`
 	);
@@ -59,10 +64,11 @@ export function document(a, subjectName) {
 			? '\\input{figure.tex}'
 			: `\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics[width=\\linewidth,height=3in,keepaspectratio]{${a.picture}}}`;
 	const parts = [
-		`\\activityheader{${escape(a.title)}}{${escape(subjectName)}}{${bands}}{${a.minutes}}`,
+		`\\activityheader{${a.id}}{${escape(a.title)}}{${escape(subjectName)}}{${bands}}{${a.minutes}}`,
 		environment('objective', escape(a.objective)),
 		a.materials.length &&
 			environment('materials', environment('matlist', items(a.materials.map((m) => escape(m.label))))),
+		a.allergens?.length && `\\contains{${escape(a.allergens.join(', '))}}`,
 		a.picture
 			? environment('procedurefig', steps, `{${picture}}`)
 			: environment('procedure', steps),
@@ -80,7 +86,11 @@ export function document(a, subjectName) {
 					)
 				)
 			),
-		a.notes && `\\vfill\n${environment('teachernotes', escape(a.notes))}`
+		(a.notes || a.prepare) &&
+			`\\vfill\n${environment(
+				'teachernotes',
+				[a.prepare && `\\preparenote{${a.slug}}`, a.notes && escape(a.notes)].filter(Boolean).join('\n')
+			)}`
 	];
 	return `\\documentclass[11pt]{article}
 \\usepackage{stemactivity}

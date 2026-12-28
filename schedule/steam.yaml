@@ -19,7 +19,7 @@ academic:
   12: { elementary: day-and-night-globe, middle: why-we-have-seasons, high: exoplanet-transits }
   # Physics
   13: { elementary: balloon-rockets, middle: pendulum-swings, high: friction-on-a-ramp }
-  14: { elementary: ramp-races, middle: paper-helicopter-drop, high: paper-helicopter-drop }
+  14: { elementary: ramp-races, middle: paper-helicopter-drop, high: marble-momentum }
   15: { elementary: balancing-toys, middle: density-column, high: slinky-waves }
   16: { elementary: sink-or-float, middle: cd-hovercraft, high: projectile-landing-spot }
   17: { elementary: straw-pan-flutes, middle: inertia-tricks, high: rubber-band-energy }
@@ -44,6 +44,10 @@ academic:
   # Art and math
   32: { elementary: symmetry-prints, middle: tessellations, high: perspective-drawing }
   33: { elementary: toothpick-shapes, middle: hexaflexagons, high: fibonacci-spirals }
+  # Extra weeks, reached only when the school year is longer than 33 weeks
+  34: { elementary: tangram-animals, middle: mobius-strips, high: penrose-tiles }
+  35: { elementary: paper-chain-challenge, middle: balloon-car, high: origami-load-test }
+  36: { elementary: magnet-maze, middle: center-of-mass-challenge, high: inverse-square-starlight }
 
 summer:
   1: { elementary: cotton-ball-launcher, middle: paper-table, high: wind-turbine-blades }
@@ -55,4 +59,4 @@ summer:
   7: { elementary: blubber-glove, middle: balloon-lung-model, high: diffusion-through-a-bag }
   8: { elementary: color-mixing-spinners, middle: anamorphic-drawing, high: chaos-game-fractals }
 
-# Not scheduled, to swap in: one activity per topic and level. "npm run check" lists them.
+# Some activities are not scheduled and can be swapped in: "npm run check" lists them.
