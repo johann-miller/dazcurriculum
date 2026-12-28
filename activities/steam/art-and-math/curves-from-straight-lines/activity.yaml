@@ -1,0 +1,38 @@
+id: H49
+title: Curves From Straight Lines
+bands: [high]
+minutes: 30
+
+objective: Form curves from straight lines and identify the curve.
+
+materials:
+  - { item: paper, qty: 2 }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: colored-pencil, qty: 3 }
+
+steps:
+  - Draw a right angle with sides of 12 cm. Mark every 1 cm from 1 to 12.
+  - Join 1 on one side to 12 on the other, 2 to 11, and so on.
+  - Repeat with a 60-degree angle.
+  - Combine 3 or 4 angles into a design.
+  - Color the regions.
+
+figure: A right angle with twelve marks on each side. Straight lines join mark 1 on one side to mark 12 on the other, 2 to 11, and so on, and together they outline a curve.
+
+results:
+  label: Angle
+  columns: [Shape of the curve]
+  rows: [90 degrees, 60 degrees]
+
+questions:
+  - Is any line in the drawing curved?
+  - The curve is a parabola. Where else do parabolas appear?
+  - What happens if the marks are 0.5 cm apart?
+
+notes: Accuracy of the first lines matters most.
+answers: >-
+  Both are parabolas; the 60-degree one is narrower and deeper.
+  Question 1: no.
+  Question 2: examples are the path of a ball, a satellite dish and a car headlight.
+  Question 3: the curve looks smoother.

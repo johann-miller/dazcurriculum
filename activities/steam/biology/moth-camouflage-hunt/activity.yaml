@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: M39
 title: Moth Camouflage Hunt
 bands: [middle]
+minutes: 30
+
+objective: Test whether color affects which animals survive.
+
+materials:
+  - { item: newspaper, qty: 2 }
+  - { item: paper, qty: 2 }
+  - { item: hole-punch, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: cup-paper, qty: 2 }
+
+steps:
+  - Punch 30 moths from newspaper and 30 from white paper.
+  - Spread the newspaper as the habitat. Scatter all 60.
+  - The bird looks away, then picks up one at a time for 15 seconds.
+  - Count the survivors of each color.
+  - Repeat with a white paper habitat.
+
+results:
+  label: Survivors
+  columns: [Newspaper moths, White moths]
+  rows: [Newspaper habitat, White habitat]
+
+questions:
+  - Which moths survived on each habitat?
+  - What will the next generation look like?
+  - Did any single moth change color?
+
+notes: Punch dots can be reused.
+prepare: Have dots punched in advance if hole punches are limited.
+answers: >-
+  More moths survive where they match the habitat.
+  Question 2: more of the matching color, because the survivors have the young.
+  Question 3: no. Populations change, individuals do not.

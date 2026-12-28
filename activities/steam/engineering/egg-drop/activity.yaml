@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: M03
 title: Egg Drop
 bands: [middle]
+minutes: 30
+
+objective: Design packaging that protects a fragile object from a 2 m fall.
+
+materials:
+  - { item: plastic-egg-snap-together, qty: 1 }
+  - { item: plain-potato-chip, qty: 2 }
+  - { item: straw, qty: 10 }
+  - { item: paper, qty: 2 }
+  - { item: cotton-ball, qty: 6 }
+  - { item: masking-tape, qty: 100 }
+  - { item: plastic-bag-grocery, qty: 1 }
+  - { item: scissors, qty: 1 }
+
+steps:
+  - Put one whole potato chip in the plastic egg and close it. The chip must not break.
+  - "Decide: slow the fall, cushion the landing, or both."
+  - Build in 14 minutes with only the supplies given.
+  - Drop it from 1 m. Open the egg and check the chip.
+  - Use a new chip if it broke. Drop it from 2 m.
+
+results:
+  label: Drop
+  columns: [Chip intact?, What the package did]
+  rows: [1 m, 2 m]
+
+questions:
+  - How did your design increase the time of the impact?
+  - Which part absorbed the most energy?
+  - How is this similar to a car airbag?
+
+notes: >-
+  Chips replace raw eggs, for allergies and cleanup, and are not eaten. Mark the drop zone and keep it clear; an adult makes the 2 m drops.
+prepare: Buy whole, unbroken chips and carry them in a rigid container.
+answers: >-
+  Question 1: slowing the fall or crushing the padding makes the stop take longer, which lowers the force.
+  Question 3: an airbag also makes the stop take longer.

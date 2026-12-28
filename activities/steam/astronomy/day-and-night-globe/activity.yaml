@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: E16
 title: Day and Night Globe
 bands: [elementary]
+minutes: 30
+
+objective: Show what causes day and night.
+
+materials:
+  - { item: foam-ball-5-cm, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: flashlight, qty: 1 }
+  - { item: marker, qty: 1 }
+
+steps:
+  - Push the pencil through the ball to make a globe that spins.
+  - Draw a dot for Ohio. Put a pin on the other side of the globe.
+  - Shine the flashlight at the ball.
+  - "Turn the globe slowly so that Ohio moves from left to right. Say \"sunrise\", \"noon\", \"sunset\" and \"midnight\" for Ohio."
+  - Find out what time it is at the pin when Ohio has noon.
+
+results:
+  label: Ohio and the pin
+  columns: [Day or night?]
+  rows: [Ohio at noon, Pin at that time]
+
+questions:
+  - What makes day turn into night?
+  - Is it night everywhere at the same time?
+  - How long does one full turn take?
+
+notes: >-
+  Common error: the Sun does not travel around Earth; Earth turns. Darken the room.
+answers: >-
+  Day at noon in Ohio; night at the pin.
+  Question 1: Earth turns.
+  Question 2: no; half of Earth has day while the other half has night.
+  Question 3: 24 hours.

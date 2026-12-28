@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M09
 title: Baking Soda and Vinegar Ratios
 bands: [middle]
+minutes: 30
+
+objective: Find the amount of baking soda that uses up all the vinegar.
+
+materials:
+  - { item: plastic-bottle-500-ml, qty: 4 }
+  - { item: balloon, qty: 4 }
+  - { item: vinegar, qty: 200 }
+  - { item: baking-soda, qty: 20 }
+  - { item: funnel, qty: 1 }
+  - { item: measuring-spoons, qty: 1 }
+  - { item: string, qty: 100 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Pour 50 mL of vinegar into each bottle.
+  - Put 1/4, 1/2, 1 and 2 teaspoons of baking soda in 4 balloons.
+  - Fit each balloon on a bottle without spilling.
+  - Tip in the powder. Swirl for 20 seconds.
+  - Measure around each balloon. Look for leftover powder.
+
+results:
+  label: Baking soda
+  columns: [Around the balloon (cm), Powder left?]
+  rows: [1/4 teaspoon, 1/2 teaspoon, 1 teaspoon, 2 teaspoons]
+
+questions:
+  - When did adding more stop making a bigger balloon?
+  - What was used up at that point?
+  - Predict the result with 100 mL of vinegar.
+
+notes: Hold the balloons on the bottles. If a balloon is about to slip off, let it.
+answers: >-
+  The size levels off between 1/2 and 1 teaspoon.
+  Question 2: the vinegar.
+  Question 3: the balloon would keep growing to about twice the amount of baking soda.

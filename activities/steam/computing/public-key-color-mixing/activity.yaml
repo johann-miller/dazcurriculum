@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: H43
 title: Public Key Color Mixing
 bands: [high]
+minutes: 30
+
+objective: Share a secret with a partner while others watch.
+
+materials:
+  - { item: cup-clear-small, qty: 6 }
+  - { item: food-coloring-set, qty: 1 }
+  - { item: dropper, qty: 2 }
+  - { item: paper, qty: 1 }
+  - { item: calculator, qty: 1 }
+
+steps:
+  - "Agree on a public mix: 3 drops of yellow in 50 mL of water. Each partner makes it."
+  - One partner secretly adds 1 to 5 drops of red, the other 1 to 5 drops of blue.
+  - Exchange cups. Add your own secret again to the cup you received. Compare the colors.
+  - Now use numbers. Choose a secret from 2 to 6. Send the remainder of 5^secret divided by 23.
+  - Raise the number you receive to your secret. Divide by 23 and compare the remainders.
+
+results:
+  label: Exchange
+  columns: [What I sent, What I received, Final]
+  rows: [Colors, Numbers]
+
+questions:
+  - Why do both partners reach the same result?
+  - What did an observer see, and what is missing?
+  - Why is it hard to un-mix a color, or to find the secret number?
+
+notes: "Keep the volumes equal. To find a remainder, divide by 23, subtract the whole number, and multiply what is left by 23."
+answers: >-
+  Example: secrets 3 and 6 send 10 and 8, and both reach 6.
+  Question 1: both mixtures have the same ingredients, in a different order.
+  Question 2: an observer saw the mixtures but not the secrets.
+  Question 3: no simple step reverses the mixing; the secret number can only be found by trying many.

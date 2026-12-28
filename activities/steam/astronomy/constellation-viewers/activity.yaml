@@ -1,4 +1,31 @@
-dummy: true # Dummy data. Not written yet.
 id: E14
 title: Constellation Viewers
 bands: [elementary]
+minutes: 30
+
+objective: Make a viewer that shows a constellation on the wall.
+
+materials:
+  - { item: cup-paper, qty: 2 }
+  - { item: pushpin, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: flashlight, qty: 1 }
+
+steps:
+  - Pick a pattern from the picture. The picture is backward so that it looks right on the wall.
+  - Copy the dots onto the bottom of the cup, on the outside.
+  - Poke a hole through each dot.
+  - Shine the flashlight into the cup in a dark room.
+  - Make up your own constellation with the second cup.
+
+figure: Dot patterns of the Big Dipper and Orion, drawn backward, left to right.
+
+questions:
+  - What pattern did you make?
+  - What happened when you moved closer to the wall?
+  - Why do we see stars only at night?
+
+notes: Staff poke the holes for grades 1 and 2. Hold the cup close to the wall for sharp dots.
+answers: >-
+  Question 2: the pattern got smaller and sharper.
+  Question 3: in the day the bright sky hides them. They are still there.

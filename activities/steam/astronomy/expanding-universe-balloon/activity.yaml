@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: H15
 title: Expanding Universe Balloon
 bands: [high]
+minutes: 30
+
+objective: Model the expansion of space and derive Hubble's law from measurements.
+
+materials:
+  - { item: balloon, qty: 1 }
+  - { item: marker, qty: 1 }
+  - { item: string, qty: 30 }
+  - { item: ruler, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+  - { item: binder-clip-small, qty: 1 }
+
+steps:
+  - "Inflate the balloon to about 10 cm wide and clip it. Draw 6 dots. Label one \"Home\"."
+  - Measure from Home to each dot along the surface with string.
+  - Inflate to about 20 cm wide. Measure again.
+  - Subtract to find how far each dot moved.
+  - Graph the change against the first distance.
+
+results:
+  label: Distance from Home (cm)
+  columns: [Before, After, Change]
+  rows: [A, B, C, D, E]
+
+questions:
+  - What is the shape of the graph?
+  - Would the result change if another dot were Home?
+  - What does the inside of the balloon represent, and what does it not?
+
+notes: Use an 11 or 12 inch balloon. Measure along the surface, not straight across.
+answers: >-
+  Question 1: nearly a straight line through zero: dots twice as far away move twice as much.
+  Question 2: no; every dot sees the others move away.
+  Question 3: only the surface represents space; the inside represents nothing in space.

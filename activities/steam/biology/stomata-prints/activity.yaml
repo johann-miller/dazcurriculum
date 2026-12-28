@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: H39
 title: Stomata Prints
 bands: [high]
+minutes: 30
+
+objective: Make a leaf impression and compare the upper and lower surfaces.
+
+materials:
+  - { item: leaf-fresh, qty: 1 }
+  - { item: clear-nail-polish, qty: 1 }
+  - { item: clear-tape, qty: 10 }
+  - { item: index-card, qty: 1 }
+  - { item: pocket-microscope-60x-or-higher, qty: 1 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Paint a thin patch of polish on the top and the bottom of the leaf.
+  - Let it dry for 8 minutes. Draw and label a predicted stoma while you wait.
+  - Press clear tape on each patch and peel it off.
+  - Stick the tape on a card and label it.
+  - Count the stomata in 3 views of each surface.
+
+results:
+  label: Stomata in view
+  columns: [View 1, View 2, View 3, Average]
+  rows: [Upper surface, Lower surface]
+
+questions:
+  - Which surface had more?
+  - Why is this an advantage for the plant?
+  - What would you expect for a floating lily pad?
+
+notes: >-
+  Ventilate the room; keep polish from flames. Suitable leaves: pothos, spinach or most trees. Avoid hairy leaves.
+prepare: Collect the leaves the same day and keep them damp. Practice focusing the microscope.
+answers: >-
+  Question 1: usually the lower surface.
+  Question 2: it is shaded and cooler, so less water is lost.
+  Question 3: the stomata are on the upper surface, in the air.

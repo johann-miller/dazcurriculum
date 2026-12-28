@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: M30
 title: Steady Hand Game
 bands: [middle]
+minutes: 30
+
+objective: Build a game that detects a touch by closing a circuit.
+
+materials:
+  - { item: bare-copper-or-craft-wire-16-gauge, qty: 70 }
+  - { item: battery-aa, qty: 2 }
+  - { item: battery-holder-2aa, qty: 1 }
+  - { item: buzzer-3-v, qty: 1 }
+  - { item: alligator-lead, qty: 3 }
+  - { item: modeling-clay, qty: 60 }
+  - { item: masking-tape, qty: 20 }
+  - { item: craft-stick, qty: 1 }
+
+steps:
+  - Bend 50 cm of wire into a path with curves. Stand it in clay.
+  - Wrap tape around both ends so that the loop can rest there.
+  - Make a small loop from the rest of the wire on a craft stick handle. Close it around the path.
+  - Connect the battery, buzzer, path and loop so that a touch makes a sound.
+  - Play. Count the touches.
+
+results:
+  label: Touches
+  columns: [Player 1, Player 2]
+  rows: [Round 1, Round 2]
+
+questions:
+  - What closes the circuit in this game?
+  - Why is tape needed at the ends?
+  - How could you make the game harder?
+
+notes: >-
+  The craft wire must be bare metal, not coated. Buzzers work in one direction only: red to +.
+prepare: Cut and straighten the wire. Check that each buzzer works on 2 AA batteries.
+answers: >-
+  Question 1: the loop touching the path.
+  Question 2: so that the loop can rest there without closing the circuit.
+  Question 3: a smaller loop or more curves.

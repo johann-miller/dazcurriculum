@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: E31
 title: Human Circuit
 bands: [elementary]
+minutes: 30
+
+objective: Use your bodies to complete a circuit.
+
+materials:
+  - { item: energy-stick, qty: 1, shared: true }
+  - { item: test-objects, qty: 1 }
+
+steps:
+  - Hold one end of the stick in each hand. What happens?
+  - Hold hands with a partner. Each of you holds one end.
+  - Make a big circle with the whole group.
+  - One pair lets go. Watch the stick.
+  - Join the circle again with an object between two people.
+
+results:
+  label: Does it light?
+  columns: [Yes or no]
+  rows: [One person, Two people, Whole group, One pair lets go]
+
+questions:
+  - Why did it stop when two people let go?
+  - What was the switch in our circuit?
+  - Which objects worked between two people?
+
+notes: >-
+  The device uses a very small, safe current. It is not used by anyone with a pacemaker or other implanted device. Never compare this to wall electricity. Children who prefer not to hold hands can hold a metal spoon between them.
+prepare: Test the device. It is sold as a science toy that lights when both ends are touched.
+answers: >-
+  On for one person, two people and the whole group; off when a pair lets go.
+  Question 1: the loop was broken.
+  Question 2: the hands that let go.
+  Question 3: metal objects.

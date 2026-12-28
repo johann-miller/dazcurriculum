@@ -1,4 +1,43 @@
-dummy: true # Dummy data. Not written yet.
 id: H05
 title: Wind Turbine Blades
 bands: [high]
+minutes: 30
+
+objective: Test how blade angle affects the voltage of a small turbine.
+
+materials:
+  - { item: small-dc-motor, qty: 1 }
+  - { item: cork-or-foam-hub, qty: 1 }
+  - { item: cardstock, qty: 1 }
+  - { item: toothpick, qty: 4 }
+  - { item: masking-tape, qty: 30 }
+  - { item: multimeter, qty: 1 }
+  - { item: protractor, qty: 1 }
+  - { item: fan, qty: 1, shared: true }
+  - { item: alligator-lead, qty: 2 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Cut 3 equal blades. Tape each to a toothpick.
+  - Push them into the hub at equal spacing. Push the hub on the motor shaft.
+  - Connect the multimeter on DC volts.
+  - Set all blades to 15 degrees. Hold it 50 cm from the fan and record the peak voltage.
+  - Repeat at 30, 45 and 75 degrees.
+
+results:
+  label: Voltage (V)
+  columns: [Trial 1, Trial 2]
+  rows: [15 degrees, 30 degrees, 45 degrees, 75 degrees]
+
+questions:
+  - Which angle gave the highest voltage?
+  - Which variables did you hold constant?
+  - Why does a real turbine change its blade angle in high wind?
+
+notes: >-
+  Goggles are required. Keep fingers away from spinning blades. Angles are measured from the plane of rotation.
+prepare: Check that the hub fits the motor shaft and that the meter reads a voltage when the shaft is spun.
+answers: >-
+  Question 1: usually a small angle, 15 to 30 degrees.
+  Question 2: distance, fan speed, and the number and size of the blades.
+  Question 3: to limit its speed and prevent damage.

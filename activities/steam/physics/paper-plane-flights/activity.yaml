@@ -1,4 +1,33 @@
-dummy: true # Dummy data. Not written yet.
 id: E24
 title: Paper Plane Flights
 bands: [elementary]
+minutes: 30
+
+objective: Test how changing one part of a plane changes its flight.
+
+materials:
+  - { item: paper, qty: 3 }
+  - { item: paper-clips, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+
+steps:
+  - Fold a paper plane.
+  - Throw it 3 times and measure.
+  - "Change one thing: add a paper clip to the nose."
+  - Throw it 3 more times.
+  - Now try folding the back edges up a little.
+
+results:
+  label: Distance (cm)
+  columns: [Flight 1, Flight 2, Flight 3]
+  rows: [Plain, With paper clip, Back edges up]
+
+questions:
+  - Which plane went farthest?
+  - Why should you change only one thing?
+  - What did the folded edges do?
+
+notes: Use a hallway or gym. All throws go in one direction.
+answers: >-
+  Question 2: to know which change made the difference.
+  Question 3: they push the tail down and the nose up, so the plane may climb or stall.

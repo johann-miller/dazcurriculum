@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E30
 title: Bending Water With Static
 bands: [elementary]
+minutes: 30
+
+objective: Bend a stream of water without touching it.
+
+materials:
+  - { item: plastic-comb, qty: 1 }
+  - { item: cloth-wool, qty: 1 }
+  - { item: cup-paper, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: tub, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Poke a small hole near the bottom of the cup.
+  - Hold a finger on the hole and fill the cup.
+  - Let the water run into the tub in a thin stream.
+  - Rub the comb on the cloth 20 times. Hold it near the stream. Do not touch the water.
+  - Try a thicker stream and fewer rubs.
+
+results:
+  label: How much did it bend?
+  columns: ["None, a little or a lot?"]
+  rows: [No rubs, 5 rubs, 20 rubs]
+
+questions:
+  - What did the water do?
+  - What did more rubbing change?
+  - What happened if the comb got wet?
+
+notes: A sink faucet with a thin stream works better if one is available.
+answers: >-
+  Question 1: it bent toward the comb.
+  Question 2: more rubbing gave more charge, so the water bent more.
+  Question 3: the charge was lost and the water stopped bending.

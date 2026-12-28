@@ -1,0 +1,42 @@
+id: H29
+title: Falling Magnet Brake
+bands: [high]
+minutes: 30
+
+objective: Show that a moving magnet creates currents that oppose its motion.
+
+materials:
+  - { item: copper-or-aluminum-pipe-1-m-2-cm-wide, qty: 1 }
+  - { item: neodymium-magnet-fits-pipe, qty: 1 }
+  - { item: steel-nut-same-size-as-magnet, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: paper-towel, qty: 1 }
+  - { item: plastic-or-cardboard-tube-1-m, qty: 1 }
+
+steps:
+  - "Check: does the magnet stick to the pipe?"
+  - Drop the nut through the pipe onto a folded towel. Time it.
+  - Drop the magnet. Time it. Look down the pipe as it falls.
+  - Drop the magnet through a tube of the same length that is not metal.
+  - Calculate the average speed for each.
+
+results:
+  label: Fall time (seconds)
+  columns: [Trial 1, Trial 2, Trial 3, Speed (m/s)]
+  rows: [Nut in metal pipe, Magnet in metal pipe, Magnet in plastic or paper tube]
+
+questions:
+  - The pipe is not magnetic. What slows the magnet?
+  - Where does the lost energy go?
+  - How is this used to brake a train or a roller coaster?
+
+notes: >-
+  Strong magnets pinch fingers and are dangerous if swallowed. Count them in and out, and keep them from phones and medical implants.
+prepare: >-
+  Check the magnet in the pipe: it must fall freely without tilting. Thicker walls give a slower fall.
+answers: >-
+  The nut takes about 0.45 s. The magnet takes several times longer in metal and about 0.45 s in the other tube.
+  Question 1: the moving magnet makes electric currents in the pipe, and their magnetic field pushes back.
+  Question 2: it becomes heat in the pipe.
+  Question 3: strong magnets pass near metal; nothing rubs or wears out.

@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: H03
 title: Cardboard Linkages
 bands: [high]
+minutes: 30
+
+objective: Build linkages that change the direction, size or type of a motion.
+
+materials:
+  - { item: strip-cardboard, qty: 6 }
+  - { item: brass-fastener, qty: 8 }
+  - { item: cardboard-medium, qty: 1, reusable: false }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Join 2 strips with a pivot through the sheet, as in picture A. Push the input and measure the output.
+  - Move the pivot off center and measure again.
+  - Build the four-bar linkage in picture B. Trace the path of one corner.
+  - Make one bar shorter and trace again.
+  - Design a linkage that grips, waves or lifts.
+
+figure: "Picture A: two strips joined end to end turn on a fixed pivot, with input at one end and output at the other. Picture B: four strips joined at the corners in a slanted rectangle, with the two lower corners fixed."
+
+results:
+  label: Lever
+  columns: [Input motion (cm), Output motion (cm), Ratio]
+  rows: [Pivot at center, Pivot off center]
+
+questions:
+  - How does the ratio of motion relate to the arm lengths?
+  - What happens to force when motion is increased?
+  - Where is a four-bar linkage used in daily life?
+
+notes: Fixed pivots go through the backing sheet; moving pivots do not.
+prepare: >-
+  Cut the strips and punch a hole every 2 cm: about 20 minutes per 10 kits. They can be reused.
+answers: >-
+  Question 1: the ratio of the motions equals the ratio of the arm lengths.
+  Question 2: the force becomes smaller in the same ratio.
+  Question 3: examples are windshield wipers, folding lamps and locking pliers.

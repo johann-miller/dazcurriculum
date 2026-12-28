@@ -1,0 +1,12 @@
+% paper-circuits
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.36in,y=0.36in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \draw (0,0)--(6,0)--(6,5)--(0,5)--cycle;
+ \draw[dashed] (3.8,0)--(6,2.2);
+ \draw[line width=3pt,line cap=butt,black!45] (4.46,1.54)--(1,1.54)--(1,4)--(2.7,4) (3.5,4)--(5.34,4)--(5.34,0.66);
+ \draw[fill=white] (3.1,4) circle (0.3); \draw (2.3,4)--(2.8,4) (3.4,4)--(3.9,4);
+ \node[anchor=south] at (3.1,4.3) {LED}; \node[anchor=north] at (3.85,3.85) {long leg};
+ \draw[fill=white] (4.46,1.54) circle (0.6); \node at (4.46,1.54) {+};
+ \draw[line width=0.3pt] (4.1,2.02)--(3.7,2.5); \node[anchor=south] at (3.5,2.4) {battery, + side up};
+ \node[anchor=north] at (4.4,-0.1) {fold this corner over the battery};
+ \draw[line width=0.3pt] (1.1,3)--(1.5,3); \node[anchor=west] at (1.45,3) {copper tape};
+\end{tikzpicture}

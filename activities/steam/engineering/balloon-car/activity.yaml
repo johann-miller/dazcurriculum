@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: M06
 title: Balloon Car
 bands: [middle]
+minutes: 30
+
+objective: Build a car that turns the energy of a stretched balloon into motion.
+
+materials:
+  - { item: cardboard-sheet-about-10-x-20-cm, qty: 1 }
+  - { item: plastic-bottle-cap-with-hole, qty: 4 }
+  - { item: wooden-skewer, qty: 2 }
+  - { item: straw, qty: 2 }
+  - { item: balloon, qty: 1 }
+  - { item: masking-tape, qty: 60 }
+  - { item: tape-measure, qty: 1 }
+
+steps:
+  - Tape two straw pieces across the bottom of the cardboard as axle holders.
+  - Slide in the skewers and press a cap on each end. Check that it rolls straight.
+  - Tape the balloon to the second straw so that no air leaks.
+  - Tape the straw on top, pointing backward.
+  - Inflate through the straw, cover the end, set it down and release.
+
+figure: A side view of the car. The straws for the axles are taped under the cardboard, a bottle cap is on each axle, and a balloon is fastened to a straw that points backward.
+
+results:
+  label: Distance (cm)
+  columns: [Run 1, Run 2, Run 3]
+  rows: [First design, After one change]
+
+questions:
+  - Which way does the air push, and which way does the car move?
+  - Where is friction slowing the car?
+  - What single change helped most?
+
+notes: Cut the points off the skewers. Straight axles matter most.
+prepare: >-
+  Punch the bottle caps in advance with a nail; without this the activity exceeds 30 minutes. Wheel and axle sets are available online.
+answers: >-
+  Question 1: the air pushes backward and the car moves forward.
+  Question 2: where the skewers turn in the straws, and where the wheels touch the floor.

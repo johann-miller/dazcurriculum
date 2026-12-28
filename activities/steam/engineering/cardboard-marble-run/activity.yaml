@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E03
 title: Cardboard Marble Run
 bands: [elementary]
+minutes: 30
+
+objective: Build a track that keeps a marble rolling as long as possible.
+
+materials:
+  - { item: cardboard-large, qty: 1, reusable: false }
+  - { item: paper-tube, qty: 4 }
+  - { item: masking-tape, qty: 100 }
+  - { item: marble, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Lean the cardboard against a wall or chair.
+  - Cut the tubes in half the long way to make tracks.
+  - Tape the tracks in a zigzag down the cardboard.
+  - Drop the marble at the top and time it.
+  - Move the tracks to make the trip slower.
+
+results:
+  label: Marble run
+  columns: [Time (seconds)]
+  rows: [Run 1, Run 2, Run 3]
+
+questions:
+  - What made the marble go slower?
+  - What happened when a track was too steep?
+  - Where did the marble fall off, and how did you fix it?
+
+notes: Marbles are a choking hazard for children under 3. Count them back in.
+prepare: Collect paper tubes in advance, or use strips of folded card.
+answers: >-
+  Question 1: gentle slopes, more turns and rough surfaces.
+  Question 2: the marble sped up and often jumped off.

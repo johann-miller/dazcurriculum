@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M48
 title: Anamorphic Drawing
 bands: [middle]
+minutes: 30
+
+objective: Stretch a drawing so that it looks correct from only one position.
+
+materials:
+  - { item: graph-paper, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: marker, qty: 1 }
+
+steps:
+  - Draw a simple picture in a grid of 6 by 6 squares.
+  - On white paper, draw the grid in the picture. Make the boxes 1.5 cm wide at the bottom and 3 cm at the top, and make each row taller than the one below it.
+  - Copy your picture box by box into the stretched grid.
+  - Lay it on the table. Close one eye and look from the narrow end, close to the paper.
+  - Move until it looks normal.
+
+figure: A grid of 6 by 6 boxes that is narrow with short rows at the bottom and wide with tall rows at the top.
+
+results:
+  label: View
+  columns: [What it looks like]
+  rows: [From above, From the low angle]
+
+questions:
+  - Why does the far part have to be bigger?
+  - Where have you seen stretched letters on a road?
+  - What happens if you use both eyes?
+
+notes: Use a simple picture with few lines. A low angle works best.
+answers: >-
+  Question 1: it is farther from the eye, so it looks smaller.
+  Question 2: STOP or SCHOOL painted on a road.
+  Question 3: the effect is weaker, because two eyes judge distance.

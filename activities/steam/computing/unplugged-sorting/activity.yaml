@@ -1,4 +1,33 @@
-dummy: true # Dummy data. Not written yet.
 id: E46
 title: Unplugged Sorting
 bands: [elementary]
+minutes: 30
+
+objective: Find a fast way to put numbers in order when you can look at only two at a time.
+
+materials:
+  - { item: index-card, qty: 8 }
+  - { item: marker, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Write 8 different numbers on the cards. Mix them face down in a row.
+  - "Rule: you may turn over only 2 cards at a time."
+  - Swap them if they are in the wrong order. Turn them back over.
+  - Keep going until all are in order. Count your looks.
+  - Make a plan and try to use fewer looks.
+
+results:
+  label: Sorting
+  columns: [Number of looks]
+  rows: [Try 1, Try 2]
+
+questions:
+  - What was your plan?
+  - How did you know you were done?
+  - Would your plan work with 100 cards?
+
+notes: Let the group find its own method before suggesting one.
+answers: >-
+  One method: compare neighbors from left to right, and repeat. This takes at most 28 looks for 8 cards.
+  Question 3: it would work but take far more looks, up to 4,950.

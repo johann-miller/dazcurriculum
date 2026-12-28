@@ -1,4 +1,44 @@
-dummy: true # Dummy data. Not written yet.
 id: M31
 title: Earthquake Shake Table
 bands: [middle]
+minutes: 30
+
+objective: Design a building that survives a repeatable earthquake.
+
+materials:
+  - { item: cardboard-medium, qty: 2 }
+  - { item: marble, qty: 12 }
+  - { item: rubber-band-large, qty: 2, reusable: true }
+  - { item: spaghetti, qty: 20 }
+  - { item: marshmallow-mini, qty: 20 }
+  - { item: ruler, qty: 1 }
+  - { item: timer, qty: 1 }
+allergens: [wheat]
+
+steps:
+  - Check the shake table. The top sheet should roll freely and spring back.
+  - In 8 minutes, build a tower at least 25 cm tall from spaghetti and marshmallows.
+  - Set it on the table. One person holds the bottom sheet still. Another slides the top 2 cm back and forth for 10 seconds.
+  - Repeat with 4 cm.
+  - Improve the tower for 5 minutes. Test it again.
+
+figure: A side view of the shake table. Two sheets of cardboard have marbles between them and a rubber band around each end. A tower stands on the top sheet, which slides from side to side.
+
+results:
+  label: Still standing after 10 seconds?
+  columns: [2 cm, 4 cm]
+  rows: [First tower, Improved tower]
+
+questions:
+  - Why slide the table the same distance and at the same speed each time?
+  - Which change to your tower helped the most?
+  - Should a building be completely stiff? Use evidence from your test.
+
+notes: Count about two slides per second. The food is for building only and is not eaten. Count the marbles back in.
+prepare: >-
+  Build one shake table per kit; they are reusable. Spread 12 marbles on one cardboard sheet, lay the second sheet on top, and put a rubber band around each end.
+  The bands must reach around a 20 cm width and stay slightly stretched (size 117B, about 18 cm long, is suitable).
+answers: >-
+  Question 1: a fair test changes only the building.
+  Question 2: wide bases, triangles (cross-bracing) and a low center of mass usually help.
+  Question 3: no. Some bending absorbs energy; a completely stiff tower tends to snap at the joints.

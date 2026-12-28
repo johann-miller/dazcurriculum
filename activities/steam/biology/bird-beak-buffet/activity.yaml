@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: E37
 title: Bird Beak Buffet
 bands: [elementary]
+minutes: 30
+
+objective: Find out which beak works best for each food.
+
+materials:
+  - { item: tweezers, qty: 1 }
+  - { item: plastic-spoon, qty: 1, reusable: true }
+  - { item: clothespin, qty: 1 }
+  - { item: cup-paper, qty: 1 }
+  - { item: dry-rice, qty: 50 }
+  - { item: marble, qty: 10 }
+  - { item: rubber-band, qty: 10 }
+  - { item: paper-plate, qty: 3 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Put rice, marbles and rubber bands on 3 plates. These are seeds, nuts and worms.
+  - Pick a tool. It is your beak. The cup is your stomach.
+  - Use only the beak. Fill your cup for 20 seconds from one plate. Count.
+  - Try each plate.
+  - Trade beaks and try again.
+
+results:
+  label: Food in 20 seconds
+  columns: [Rice, Marbles, Rubber bands]
+  rows: [Tweezers, Spoon, Clothespin]
+
+questions:
+  - Which beak was best for worms?
+  - Which food was hard for every beak?
+  - What would happen if all the seeds were gone?
+
+notes: >-
+  Tools do not go near faces. Count the rice by estimate, such as "about 20".
+prepare: Put the rice, marbles and rubber bands in separate bags, one set per kit.
+answers: >-
+  Question 1: usually the tweezers or clothespin.
+  Question 3: birds with a seed-eating beak would have to find other food, move away or die.

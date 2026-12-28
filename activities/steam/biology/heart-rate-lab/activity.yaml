@@ -1,4 +1,34 @@
-dummy: true # Dummy data. Not written yet.
 id: M37
 title: Heart Rate Lab
 bands: [middle]
+minutes: 30
+
+objective: Measure how exercise changes heart rate and how quickly it recovers.
+
+materials:
+  - { item: timer, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Find the pulse on your wrist or neck.
+  - Sit still. Count beats for 15 seconds and multiply by 4.
+  - Do jumping jacks for 1 minute. Count at once.
+  - Sit. Count again after 1, 2 and 3 minutes.
+  - Graph the results.
+
+results:
+  label: Heart rate
+  columns: [Beats in 15 seconds, Beats in 1 minute]
+  rows: [Resting, Right after exercise, After 1 minute, After 2 minutes, After 3 minutes]
+
+questions:
+  - How much did your heart rate rise?
+  - Why do muscles need more blood during exercise?
+  - Why is recovery time useful to know?
+
+notes: >-
+  Exercise is optional; a student may be the timer. Results are not compared or posted, since they are health information. Check known medical limits.
+answers: >-
+  Question 2: muscles need more oxygen and sugar, and blood carries both.
+  Question 3: a quicker recovery usually shows that the heart is used to exercise.

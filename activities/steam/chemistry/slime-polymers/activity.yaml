@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M12
 title: Slime Polymers
 bands: [middle]
+minutes: 30
+
+objective: Link long molecules together and test how the amount of linker changes the material.
+
+materials:
+  - { item: clear-or-white-school-glue, qty: 120 }
+  - { item: baking-soda, qty: 3 }
+  - { item: contact-lens-solution-with-boric-acid, qty: 20 }
+  - { item: cup-paper, qty: 2 }
+  - { item: craft-stick, qty: 2 }
+  - { item: zip-bag-sandwich, qty: 2 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Pour half the glue in each cup. Add a pinch of baking soda and stir.
+  - Add 1 teaspoon of contact lens solution to cup 1 and 2 teaspoons to cup 2.
+  - Stir, then knead for 2 minutes.
+  - Pull each one slowly and measure the stretch.
+  - Drop a ball of each from 30 cm and measure the bounce.
+
+results:
+  label: Slime
+  columns: [Stretch (cm), Bounce (cm)]
+  rows: [1 teaspoon, 2 teaspoons]
+
+questions:
+  - Which slime stretched farther?
+  - Which was firmer?
+  - What does the solution do to the long glue molecules?
+
+notes: >-
+  The contact lens solution must list boric acid or sodium borate. Wash hands afterward; children with sensitive skin wear gloves. Keep off carpet.
+answers: >-
+  Less solution gives a stretchier slime; more gives a firmer one that bounces better.
+  Question 3: it links the long molecules to each other.

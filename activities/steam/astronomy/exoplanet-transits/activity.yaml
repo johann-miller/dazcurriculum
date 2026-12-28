@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: H16
 title: Exoplanet Transits
 bands: [high]
+minutes: 30
+
+objective: Detect a model planet by the light it blocks and estimate its size.
+
+materials:
+  - { item: photoresistor, qty: 1 }
+  - { item: multimeter, qty: 1 }
+  - { item: alligator-lead, qty: 2 }
+  - { item: lamp-led, qty: 1 }
+  - { item: foam-ball-2-5-cm, qty: 1 }
+  - { item: foam-ball-5-cm, qty: 1 }
+  - { item: string, qty: 60 }
+  - { item: graph-paper, qty: 1 }
+
+steps:
+  - Connect the photoresistor to the multimeter and set it to ohms. Point it at the lamp from 50 cm.
+  - Record the reading with no planet.
+  - Move the small ball slowly across the front of the bulb. Record the reading every 2 cm.
+  - Repeat with the large ball.
+  - Graph the readings against position.
+
+results:
+  label: Reading (ohms)
+  columns: [No planet, Start, Middle, End]
+  rows: [Small planet, Large planet]
+
+questions:
+  - How does the graph show the size of the planet?
+  - The light blocked depends on area. What ratio do you expect for the two balls?
+  - What would two dips of different depth mean?
+
+notes: Dim the room.
+answers: >-
+  Resistance rises when light falls, so the graph is upside down compared with a real light curve.
+  Question 1: a larger planet blocks more light and gives a larger change.
+  Question 2: 4 to 1.
+  Question 3: two planets of different sizes.

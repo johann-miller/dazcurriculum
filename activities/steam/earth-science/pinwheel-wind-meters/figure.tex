@@ -1,0 +1,7 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.3in,y=0.3in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \draw (0,0) rectangle (6,6);
+ \foreach \a in {0,90,180,270} {\begin{scope}[shift={(3,3)},rotate=\a] \draw[line width=1.2pt] (3,3)--(1.2,1.2); \fill (2.1,2.7) circle (0.09); \end{scope}}
+ \draw (3,3) circle (0.12); \node[anchor=north] at (3,2.85) {pin};
+ \node[anchor=south] at (3,6.05) {bend each dotted corner to the middle};
+ \draw[line width=0.3pt] (1.8,4.2)--(2.4,4.6); \node[anchor=west] at (2.35,4.65) {cut};
+\end{tikzpicture}

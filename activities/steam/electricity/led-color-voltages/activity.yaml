@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: H28
 title: LED Color Voltages
 bands: [high]
+minutes: 30
+
+objective: Use LEDs to relate the color of light to its energy.
+
+materials:
+  - { item: battery-9v, qty: 1 }
+  - { item: battery-9v-clip, qty: 1 }
+  - { item: resistor-1k, qty: 1 }
+  - { item: led-set, qty: 1 }
+  - { item: breadboard, qty: 1 }
+  - { item: multimeter, qty: 1 }
+  - { item: calculator, qty: 1 }
+
+steps:
+  - Build the circuit in the picture with the red LED. The long leg is toward the resistor.
+  - Set the multimeter to DC volts. Measure across the LED only.
+  - Replace the LED with each of the other colors and measure.
+  - "Calculate the energy of the light: E = 1240 / wavelength in nm. The unit is the electron volt (eV)."
+  - Compare the voltage with E for each color.
+
+figure: A circuit diagram. The + side of a 9 volt battery connects to a 1 kilohm resistor, then to an LED, then back to the battery. A voltmeter is connected across the LED.
+
+results:
+  label: LED color
+  columns: [Wavelength (nm), Voltage (V), E (eV)]
+  rows: [[Red, 630], [Yellow, 590], [Green, 525], [Blue, 470]]
+
+questions:
+  - Which end of the spectrum needs more voltage, red or blue?
+  - Which color fits the pattern least well?
+  - Why does a blue LED not light from one 1.5 V battery?
+
+notes: Keep the resistor in the circuit at all times; without it, the LED burns out. Do not let the battery wires touch.
+answers: >-
+  E is 1.97, 2.10, 2.36 and 2.64 eV. Typical voltages are near 1.9 V for red and 2.9 V for blue.
+  Question 1: blue. Light of a shorter wavelength has more energy.
+  Question 2: usually green, which may measure almost the same as blue or only slightly above yellow, depending on what the LED is made of.
+  Question 3: each electron needs about 2.6 eV or more to make blue light, and 1.5 V gives it only 1.5 eV.

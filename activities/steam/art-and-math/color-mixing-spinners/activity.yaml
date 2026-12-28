@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: E49
 title: Color Mixing Spinners
 bands: [elementary]
+minutes: 30
+
+objective: Find out what your eyes do when colors spin fast.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: crayons, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: cup-paper, qty: 1, reusable: true }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Trace the cup to make 2 circles. Cut them out.
+  - Color circle 1 half red and half yellow.
+  - "Color circle 2 like a pie with 6 slices: red, orange, yellow, green, blue, purple."
+  - Push the pencil through the middle.
+  - Spin it fast on the table.
+
+results:
+  label: Color when it spins
+  columns: [My guess, What I saw]
+  rows: [Red and yellow, Six colors]
+
+questions:
+  - What color did you see?
+  - What happened when it slowed down?
+  - Which other pair would you like to try?
+
+notes: Spin quickly; color with heavy, even strokes.
+answers: >-
+  Red and yellow look orange. Six colors usually look gray or tan, not white, because crayon colors are not pure.
+  Question 2: the separate colors came back.

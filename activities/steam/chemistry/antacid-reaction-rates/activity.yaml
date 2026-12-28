@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H07
 title: Antacid Reaction Rates
 bands: [high]
+minutes: 30
+
+objective: Measure how temperature and surface area affect the rate of a reaction.
+
+materials:
+  - { item: antacid-tablet-effervescent, qty: 5 }
+  - { item: cup-clear-small, qty: 5 }
+  - { item: thermometer, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: paper, qty: 1 }
+
+steps:
+  - Measure 100 mL of cold, room-temperature and warm water into 3 cups. Record each temperature.
+  - Drop a whole tablet in each. Time until it stops fizzing.
+  - At room temperature, repeat with a tablet broken in 4.
+  - Repeat with a crushed tablet.
+  - "Calculate the rate: 1 divided by time."
+
+results:
+  label: Reaction
+  columns: [Temperature (°C), Time (seconds), Rate (1/s)]
+  rows: [Cold, Room temperature, Warm, Broken, Crushed]
+
+questions:
+  - By what factor did the rate change between cold and warm?
+  - Explain the effect of surface area using collisions.
+  - Why did every trial use the same volume of water?
+
+notes: Tablets contain aspirin in some brands; choose one that does not. No tasting.
+prepare: Bring ice water and warm water, about 40 °C, in a thermos.
+answers: >-
+  Warm, broken and crushed tablets react faster.
+  Question 1: often 3 to 6 times, depending on the temperatures.
+  Question 2: more surface allows more collisions each second.
+  Question 3: to change only one variable.

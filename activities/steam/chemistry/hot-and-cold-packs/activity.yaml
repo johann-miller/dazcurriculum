@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: H10
 title: Hot and Cold Packs
 bands: [high]
+minutes: 30
+
+objective: Classify dissolving and reacting as exothermic or endothermic, then design a pack.
+
+materials:
+  - { item: calcium-chloride-ice-melt, qty: 20 }
+  - { item: citric-acid, qty: 15 }
+  - { item: baking-soda, qty: 15 }
+  - { item: cup-clear-small, qty: 2 }
+  - { item: thermometer, qty: 1 }
+  - { item: kitchen-scale, qty: 1, shared: true }
+  - { item: timer, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Measure 50 mL of water in a cup. Record its temperature.
+  - Add 10 g of calcium chloride and stir. Record the highest temperature.
+  - In the second cup, dissolve 10 g of citric acid in 50 mL of water. Record the temperature. Add 10 g of baking soda slowly. Record the lowest temperature.
+  - "Calculate the energy: q = m × 4.18 × temperature change. Use the mass of the water."
+  - Design a safe pack on paper. State what is in each part and how it is started.
+
+results:
+  label: Process
+  columns: [Start (°C), End (°C), Change (°C), Energy (J)]
+  rows: [Calcium chloride, Citric acid and baking soda]
+
+questions:
+  - Which process released energy?
+  - Where does the energy go in the endothermic process?
+  - How would you make the pack last longer?
+
+notes: >-
+  Goggles are required. Calcium chloride irritates skin and becomes hot; do not exceed the amount. The second reaction foams and makes gas, so never seal it in a bag. Rinse everything down the sink with water.
+answers: >-
+  Calcium chloride warms the water by about 15 to 30 °C, depending on the product; citric acid and baking soda cool it by several degrees.
+  Question 1: dissolving calcium chloride.
+  Question 2: into breaking the particles apart.
+  Question 3: insulate it, or use more material in the same ratio.

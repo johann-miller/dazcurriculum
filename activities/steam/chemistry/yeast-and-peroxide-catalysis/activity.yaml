@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: H09
 title: Yeast and Peroxide Catalysis
 bands: [high]
+minutes: 30
+
+objective: Measure how the amount of catalyst affects reaction rate.
+
+materials:
+  - { item: dry-yeast, qty: 7 }
+  - { item: dish-soap, qty: 10 }
+  - { item: graduated-cylinder-100-ml-plastic, qty: 3 }
+  - { item: tray, qty: 1 }
+  - { item: measuring-spoons, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+  - { item: hydrogen-peroxide, qty: 60 }
+
+steps:
+  - Mix the yeast with 60 mL of warm water. Wait 2 minutes.
+  - Put 20 mL of peroxide and a squirt of soap in each cylinder.
+  - Add 1 mL of yeast mixture to the first. Record the foam height every 15 seconds for 1 minute.
+  - Repeat with 3 mL and 5 mL.
+  - Touch the outside of a cylinder.
+
+results:
+  label: Foam height (mL)
+  columns: [15 s, 30 s, 45 s, 60 s]
+  rows: [1 mL yeast, 3 mL yeast, 5 mL yeast]
+
+questions:
+  - "What does the catalyst change: the rate, or the final amount of product?"
+  - Is the reaction exothermic? Evidence?
+  - Why is yeast able to do this?
+
+notes: Use 3% pharmacy peroxide only. Goggles are required. The foam may be poured down a sink with water.
+answers: >-
+  Question 1: the rate. The final amount of oxygen is set by the peroxide.
+  Question 2: yes; the cylinder feels warmer.
+  Question 3: it contains the enzyme catalase.

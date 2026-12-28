@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M23
 title: Cartesian Diver
 bands: [middle]
+minutes: 30
+
+objective: Control whether an object sinks or floats by changing pressure.
+
+materials:
+  - { item: plastic-bottle-500-ml, qty: 1 }
+  - { item: plastic-pipette, qty: 1 }
+  - { item: hex-nut-fits-pipette, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: cup-clear-small, qty: 1 }
+
+steps:
+  - Cut the pipette stem to 2 cm. Push the nut onto the stem.
+  - "Draw in some water. Test it in a cup: it should barely float."
+  - Fill the bottle to the very top. Drop in the diver and close the cap.
+  - Squeeze the bottle. Then release it.
+  - Look at the air bubble while you squeeze.
+
+results:
+  label: Diver
+  columns: [Air bubble size, Sinks or floats?]
+  rows: [Not squeezed, Squeezed]
+
+questions:
+  - What happens to the air when you squeeze?
+  - How does that change the density of the diver?
+  - How does a submarine do this?
+
+notes: The bottle must be completely full. If the diver will not sink, add water to it.
+prepare: Cut the pipette stems to 2 cm if scissors are limited. Check that the nuts fit tightly.
+answers: >-
+  Not squeezed: large bubble, floats. Squeezed: small bubble, sinks.
+  Question 1: it is compressed and water enters.
+  Question 2: the density rises above that of water.
+  Question 3: it lets water into tanks to sink and pushes it out to rise.

@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: H46
 title: Perspective Drawing
 bands: [high]
+minutes: 30
+
+objective: Draw a street in one-point perspective and use ratios to check it.
+
+materials:
+  - { item: paper, qty: 2 }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: eraser, qty: 1 }
+
+steps:
+  - Draw a horizon line. Mark one vanishing point on it.
+  - Draw a road whose edges meet at the vanishing point.
+  - "Draw a box on each side: front face flat, with corners joined to the vanishing point."
+  - Add 4 lamp posts of equal real height. Their tops and bases follow lines to the vanishing point.
+  - Measure the height of each post and its distance to the vanishing point.
+
+figure: A street in one-point perspective. The edges of the road, the side of a box, and the tops and bases of four posts all point to one vanishing point on the horizon.
+
+results:
+  label: Post
+  columns: [Height (cm), Distance to vanishing point (cm), Height / distance]
+  rows: ["1", "2", "3", "4"]
+
+questions:
+  - What do you notice about the ratio?
+  - Which geometric rule explains it?
+  - How would two vanishing points change the drawing?
+
+notes: Use light lines; erase the guide lines at the end.
+answers: >-
+  Question 1: it is constant.
+  Question 2: similar triangles.
+  Question 3: the corner of a box, and not a face, would be nearest to the viewer.

@@ -1,4 +1,34 @@
-dummy: true # Dummy data. Not written yet.
 id: E43
 title: Grid Robot Commands
 bands: [elementary]
+minutes: 30
+
+objective: Write exact commands to move a robot through a maze.
+
+materials:
+  - { item: index-card, qty: 15 }
+  - { item: marker, qty: 1 }
+  - { item: cup-paper, qty: 4, reusable: true }
+  - { item: masking-tape, qty: 1200 }
+
+steps:
+  - "Make a grid on the floor: 4 squares by 4 squares, 30 cm each. Put cups in some squares."
+  - "Make command cards: FORWARD, LEFT, RIGHT."
+  - Pick a start and an end. Put cards in order to get there.
+  - A partner is the robot. Read the cards one at a time.
+  - Fix the mistake and run it again.
+
+results:
+  label: Program
+  columns: [Number of cards, Did it work?]
+  rows: [Try 1, Try 2, Try 3]
+
+questions:
+  - What went wrong the first time?
+  - How did you find the mistake?
+  - Can you use fewer cards?
+
+notes: LEFT and RIGHT mean turning in place. Finding mistakes is the main skill; it is called debugging.
+prepare: Tape the floor grids in advance to save 5 minutes, or use tiled floors.
+answers: >-
+  Question 2: running one card at a time shows the step where the robot goes the wrong way.

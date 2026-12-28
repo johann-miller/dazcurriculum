@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E07
 title: Oobleck
 bands: [elementary]
+minutes: 30
+
+objective: Find out when a mixture acts like a solid and when it acts like a liquid.
+
+materials:
+  - { item: cornstarch, qty: 60 }
+  - { item: food-coloring, qty: 1, shared: true }
+  - { item: plastic-bowl, qty: 1 }
+  - { item: plastic-spoon, qty: 1 }
+  - { item: measuring-cup, qty: 1 }
+  - { item: paper-towel, qty: 3 }
+
+steps:
+  - Put half a cup of cornstarch in the bowl.
+  - Add a quarter cup of water slowly and stir. Add food coloring.
+  - Tap it fast with a finger. Then push in slowly.
+  - Squeeze some into a ball. Then open your hand.
+  - "Test it with a spoon: stir slowly, then fast."
+
+results:
+  label: What happened
+  columns: [Solid or liquid?]
+  rows: [Fast tap, Slow push, Squeeze, Open hand]
+
+questions:
+  - When did it act like a solid?
+  - When did it act like a liquid?
+  - What else have you seen that is hard to call solid or liquid?
+
+notes: >-
+  Scrape the mixture into the trash (about half a cup per kit), not the sink. Cover the tables. Add water a little at a time.
+answers: >-
+  Solid for the fast tap and the squeeze; liquid for the slow push and the open hand.
+  Question 3: examples are toothpaste, ketchup and wet sand.

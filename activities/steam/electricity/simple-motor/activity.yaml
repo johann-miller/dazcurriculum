@@ -1,4 +1,44 @@
-dummy: true # Dummy data. Not written yet.
 id: H25
 title: Simple Motor
 bands: [high]
+minutes: 30
+
+objective: Build a working motor and explain what makes it turn.
+
+materials:
+  - { item: battery-d, qty: 1 }
+  - { item: magnet-wire, qty: 100 }
+  - { item: safety-pin-large, qty: 2 }
+  - { item: magnet-ceramic, qty: 2 }
+  - { item: rubber-band-large, qty: 1 }
+  - { item: sandpaper-small, qty: 1 }
+  - { item: marker, qty: 1 }
+
+steps:
+  - Wrap the wire around the marker 10 times. Slide it off. Wrap each end twice around the coil, then point the ends straight out, 5 cm each.
+  - Sand all of the coating off one end.
+  - Hold the coil upright. Sand only the top half of the other end.
+  - Hold a safety pin against each end of the battery with the rubber band, with the small loops up. Put a magnet on top of the battery.
+  - Rest the coil in the loops, close to the magnet. Give it a small push.
+
+figure: A side view of the motor. A battery lies flat with a safety pin standing at each end. A wire coil rests in the loops of the pins, above a magnet on the battery.
+
+results:
+  label: Change
+  columns: [Effect on speed or direction]
+  rows: [Magnet turned over, Second magnet added]
+
+questions:
+  - { ask: Why is only half of one end sanded?, lines: 2 }
+  - What two magnetic fields interact?
+  - Name one change that would make the motor stronger.
+
+notes: >-
+  Most failures are caused by poor sanding or an unbalanced coil. Remove the coil after 30 seconds; the wire and battery become hot.
+  Count the magnets and pins back in.
+prepare: Build one working motor to show. Check that the safety pins are bare metal and that the magnets stick to the battery.
+answers: >-
+  Turning the magnet over reverses the direction. A second magnet usually makes it faster.
+  Question 1: the current must be off for half of each turn. Otherwise the coil would be pulled back and would stop.
+  Question 2: the field of the magnet and the field of the coil when current flows.
+  Question 3: more turns, a stronger magnet, more current, or a coil closer to the magnet.

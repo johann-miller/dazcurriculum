@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: E33
 title: Rock Detectives
 bands: [elementary]
+minutes: 30
+
+objective: Test rocks and sort them like a geologist.
+
+materials:
+  - { item: rock-set, qty: 1 }
+  - { item: magnifying-glass, qty: 1 }
+  - { item: penny, qty: 1 }
+  - { item: nail-steel, qty: 1 }
+  - { item: vinegar, qty: 10 }
+  - { item: dropper, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Look at 4 rocks with the magnifying glass. Sort them your own way. Tell a partner your rule.
+  - Scratch each rock with a fingernail. If that leaves no mark, try the penny, then the nail.
+  - Put one drop of vinegar on each rock. Watch closely for small bubbles.
+  - Write what you find in the table.
+  - Sort the rocks again, using your tests.
+
+results:
+  label: Rock
+  columns: [Color, What scratched it?, "Bubbles? Yes or no"]
+  rows: ["1:", "2:", "3:", "4:"]
+
+questions:
+  - Which rock was the hardest? How do you know?
+  - Which rock had bubbles?
+  - Which test helped you the most?
+
+notes: Staff handle the nail for grades 1 and 2. Scratch away from fingers. Vinegar stings eyes. Rinse and dry the rocks afterward.
+prepare: >-
+  Number the rocks in each set. Include limestone, chalk or marble, which bubble, and granite, which is hard. Sandstone, slate and pumice also work well.
+  Test the bubbling rock first; warm vinegar or a fresh scratch makes the bubbles easier to see.
+answers: >-
+  Question 1: the rock that the nail does not scratch, usually granite.
+  Question 2: limestone, chalk or marble. They contain a mineral (calcite) that reacts with acid and gives off carbon dioxide.

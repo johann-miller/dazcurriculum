@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: H26
 title: Penny Battery
 bands: [high]
+minutes: 30
+
+objective: Build a battery from coins and washers, and relate its voltage to the number of cells.
+
+materials:
+  - { item: penny, qty: 6 }
+  - { item: washer-zinc, qty: 6 }
+  - { item: cardboard-thin, qty: 1 }
+  - { item: vinegar, qty: 30 }
+  - { item: salt, qty: 5 }
+  - { item: cup-paper, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+  - { item: multimeter, qty: 1 }
+  - { item: led-red, qty: 1 }
+
+steps:
+  - Stir the salt into the vinegar. Cut 6 cardboard discs slightly smaller than a penny and soak them for 2 minutes.
+  - Blot the discs. They should be damp but not dripping.
+  - "Stack one cell from the bottom: washer, disc, penny. Measure the voltage from top to bottom."
+  - Add cells in the same order. Predict, then measure each time.
+  - "Touch the LED to the stack: long leg to the top penny, short leg to the bottom washer."
+
+results:
+  label: Voltage (V)
+  columns: [Predicted, Measured]
+  rows: [1 cell, 2 cells, 3 cells, 4 cells, 6 cells]
+
+questions:
+  - What is the average voltage of one cell?
+  - Liquid running down the side lowers the voltage. Why?
+  - "Which metal is oxidized: copper or zinc?"
+
+notes: Hold the stack straight with dry fingers. Rinse and dry the coins and washers afterward. Pour the liquid down the sink.
+answers: >-
+  Question 1: about 0.7 to 0.9 V. The LED should light with 3 or more cells.
+  Question 2: it connects the cells to each other and makes a short circuit around them.
+  Question 3: zinc, the plating on the washer.

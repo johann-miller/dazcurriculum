@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: M14
 title: Eclipse Models
 bands: [middle]
+minutes: 30
+
+objective: Model solar and lunar eclipses and explain why they are rare.
+
+materials:
+  - { item: modeling-clay, qty: 60 }
+  - { item: toothpick, qty: 2 }
+  - { item: tape-measure, qty: 1 }
+  - { item: flashlight, qty: 1 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Make a clay Earth 4 cm wide and a clay Moon 1 cm wide. Put each on a toothpick.
+  - Guess how far apart they should be. Then place them 120 cm apart, which is the true scale.
+  - Shine the flashlight along the line. Put the Moon's shadow on Earth.
+  - Put the Moon behind Earth, in its shadow.
+  - Raise the Moon 10 cm and try again.
+
+results:
+  label: Eclipse
+  columns: ["Order of Sun, Earth and Moon"]
+  rows: [Solar eclipse, Lunar eclipse]
+
+questions:
+  - How close was your first guess?
+  - How large is the shadow on Earth?
+  - The Moon's orbit is tilted. Why does this make eclipses rare?
+
+notes: Dim the room. Place the flashlight at least 3 m away. Never look at the Sun.
+answers: >-
+  Solar: Sun, Moon, Earth. Lunar: Sun, Earth, Moon.
+  Question 2: very small, so only a few places see a total solar eclipse.
+  Question 3: the Moon usually passes above or below the line.

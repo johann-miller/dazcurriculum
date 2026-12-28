@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: E35
 title: Paper Mountain Watershed
 bands: [elementary]
+minutes: 30
+
+objective: Show where rain goes and what it carries.
+
+materials:
+  - { item: paper, qty: 2 }
+  - { item: washable-markers-set, qty: 1 }
+  - { item: tray, qty: 1 }
+  - { item: spray-bottle, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Crumple the paper. Open it part way so that it makes mountains.
+  - Color the high edges blue.
+  - Color a farm brown, a road black and a town red.
+  - Set it on the tray. Guess where the water will go.
+  - Spray it like rain. Watch the colors.
+
+results:
+  label: Water
+  columns: [Where does it go?]
+  rows: [My guess, What happened]
+
+questions:
+  - Where did the water collect?
+  - What colors ended up in the lakes?
+  - Why does it matter what we drop on the ground?
+
+notes: Only washable markers run. Spray lightly.
+answers: >-
+  Question 1: in the low places.
+  Question 2: a mix of all the colors uphill of the lake.
+  Question 3: rain carries it into streams and lakes.

@@ -1,4 +1,35 @@
-dummy: true # Dummy data. Not written yet.
 id: H42
 title: Text Compression by Hand
 bands: [high]
+minutes: 30
+
+objective: Build a Huffman code and measure how much space it saves.
+
+materials:
+  - { item: index-card, qty: 9 }
+  - { item: pencil, qty: 1 }
+  - { item: paper, qty: 1 }
+
+steps:
+  - Count each letter in the message BANANA BANDANA. Count the space as well. Write one card for each symbol with its count.
+  - Join the two cards with the smallest counts. Write the total on a new card above them.
+  - Repeat until one card is left. This makes a tree.
+  - Label each left branch 0 and each right branch 1. Read the code for each symbol.
+  - Encode the message. Count the bits.
+
+results:
+  label: Method
+  columns: [Bits used]
+  rows: [8 bits per symbol, 3 bits per symbol, Huffman code]
+
+questions:
+  - Which symbol got the shortest code?
+  - Why can the code be read without spaces between symbols?
+  - When would this method save almost nothing?
+
+notes: Do the first join together as an example.
+answers: >-
+  Counts: A 6, N 4, B 2, D 1, space 1. Bits: 112, 42 and 28. The codes may differ, but the total is always 28.
+  Question 1: A.
+  Question 2: no code is the beginning of another.
+  Question 3: when all symbols are equally common.

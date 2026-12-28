@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: H48
 title: Chaos Game Fractals
 bands: [high]
+minutes: 30
+
+objective: Create an ordered pattern from random moves.
+
+materials:
+  - { item: paper, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: die, qty: 1 }
+  - { item: pen-fine, qty: 1 }
+  - { item: transparency-or-tracing-paper, qty: 1 }
+
+steps:
+  - Mark a large triangle, the same size for every group. Number its corners 1-2, 3-4 and 5-6.
+  - Start at any point. Roll the die.
+  - Move half of the distance to that corner. Mark a dot on the tracing paper.
+  - Repeat 50 times. Erase or ignore the first 5 dots.
+  - Stack the tracings of all groups. Look for empty areas.
+
+results:
+  label: Pattern
+  columns: [What I see]
+  rows: [My 50 dots, All groups together]
+
+questions:
+  - Where are there no dots?
+  - How can random moves make a regular shape?
+  - What would you change to make a different pattern?
+
+notes: >-
+  One set of 50 dots does not show the pattern clearly; at least 6 groups are needed. Give all groups the same corner marks.
+prepare: >-
+  Draw one triangle with its three corners marked, and copy it so that every group uses the same size.
+answers: >-
+  All groups together form the Sierpinski triangle.
+  Question 1: in the middle triangle, and in the middle of each smaller triangle.
+  Question 2: the rule is regular, although the order of the corners is random.
+  Question 3: the number of corners, or the fraction of the distance.

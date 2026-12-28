@@ -1,4 +1,32 @@
-dummy: true # Dummy data. Not written yet.
 id: M45
 title: Maze Algorithms
 bands: [middle]
+minutes: 30
+
+objective: Write rules that solve any maze, and test where they fail.
+
+materials:
+  - { item: graph-paper, qty: 2 }
+  - { item: pencil, qty: 1 }
+  - { item: colored-pencil, qty: 2 }
+
+steps:
+  - Draw a maze 10 by 10 with one entrance and one exit on the outside edge.
+  - "Trade mazes. Follow this rule only: keep your right hand on the wall."
+  - Count the steps.
+  - "Follow a second rule: at a dead end, go back and mark the path."
+  - Draw a maze where the right-hand rule fails.
+
+results:
+  label: Steps
+  columns: [Right hand, Mark dead ends]
+  rows: [Maze 1, Maze 2]
+
+questions:
+  - Did both rules reach the exit?
+  - Which was shorter?
+  - What feature makes the right-hand rule fail?
+
+notes: Draw mazes along the grid lines, with paths one square wide.
+answers: >-
+  Question 3: a start or goal inside walls that are not connected to the outside wall.

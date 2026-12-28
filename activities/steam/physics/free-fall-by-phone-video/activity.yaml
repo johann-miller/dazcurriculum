@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H23
 title: Free Fall by Phone Video
 bands: [high]
+minutes: 30
+
+objective: Measure the acceleration due to gravity from slow-motion video.
+
+materials:
+  - { item: phone-with-slow-motion-video, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: tennis-ball, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+  - { item: graph-paper, qty: 1 }
+  - { item: calculator, qty: 1 }
+
+steps:
+  - Tape the measure to a wall, up to 2 m.
+  - Hold the phone level, 2 m from the wall. Record the ball falling beside the tape in slow motion.
+  - Step through the video. Find the release frame.
+  - Read the position every 24 frames at 240 frames per second. That is every 0.1 s.
+  - Graph distance against time squared. Acceleration = 2 x slope.
+
+results:
+  label: Fall
+  columns: [Distance (m), Time squared (s^2)]
+  rows: [0.1 s, 0.2 s, 0.3 s, 0.4 s, 0.5 s]
+
+questions:
+  - How close is your value to 9.8 m/s^2?
+  - Why graph against time squared?
+  - How does the camera angle cause error?
+
+notes: >-
+  Film only the ball and the wall, with no students in view. Staff devices are preferred where phones are restricted.
+answers: >-
+  Distances: 0.05, 0.20, 0.44, 0.78 and 1.23 m.
+  Question 2: d = 1/2 g t squared, so the graph is a straight line with slope g/2.
+  Question 3: when the camera is not level with the ball, the reading on the tape is shifted.

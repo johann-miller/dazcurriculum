@@ -1,4 +1,33 @@
-dummy: true # Dummy data. Not written yet.
 id: E12
 title: Invisible Ink
 bands: [elementary]
+minutes: 30
+
+objective: Write a secret message and use chemistry to make it appear.
+
+materials:
+  - { item: baking-soda, qty: 5 }
+  - { item: purple-grape-juice-concentrate, qty: 15 }
+  - { item: cotton-swab, qty: 3 }
+  - { item: paper, qty: 2 }
+  - { item: cup-clear-small, qty: 2 }
+  - { item: white-crayon, qty: 1 }
+  - { item: watercolor-paint, qty: 1 }
+  - { item: paintbrush, qty: 1 }
+
+steps:
+  - Mix 1 teaspoon of baking soda with 2 teaspoons of water.
+  - Write a message with a swab. Let it dry.
+  - Write a second message with the white crayon.
+  - Trade papers. Paint grape juice on the first message.
+  - Paint watercolor on the second message.
+
+questions:
+  - How did the grape juice show the message?
+  - Why did the paint not stick to the crayon?
+  - Which way was easier to read?
+
+notes: Grape juice stains. Test the paper beforehand; thin paper wrinkles.
+answers: >-
+  Question 1: the juice changes color where it touches the baking soda, which is a base.
+  Question 2: crayon is wax, and wax keeps water away.

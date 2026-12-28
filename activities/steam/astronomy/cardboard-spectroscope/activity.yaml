@@ -1,4 +1,43 @@
-dummy: true # Dummy data. Not written yet.
 id: H13
 title: Cardboard Spectroscope
 bands: [high]
+minutes: 30
+
+objective: Build a spectroscope and use it to tell light sources apart.
+
+materials:
+  - { item: paper-tube, qty: 1 }
+  - { item: diffraction-grating-film-3-cm-square, qty: 1 }
+  - { item: construction-paper-black, qty: 1 }
+  - { item: foil-15, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+  - { item: scissors, qty: 1 }
+  - { item: light-sources, qty: 1, shared: true }
+  - { item: colored-pencil, qty: 6 }
+
+steps:
+  - Cover one end of the tube with black paper. Cut a small window in it.
+  - Tape two straight foil edges over the window to leave a slit 1 mm wide.
+  - Hold the grating at the other end. Turn it until the spectrum appears to the side of the slit. Tape it.
+  - View each source. Draw what you see.
+  - Decide whether each spectrum is continuous or has lines.
+
+figure: A tube with foil and a narrow slit at the end toward the light, and the grating at the end toward the eye.
+
+results:
+  label: Source
+  columns: [Continuous or lines?, Colors missing or bright]
+  rows: [Incandescent, White LED, Fluorescent, Sky]
+
+questions:
+  - Which source showed separate lines?
+  - What do the lines indicate about the source?
+  - How do astronomers use this to find what stars are made of?
+
+notes: Never point it at the Sun; view the open sky away from the Sun. Hold the film by its edges.
+prepare: >-
+  Cut the grating film into squares; hold it by the edges. Compact fluorescent bulbs may be hard to find; many ceiling lights are fluorescent.
+answers: >-
+  Incandescent light is continuous. A white LED is continuous with a strong blue part and a weak blue-green part. Fluorescent light has separate bright lines. The sky is continuous.
+  Question 2: each element gives off its own set of lines.
+  Question 3: they match the lines in starlight to known elements.

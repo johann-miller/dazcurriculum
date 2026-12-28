@@ -1,0 +1,16 @@
+% series-and-parallel-circuits
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.27in,y=0.27in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \node[anchor=south] at (2,2.6) {\textbf{Series}};
+ \draw (0,1.12)--(0,2.2)--(4,2.2)--(4,0)--(0,0)--(0,0.88);
+ \draw[line width=0.5pt] (-0.45,1.12)--(0.45,1.12); \draw[line width=1.4pt] (-0.25,0.88)--(0.25,0.88);
+ \draw[fill=white] (2,2.2) circle (0.4); \draw (1.72,1.9200000000000002)--(2.2800000000000002,2.4800000000000004) (1.72,2.4800000000000004)--(2.2800000000000002,1.9200000000000002);
+ \draw[fill=white] (4,1.1) circle (0.4); \draw (3.7199999999999998,0.8200000000000001)--(4.28,1.3800000000000001) (3.7199999999999998,1.3800000000000001)--(4.28,0.8200000000000001);
+ \node[anchor=south] at (2,-1.3) {\textbf{Parallel}};
+ \draw (0,-2.88)--(0,-1.6)--(4,-1.6)--(4,-4.4)--(0,-4.4)--(0,-3.12) (2.1,-1.6)--(2.1,-4.4);
+ \draw[line width=0.5pt] (-0.45,-2.88)--(0.45,-2.88); \draw[line width=1.4pt] (-0.25,-3.12)--(0.25,-3.12);
+ \draw[fill=white] (2.1,-3) circle (0.4); \draw (1.82,-3.2800000000000002)--(2.38,-2.7199999999999998) (1.82,-2.7199999999999998)--(2.38,-3.2800000000000002);
+ \draw[fill=white] (4,-3) circle (0.4); \draw (3.7199999999999998,-3.2800000000000002)--(4.28,-2.7199999999999998) (3.7199999999999998,-2.7199999999999998)--(4.28,-3.2800000000000002);
+ \fill (2.1,-1.6) circle (0.07) (2.1,-4.4) circle (0.07);
+ \node[anchor=east] at (-0.5,1) {battery}; \node[anchor=east] at (-0.5,-3) {battery};
+ \node[anchor=west] at (4.45,1.1) {bulb}; \node[anchor=west] at (4.45,-3) {bulb};
+\end{tikzpicture}

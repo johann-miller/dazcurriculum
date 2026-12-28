@@ -1,4 +1,28 @@
-dummy: true # Dummy data. Not written yet.
 id: E45
 title: Pixel Pictures
 bands: [elementary]
+minutes: 30
+
+objective: Send a picture using only numbers.
+
+materials:
+  - { item: graph-paper, qty: 2 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Draw a box 8 squares wide and 8 squares tall. Color some squares to make a simple picture.
+  - "For each row, count the squares: white first, then black, then white."
+  - Write the numbers. If a row starts with black, write 0 first.
+  - Give only the numbers to a partner.
+  - Your partner draws the picture. Compare.
+
+questions:
+  - Was the picture the same?
+  - What happened if one number was wrong?
+  - Why is a row of all white easy to send?
+
+notes: >-
+  Example row: 2 white, 3 black, 3 white is written 2, 3, 3. Each row must add up to 8, which is the check.
+answers: >-
+  Question 2: part of that row was wrong.
+  Question 3: it is only one number, 8.

@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H04
 title: Syringe Hydraulic Lift
 bands: [high]
+minutes: 30
+
+objective: Use two syringes to multiply force and compare the result with Pascal's principle.
+
+materials:
+  - { item: syringe-10-ml-no-needle, qty: 1 }
+  - { item: syringe-60-ml-no-needle, qty: 1 }
+  - { item: vinyl-tubing-fits-syringes, qty: 30 }
+  - { item: textbook, qty: 3 }
+  - { item: ruler, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Measure the inside diameter of each syringe. Calculate the areas and their ratio.
+  - Fill the syringes and tubing with water. Remove the air bubbles.
+  - Push the small plunger 4 cm. Measure how far the large one moves.
+  - Set a book on the large plunger and lift it with the small one.
+  - Exchange the syringes and feel the difference.
+
+results:
+  label: Plunger
+  columns: [Diameter (cm), Area (cm^2), Distance moved (cm)]
+  rows: [Small, Large]
+
+questions:
+  - How does the distance ratio compare with the area ratio?
+  - Is work saved? Explain.
+  - Why does an air bubble reduce performance?
+
+notes: Tubing must fit tightly. Check that site rules permit syringes without needles.
+prepare: Test one set for leaks, and check that the tubing fits both syringes.
+answers: >-
+  Question 1: they are equal, but inverted: the small plunger moves farther by the ratio of the areas.
+  Question 2: no; the force is larger but the distance is smaller.
+  Question 3: air compresses, so part of the motion is lost.

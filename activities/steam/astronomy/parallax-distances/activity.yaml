@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: H14
 title: Parallax Distances
 bands: [high]
+minutes: 30
+
+objective: Measure distance without touching the object, as astronomers do for nearby stars.
+
+materials:
+  - { item: protractor, qty: 1 }
+  - { item: straw, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: cardboard-medium, qty: 1, reusable: false }
+  - { item: tape-measure, qty: 1 }
+  - { item: calculator, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+
+steps:
+  - Pin the straw to the center of the protractor on the cardboard. This is a sight.
+  - Mark a baseline 2 m long on the floor. Choose an object 3 to 8 m away, opposite the middle.
+  - From each end, measure the angle between the baseline and the object.
+  - Calculate p = 180 - angle 1 - angle 2.
+  - Calculate distance = (1 m) / tan(p / 2). Check it with the tape measure.
+
+figure: A triangle. The baseline is 2 m long with angle 1 at the left end and angle 2 at the right end. The object is at the top, where the angle is p.
+
+results:
+  label: Object
+  columns: [Angle 1, Angle 2, p, Calculated (m), Measured (m)]
+  rows: [Object 1, Object 2, Object 3]
+
+questions:
+  - How does the percent error change with distance?
+  - Why would a longer baseline help?
+  - What baseline do astronomers use for stars?
+
+notes: Measure angles from the baseline and read them to the nearest degree.
+answers: >-
+  Question 1: it grows, because p becomes small. An error of 1 degree is about 3% at 3 m and 7% at 8 m.
+  Question 2: it makes p larger.
+  Question 3: the diameter of Earth's orbit, about 300 million km.

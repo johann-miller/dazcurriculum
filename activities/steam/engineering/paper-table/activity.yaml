@@ -1,4 +1,35 @@
-dummy: true # Dummy data. Not written yet.
 id: M05
 title: Paper Table
 bands: [middle]
+minutes: 30
+
+objective: Build a table from newspaper that supports a stack of books.
+
+materials:
+  - { item: newspaper, qty: 8 }
+  - { item: masking-tape, qty: 100 }
+  - { item: cardboard-medium, qty: 1, reusable: false }
+  - { item: textbook, qty: 5 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Roll a sheet of newspaper tightly from the corner into a tube. Tape it. Press down on it.
+  - Make at least 6 more tubes.
+  - Join the tubes into legs at least 20 cm tall. Use triangles to brace them.
+  - Tape the cardboard on top.
+  - Add books one at a time.
+
+results:
+  label: Table
+  columns: [Height (cm), Books held]
+  rows: [Test 1, Test 2]
+
+questions:
+  - How does a tube differ from a flat sheet under load?
+  - Did the legs buckle or lean?
+  - Where did bracing help most?
+
+notes: Keep feet clear of falling books.
+answers: >-
+  Question 1: a tube spreads the load around its shape and does not fold easily.
+  Question 3: diagonal braces between the legs stop them from leaning.

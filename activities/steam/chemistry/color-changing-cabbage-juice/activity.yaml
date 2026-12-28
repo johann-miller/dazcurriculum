@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: E09
 title: Color-Changing Cabbage Juice
 bands: [elementary]
+minutes: 30
+
+objective: Use a natural indicator to sort liquids into acids and bases.
+
+materials:
+  - { item: red-cabbage, qty: 75 }
+  - { item: cup-clear-small, qty: 5 }
+  - { item: lemon-juice, qty: 15 }
+  - { item: vinegar, qty: 15 }
+  - { item: baking-soda, qty: 2 }
+  - { item: dish-soap, qty: 5 }
+  - { item: dropper, qty: 1 }
+  - { item: plastic-spoon, qty: 1 }
+
+steps:
+  - Pour cabbage juice into 5 cups. Keep one cup plain.
+  - Guess what color each will turn.
+  - Add lemon juice, vinegar, baking soda and soap to the other cups, one in each.
+  - Stir and look at the colors.
+  - Mix the vinegar cup and the baking soda cup slowly.
+
+results:
+  label: Color
+  columns: [My guess, What I saw]
+  rows: [Lemon juice, Vinegar, Baking soda, Soap]
+
+questions:
+  - Which ones turned pink? Those are acids.
+  - Which ones turned blue or green? Those are bases.
+  - What happened when you mixed two cups?
+
+notes: Nothing is tasted. The juice stains clothing.
+prepare: >-
+  Soak chopped red cabbage in hot water for 15 minutes and strain. One cabbage makes about 2 L. Keeps 3 days in a refrigerator.
+answers: >-
+  Lemon juice and vinegar turn pink or red. Baking soda turns blue or green. Dish soap may change only slightly, since many brands are nearly neutral.
+  Question 3: it fizzed, and the color moved back toward purple.

@@ -1,4 +1,42 @@
-dummy: true # Dummy data. Not written yet.
 id: H08
 title: Vitamin C Titration
 bands: [high]
+minutes: 30
+
+objective: Compare the vitamin C content of drinks by counting drops.
+
+materials:
+  - { item: vitamin-c-tablet, qty: 1, shared: true }
+  - { item: cornstarch, qty: 1 }
+  - { item: povidone-iodine, qty: 1 }
+  - { item: dropper, qty: 3 }
+  - { item: cup-clear-small, qty: 4 }
+  - { item: paper, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+  - { item: light-colored-fruit-juice, qty: 20 }
+  - { item: gloves-disposable-pair, qty: 1 }
+
+steps:
+  - Put 20 drops of vitamin C solution in a cup. Add 5 drops of starch and 10 mL of water.
+  - Add iodine one drop at a time. Swirl. Count until a blue-black color stays for 15 seconds.
+  - Repeat with each juice, using the same iodine dropper.
+  - Repeat with water as a control.
+  - "Calculate: vitamin C (mg/mL) = drops for juice divided by drops for the standard."
+
+results:
+  label: Titration
+  columns: [Drops, Vitamin C (mg/mL)]
+  rows: [Standard (1 mg/mL), Juice 1, Juice 2, Water]
+
+questions:
+  - Which drink had the most vitamin C?
+  - Why does the color appear only after the vitamin C is used up?
+  - How does your value compare with the label?
+
+notes: >-
+  Goggles and gloves: iodine stains and irritates. Use light-colored juice. Rinse the small amounts down the sink with water.
+prepare: >-
+  Dissolve one 500 mg vitamin C tablet in 500 mL water. Boil 1 g cornstarch in 100 mL water and cool. Dilute pharmacy povidone-iodine 1 part to 10 parts water. Test the drop count beforehand; about 20 minutes for the room.
+answers: >-
+  Question 2: vitamin C turns iodine colorless. Once it is used up, the iodine reacts with the starch.
+  Question 3: differences come from drop size, age of the juice and other substances in it.

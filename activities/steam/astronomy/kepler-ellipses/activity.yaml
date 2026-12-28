@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H17
 title: Kepler Ellipses
 bands: [high]
+minutes: 30
+
+objective: Draw orbits and find how eccentricity describes their shape.
+
+materials:
+  - { item: cardboard-medium, qty: 1, reusable: false }
+  - { item: paper, qty: 2 }
+  - { item: pushpin, qty: 2 }
+  - { item: string, qty: 30 }
+  - { item: pencil, qty: 1 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Tie a loop of string about 24 cm around. Put 2 pins 2 cm apart through the paper.
+  - Keep the loop tight and draw the ellipse.
+  - Move the pins to 6 cm and 9 cm apart and draw again.
+  - Measure the longest width of each.
+  - Eccentricity e = distance between pins divided by longest width.
+
+results:
+  label: Ellipse
+  columns: [Pin distance (cm), Longest width (cm), e]
+  rows: [2 cm, 6 cm, 9 cm]
+
+questions:
+  - What shape results when e = 0?
+  - Earth's e is 0.017. Which drawing is closest?
+  - Where on the orbit does a planet move fastest?
+
+notes: Put cardboard under the paper to protect the table from pins.
+answers: >-
+  e is about 0.09, 0.33 and 0.60.
+  Question 1: a circle.
+  Question 2: the 2 cm drawing, although Earth's orbit is rounder still.
+  Question 3: nearest the Sun.

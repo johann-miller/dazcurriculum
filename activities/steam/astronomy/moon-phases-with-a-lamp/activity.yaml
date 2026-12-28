@@ -1,4 +1,33 @@
-dummy: true # Dummy data. Not written yet.
 id: E13
 title: Moon Phases With a Lamp
 bands: [elementary]
+minutes: 30
+
+objective: Show why the Moon seems to change shape.
+
+materials:
+  - { item: foam-ball-5-cm, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: lamp-led, qty: 1, shared: true }
+
+steps:
+  - Push the pencil into the ball. The ball is the Moon and your head is Earth.
+  - Face the lamp, which is the Sun. Hold the Moon out in front of you, a little above your head.
+  - Turn slowly to your left. Watch the bright part of the Moon.
+  - Stop at each quarter turn and write which part is bright.
+  - Find the new Moon and the full Moon.
+
+results:
+  label: Moon
+  columns: [Which part is bright?]
+  rows: [Facing the lamp, Quarter turn, Back to the lamp, Three-quarter turn]
+
+questions:
+  - When was the Moon all dark?
+  - When was it all bright?
+  - Does the Moon make its own light?
+
+notes: Requires a dark room. Children must not touch or stare at the bulb.
+answers: >-
+  None (new Moon), right half, all (full Moon), left half.
+  Question 3: no. It reflects light from the Sun.

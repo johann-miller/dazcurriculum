@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: H06
 title: Origami Load Test
 bands: [high]
+minutes: 30
+
+objective: Compare how folding changes the strength of one sheet of paper.
+
+materials:
+  - { item: paper, qty: 4 }
+  - { item: textbook, qty: 6 }
+  - { item: masking-tape, qty: 30 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+
+steps:
+  - "Predict the ranking of four columns: round, triangular, square and accordion."
+  - Cut each sheet to 10 cm by 28 cm. Fold one of each shape, 10 cm tall. Close the edge with tape.
+  - Set a book flat on top. Add books slowly.
+  - Record the load at failure.
+  - Look at each one and find where it buckled.
+
+results:
+  label: Books held
+  columns: [Prediction, Result]
+  rows: [Round, Triangular, Square, Accordion]
+
+questions:
+  - Which shape held the most, and how did it fail?
+  - All used the same paper. What changed?
+  - Where is folded or corrugated material used?
+
+notes: Accuracy depends on flat, even edges.
+answers: >-
+  Round is usually the strongest tube, because it has no flat faces to buckle.
+  Question 2: only the shape.
+  Question 3: cardboard boxes, metal roofs and packaging.

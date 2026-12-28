@@ -123,3 +123,618 @@ toy-car:
 tub:
   name: Plastic tub
   reusable: true
+alligator-lead:
+  name: Alligator clip lead
+  reusable: true
+aluminum-can:
+  name: Empty aluminum can
+  reusable: true
+battery-9v:
+  name: 9 V battery
+  reusable: true
+battery-9v-clip:
+  name: 9 V battery clip with wires
+  reusable: true
+battery-aa:
+  name: AA battery
+  reusable: true
+battery-d:
+  name: D battery
+  reusable: true
+battery-holder-2aa:
+  name: Battery holder, 2 AA
+  reusable: true
+battery-holder-4aa:
+  name: Battery holder, 4 AA, with wires
+  reusable: true
+binder-clip-small:
+  name: Small binder clip
+  reusable: true
+breadboard:
+  name: Small breadboard
+  reusable: true
+bulb-1-5v:
+  name: Mini bulb, 1.5 V
+  reusable: true
+bulb-2-5v:
+  name: Mini bulb in holder, 2.5 V
+  reusable: true
+cardboard-thin:
+  name: Thin cardboard, 10 cm square
+coin-cell:
+  name: Coin cell battery, CR2032
+copper-strip:
+  name: Copper strip or thick wire, 5 cm
+  reusable: true
+copper-tape:
+  name: Copper tape, 5 mm wide
+  unit: [cm, cm]
+clear-tape:
+  name: Clear tape
+  unit: [cm, cm]
+cloth-wool:
+  name: Wool cloth
+  reusable: true
+dough-salt:
+  name: Salt modeling dough, wheat-free
+  unit: [g, g]
+foil-15:
+  name: Aluminum foil, 15 cm square
+galvanized-nail:
+  name: Galvanized nail
+  reusable: true
+iron-nail:
+  name: Iron nail, 8 cm
+  reusable: true
+led-5mm:
+  name: LED, 5 mm
+led-10mm:
+  name: LED, 10 mm
+  reusable: true
+led-red:
+  name: Red LED, 5 mm
+  reusable: true
+led-set:
+  name: LED set (red, yellow, green, blue)
+  reusable: true
+lemon:
+  name: Lemon
+magnet-ceramic:
+  name: Ceramic disc magnet
+  reusable: true
+magnet-wire:
+  name: Enameled magnet wire, 22 gauge
+  unit: [cm, cm]
+marker:
+  name: Marker
+  reusable: true
+multimeter:
+  name: Multimeter
+  reusable: true
+pencil-6b:
+  name: Soft pencil, 6B or softer
+  reusable: true
+puffed-rice:
+  name: Puffed rice cereal
+  unit: [g, g]
+resistor-1k:
+  name: Resistor, 1 kilohm
+  reusable: true
+safety-pin-large:
+  name: Large safety pin
+  reusable: true
+salt:
+  name: Salt
+  unit: [g, g]
+sandpaper-small:
+  name: Sandpaper, small piece
+string:
+  name: String
+  unit: [cm, cm]
+tissue-paper:
+  name: Tissue paper
+  unit: [sheet, sheets]
+vinegar:
+  name: Vinegar
+  unit: [mL, mL]
+washer-zinc:
+  name: Zinc-plated washer, penny size
+  reusable: true
+wire-22:
+  name: Insulated wire, 22 gauge
+  unit: [cm, cm]
+  reusable: true
+wire-20cm:
+  name: Insulated wire, 20 cm, bare ends
+  reusable: true
+baking-soda:
+  name: Baking soda
+  unit: [g, g]
+bottle-half:
+  name: 500 mL plastic bottle, cut in half
+  reusable: true
+bromothymol-blue:
+  name: Bromothymol blue indicator
+  unit: [bottle, bottles]
+cardboard-medium:
+  name: Sturdy cardboard, 20 x 28 cm
+  reusable: true
+charcoal:
+  name: Activated charcoal, aquarium type
+  unit: [g, g]
+clothespin:
+  name: Clothespin
+  reusable: true
+coffee-filter:
+  name: Coffee filter
+construction-paper-black:
+  name: Black construction paper
+  unit: [sheet, sheets]
+cotton-ball:
+  name: Cotton ball
+crayon-old:
+  name: Old crayon
+cup-clear-large:
+  name: Clear plastic cup, large
+  reusable: true
+foam-sheet:
+  name: Craft foam sheet, 10 x 15 cm
+  reusable: true
+gravel:
+  name: Gravel
+  unit: [g, g]
+  reusable: true
+hairspray:
+  name: Aerosol hairspray
+  unit: [can, cans]
+ice:
+  name: Ice cubes
+jar-glass:
+  name: Glass jar with metal lid, 1 L
+  reusable: true
+lamp-heat:
+  name: Lamp with incandescent bulb, 60 W
+  reusable: true
+leaves:
+  name: Dry leaves or grass clippings
+  unit: [handful, handfuls]
+magnifying-glass:
+  name: Magnifying glass
+  reusable: true
+marshmallow-mini:
+  name: Mini marshmallows
+nail-steel:
+  name: Steel nail
+  reusable: true
+plastic-bowl:
+  name: Plastic bowl
+  reusable: true
+plastic-knife:
+  name: Plastic knife
+  reusable: true
+plastic-wrap:
+  name: Plastic wrap, 15 cm piece
+pushpin:
+  name: Pushpin
+  reusable: true
+rock-set:
+  name: Set of rock samples
+  reusable: true
+rubber-band:
+  name: Rubber band
+sand:
+  name: Washed sand
+  unit: [g, g]
+  reusable: true
+soil:
+  name: Garden soil
+  unit: [mL, mL]
+  reusable: true
+spaghetti:
+  name: Dry spaghetti
+  unit: [piece, pieces]
+straw:
+  name: Plastic straw
+thermometer:
+  name: Thermometer
+  reusable: true
+tray:
+  name: Plastic tray
+  reusable: true
+bucket:
+  name: Bucket of water
+  reusable: true
+wood-block:
+  name: Wood block
+  reusable: true
+adding-machine-tape:
+  name: Adding machine tape
+  unit: [cm, cm]
+antacid-tablet-effervescent:
+  name: Antacid tablet, effervescent
+bare-copper-or-craft-wire-16-gauge:
+  name: Bare copper or craft wire, 16 gauge
+  unit: [cm, cm]
+  reusable: true
+bean-set:
+  name: Dry beans, 3 colors, 50 of each
+  reusable: true
+binder-clip-large:
+  name: Binder clip, large
+  reusable: true
+brass-fastener:
+  name: Brass fastener
+buzzer-3-v:
+  name: Buzzer, 3 V
+  reusable: true
+calcium-chloride-ice-melt:
+  name: Calcium chloride, ice melt
+  unit: [g, g]
+cardboard-sheet-about-10-x-20-cm:
+  name: Cardboard sheet, about 10 x 20 cm
+cardstock-strip-5-x-60-cm:
+  name: Cardstock strip, 5 x 60 cm
+citric-acid:
+  name: Citric acid
+  unit: [g, g]
+clear-nail-polish:
+  name: Clear nail polish
+  unit: [mL, mL]
+clear-or-white-school-glue:
+  name: Clear or white school glue
+  unit: [mL, mL]
+clear-plastic-container-shoebox-size:
+  name: Clear plastic container, shoebox size
+  reusable: true
+clear-soda:
+  name: Clear soda
+  unit: [mL, mL]
+close-up-picture:
+  name: Close-up picture
+  reusable: true
+colored-pencil:
+  name: Colored pencil
+  reusable: true
+colored-sand:
+  name: Colored sand
+  unit: [g, g]
+compass-drawing:
+  name: Compass, drawing
+  reusable: true
+construction-paper:
+  name: Construction paper
+contact-lens-solution-with-boric-acid:
+  name: Contact lens solution, with boric acid
+  unit: [mL, mL]
+copper-or-aluminum-pipe-1-m-2-cm-wide:
+  name: Copper or aluminum pipe, 1 m, 2 cm wide
+  reusable: true
+cork-or-foam-hub:
+  name: Cork or foam hub
+  reusable: true
+cornstarch:
+  name: Cornstarch
+  unit: [g, g]
+cotton-swab:
+  name: Cotton swab
+craft-stick:
+  name: Craft stick
+dental-floss-unflavored:
+  name: Dental floss, unflavored
+  unit: [cm, cm]
+die:
+  name: Die
+  reusable: true
+diffraction-grating-film-3-cm-square:
+  name: Diffraction grating film, 3 cm square
+  reusable: true
+dry-rice:
+  name: Dry rice
+  unit: [g, g]
+dry-yeast:
+  name: Dry yeast
+  unit: [g, g]
+elastic-cord:
+  name: Elastic cord
+  unit: [cm, cm]
+energy-stick:
+  name: Energy stick (touch-circuit science toy)
+  reusable: true
+eraser:
+  name: Eraser
+  reusable: true
+fan:
+  name: Fan
+  reusable: true
+film-canister-snap-in-lid:
+  name: Film canister, snap-in lid
+  reusable: true
+flashlight:
+  name: Flashlight
+  reusable: true
+foam-ball-2-5-cm:
+  name: Foam ball, 2.5 cm
+  reusable: true
+foam-ball-5-cm:
+  name: Foam ball, 5 cm
+  reusable: true
+food-coloring-set:
+  name: Food coloring set, 4 colors
+  reusable: true
+funnel:
+  name: Funnel
+  reusable: true
+gloves-disposable-pair:
+  name: Gloves, disposable, pair
+gloves-or-towel:
+  name: Warm gloves or a towel
+  reusable: true
+glue-stick:
+  name: Glue stick
+  reusable: true
+googly-eye:
+  name: Googly eye
+graduated-cylinder-100-ml-plastic:
+  name: Graduated cylinder, 100 mL, plastic
+  reusable: true
+graph-paper-0-5-cm:
+  name: Graph paper, 0.5 cm
+half-and-half:
+  name: Half-and-half
+  unit: [mL, mL]
+hex-nut-fits-pipette:
+  name: Hex nut, fits pipette
+  reusable: true
+hole-punch:
+  name: Hole punch
+  reusable: true
+hula-hoop:
+  name: Hula hoop
+  reusable: true
+hydrogen-peroxide:
+  name: Hydrogen peroxide, 3%
+  unit: [mL, mL]
+ice-cube-blue:
+  name: Ice cube, blue
+index-card-two-color:
+  name: Index card, two-color
+kitchen-scale:
+  name: Kitchen scale
+  reusable: true
+lamp-led:
+  name: Lamp with bare or globe LED bulb
+  reusable: true
+leaf-fresh:
+  name: Fresh leaf
+lemon-juice:
+  name: Lemon juice
+  unit: [mL, mL]
+light-colored-fruit-juice:
+  name: Light-colored fruit juice
+  unit: [mL, mL]
+light-point:
+  name: Phone light or small bare LED light
+  reusable: true
+light-sources:
+  name: Set of lights (LED, fluorescent, incandescent)
+  reusable: true
+lotion-pump:
+  name: Lotion pump
+  reusable: true
+markers-black:
+  name: Set of 3 black washable markers, different brands
+  reusable: true
+marshmallow-large:
+  name: Marshmallow, large
+measuring-cup:
+  name: Measuring cup
+  reusable: true
+measuring-spoons:
+  name: Measuring spoons
+  reusable: true
+mirror-small:
+  name: Mirror, small
+  reusable: true
+neodymium-magnet-fits-pipe:
+  name: Neodymium magnet, fits pipe
+  reusable: true
+newspaper:
+  name: Newspaper
+paintbrush:
+  name: Paintbrush
+  reusable: true
+paper-bag:
+  name: Paper bag
+  reusable: true
+paper-cup-with-lid:
+  name: Paper cup, with lid
+  reusable: true
+paper-plate:
+  name: Paper plate
+paper-plate-deep:
+  name: Paper plate, deep
+paper-tube:
+  name: Paper tube
+patterned-fabric-or-paper-50-cm:
+  name: Patterned fabric or paper, 50 cm
+  reusable: true
+pen-fine:
+  name: Pen, fine
+  reusable: true
+ph-strip:
+  name: pH test strip, 0 to 14
+phone-with-slow-motion-video:
+  name: Phone with slow-motion video
+  reusable: true
+photoresistor:
+  name: Photoresistor
+  reusable: true
+pine-cone:
+  name: Pine cone
+  reusable: true
+pipe-cleaner:
+  name: Pipe cleaner
+plain-potato-chip:
+  name: Plain potato chip
+plastic-bag-grocery:
+  name: Plastic bag, grocery
+plastic-bottle-500-ml:
+  name: Plastic bottle, 500 mL
+  reusable: true
+plastic-bottle-500-ml-bottom-cut-off:
+  name: Plastic bottle, 500 mL, bottom cut off
+plastic-bottle-cap-with-hole:
+  name: Plastic bottle cap, with hole
+plastic-comb:
+  name: Plastic comb
+  reusable: true
+plastic-egg-snap-together:
+  name: Plastic egg, snap-together
+  reusable: true
+plastic-lid-smaller-than-cup:
+  name: Plastic lid, smaller than cup
+  reusable: true
+plastic-or-cardboard-tube-1-m:
+  name: Plastic or cardboard tube, 1 m
+  reusable: true
+plastic-pipette:
+  name: Plastic pipette
+plastic-spoon:
+  name: Plastic spoon
+pocket-microscope-60x-or-higher:
+  name: Pocket microscope, 60x or higher
+  reusable: true
+pony-bead-any-other-color:
+  name: Pony bead, any other color
+pony-bead-black:
+  name: Pony bead, black
+pony-bead-white:
+  name: Pony bead, white
+pony-beads-set-of-9-planet-colors:
+  name: Pony beads, set of 9 planet colors
+potato:
+  name: Potato
+protractor:
+  name: Protractor
+  reusable: true
+purple-grape-juice-concentrate:
+  name: Purple grape juice concentrate
+  unit: [mL, mL]
+resistor-10-kilohm:
+  name: Resistor, 10 kilohm
+  reusable: true
+resistor-2-2-kilohm:
+  name: Resistor, 2.2 kilohm
+  reusable: true
+ribbon-thin:
+  name: Ribbon, thin
+  unit: [cm, cm]
+rock-salt:
+  name: Rock salt
+  unit: [g, g]
+round-sticker:
+  name: Round sticker
+rubbing-alcohol:
+  name: Rubbing alcohol, 91%, ice cold
+  unit: [mL, mL]
+sandpaper-sheet:
+  name: Sandpaper sheet
+sandwich-bag-thin-no-zipper:
+  name: Sandwich bag, thin, no zipper
+small-dc-motor:
+  name: Small DC motor
+  reusable: true
+sponge-piece:
+  name: Sponge piece
+spray-bottle:
+  name: Spray bottle
+  reusable: true
+steel-nut-same-size-as-magnet:
+  name: Steel nut, same size as magnet
+  reusable: true
+steel-washer:
+  name: Steel washer
+  reusable: true
+steel-wool-pad-no-soap:
+  name: Steel wool pad, no soap
+strawberry-ripe-or-thawed:
+  name: Strawberry, ripe or thawed
+stretch-fabric-1-5-m-square:
+  name: Stretch fabric, 1.5 m square
+  reusable: true
+strip-cardboard:
+  name: Cardboard strip, 2 x 20 cm, punched
+strip-cardstock:
+  name: Cardstock strip, 2 x 15 cm, punched
+sugar:
+  name: Sugar
+  unit: [g, g]
+syringe-10-ml-no-needle:
+  name: Syringe, 10 mL, no needle
+  reusable: true
+syringe-60-ml-no-needle:
+  name: Syringe, 60 mL, no needle
+  reusable: true
+tennis-ball:
+  name: Tennis ball
+  reusable: true
+toothpick:
+  name: Toothpick
+transparency-or-tracing-paper:
+  name: Transparency or tracing paper
+tweezers:
+  name: Tweezers
+  reusable: true
+twist-tie:
+  name: Twist tie
+vanilla-extract:
+  name: Vanilla extract
+  unit: [mL, mL]
+vegetable-shortening:
+  name: Vegetable shortening
+  unit: [g, g]
+  reusable: true
+vinyl-tubing-fits-syringes:
+  name: Vinyl tubing, fits syringes
+  unit: [cm, cm]
+  reusable: true
+washable-markers-set:
+  name: Washable markers, set
+  reusable: true
+washable-paint:
+  name: Washable paint
+  unit: [mL, mL]
+watercolor-paint:
+  name: Watercolor paint
+  reusable: true
+weight-1kg:
+  name: 1 kg weight
+  reusable: true
+wet-wipe:
+  name: Wet wipe
+white-crayon:
+  name: White crayon
+  reusable: true
+whole-milk:
+  name: Whole milk
+  unit: [mL, mL]
+wood-board-or-stiff-cardboard-50-cm:
+  name: Wood board or stiff cardboard, 50 cm
+  reusable: true
+wooden-skewer:
+  name: Wooden skewer
+zip-bag-gallon:
+  name: Zip bag, gallon
+zip-bag-quart:
+  name: Zip bag, quart
+  reusable: true
+zip-bag-sandwich:
+  name: Zip bag, sandwich
+red-cabbage:
+  name: Red cabbage, for juice
+  unit: [g, g]
+povidone-iodine:
+  name: Povidone-iodine, 10%
+  unit: [mL, mL]
+vitamin-c-tablet:
+  name: Vitamin C tablet, 500 mg

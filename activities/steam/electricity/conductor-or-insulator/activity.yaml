@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: E27
 title: Conductor or Insulator
 bands: [elementary]
+minutes: 30
+
+objective: Test which materials let electricity through.
+
+materials:
+  - { item: battery-aa, qty: 2 }
+  - { item: battery-holder-2aa, qty: 1 }
+  - { item: bulb-2-5v, qty: 1 }
+  - { item: alligator-lead, qty: 3 }
+  - { item: test-objects, qty: 1 }
+  - { item: foil-15, qty: 1 }
+
+steps:
+  - Connect the batteries, bulb and wires in a loop. Check that the bulb lights.
+  - Unclip one wire from another wire. You now have two loose clips.
+  - Guess if each object will light the bulb.
+  - Touch both clips to an object. Keep the clips apart. Does the bulb light?
+  - Test all the objects. Put them in two piles.
+
+results:
+  label: Does the bulb light?
+  columns: [My guess, Yes or no]
+  rows: [Coin, Eraser, Foil, Paper clip, Plastic lid, Wood block]
+
+questions:
+  - What are the conductors made of?
+  - Why is wire covered in plastic?
+  - What does "a closed loop" mean?
+
+notes: Never use wall outlets. Do not clip a wire straight from one end of the battery holder to the other; it becomes hot.
+prepare: >-
+  Make one set of 8 small objects per kit: coin, cork, metal paper clip, plastic lid, crayon, eraser, small wood block and key.
+  The same sets are used in Sink or Float (E22). Test the bulbs and batteries.
+answers: >-
+  The coin, foil and paper clip light the bulb, and so does the key unless it is painted. The eraser, plastic and wood do not.
+  Question 1: metal.
+  Question 2: plastic is an insulator, so it keeps the electricity in the wire and away from people.
+  Question 3: a path with no gaps, from one end of the battery to the other.

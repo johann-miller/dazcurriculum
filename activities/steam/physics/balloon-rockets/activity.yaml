@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: E19
 title: Balloon Rockets
 bands: [elementary]
+minutes: 30
+
+objective: Find out how the amount of air changes how far a rocket goes.
+
+materials:
+  - { item: balloon, qty: 2 }
+  - { item: straw, qty: 1 }
+  - { item: string, qty: 400 }
+  - { item: masking-tape, qty: 20 }
+  - { item: tape-measure, qty: 1 }
+
+steps:
+  - Thread the string through the straw. Tie the string tight between two chairs.
+  - Blow up the balloon a little. Hold it closed. Do not tie it.
+  - Tape it to the straw and let go.
+  - Measure how far it went.
+  - Try again with a medium and a big balloon.
+
+results:
+  label: Distance (cm)
+  columns: [Try 1, Try 2]
+  rows: [Small, Medium, Big]
+
+questions:
+  - Which balloon went farthest?
+  - Which way did the air go? Which way did the balloon go?
+  - How is this like a real rocket?
+
+notes: Each child blows up only their own balloon. Keep the string below face height.
+answers: >-
+  Question 1: usually the big one.
+  Question 2: the air went back and the balloon went forward.
+  Question 3: a rocket pushes gas out one way and moves the other way.

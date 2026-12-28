@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M42
 title: Secret Codes and Ciphers
 bands: [middle]
+minutes: 30
+
+objective: Encrypt a message, then break a code without the key.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: brass-fastener, qty: 1 }
+  - { item: cup-paper, qty: 1, reusable: true }
+  - { item: plastic-lid-smaller-than-cup, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Trace and cut a large circle and a small circle. Join them at the center.
+  - Write A to Z evenly around both.
+  - Turn the inner wheel by a secret number. Encrypt a short message.
+  - Trade messages with the key and decode.
+  - Trade again without the key. Look for one-letter words and common letters.
+
+results:
+  label: Message
+  columns: [Time to decode (minutes)]
+  rows: [With key, Without key]
+
+questions:
+  - How many different keys are possible?
+  - Which clues helped you break the code?
+  - How could you make a stronger code?
+
+notes: >-
+  Marking 26 equal spaces is slow: fold the circle into quarters, then mark 6 or 7 letters in each.
+answers: >-
+  Question 1: 25.
+  Question 2: one-letter words are usually A or I, and E is the most common letter.
+  Question 3: change the shift for each letter, or mix the alphabet.

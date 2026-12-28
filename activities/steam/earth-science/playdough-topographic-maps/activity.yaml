@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M35
 title: Playdough Topographic Maps
 bands: [middle]
+minutes: 30
+
+objective: Make a contour map from a model mountain.
+
+materials:
+  - { item: dental-floss-unflavored, qty: 40 }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: toothpick, qty: 2 }
+  - { item: dough-salt, qty: 150, reusable: true }
+
+steps:
+  - Build a mountain 5 cm tall with one steep side. Push 2 toothpicks down through the top to make guide holes.
+  - Slice it every 1 cm with the floss. Keep the layers in order.
+  - Put the bottom layer on paper. Trace it and mark the 2 holes.
+  - Line up the next layer with the holes and trace it. Repeat.
+  - Label each line with its height.
+
+results:
+  label: Side of the mountain
+  columns: [Lines close or far apart?]
+  rows: [Steep side, Gentle side]
+
+questions:
+  - What do close lines mean?
+  - Can contour lines cross? Why or why not?
+  - Where on your map would you build a road to the top?
+
+notes: Remove the toothpicks before slicing.
+answers: >-
+  Close on the steep side; far apart on the gentle side.
+  Question 1: steep land.
+  Question 2: no; one point cannot have two heights.
+  Question 3: across the gentle side, where the lines are far apart.

@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M47
 title: Hexaflexagons
 bands: [middle]
+minutes: 30
+
+objective: Fold a paper strip into a shape with three faces.
+
+materials:
+  - { item: adding-machine-tape, qty: 60 }
+  - { item: glue-stick, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: colored-pencil, qty: 3 }
+
+steps:
+  - Fold one end of the strip to make a 60-degree corner. Fold back and forth to make a row of 10 equal triangles. Cut off the rest.
+  - Crease every line both ways.
+  - Fold back on the line after triangle 3, then on the line after triangle 6, to make a hexagon.
+  - Bring triangle 10 around and glue it to triangle 1.
+  - Color both sides. Pinch 3 corners together, open the middle and find the hidden face.
+
+figure: A strip of ten equal triangles numbered 1 to 10, with dashed fold lines after triangle 3 and after triangle 6.
+
+results:
+  label: Face
+  columns: [Color or pattern]
+  rows: [Face 1, Face 2, Face 3]
+
+questions:
+  - How many faces are there?
+  - How many sides does a flat sheet have? Where did the extra one come from?
+  - Do the patterns change when you flex it?
+
+notes: If it does not open, pinch the other 3 corners.
+prepare: Practice once, and bring a finished one to show.
+answers: >-
+  Question 1: 3.
+  Question 2: 2; folding hides part of the strip, which shows when it flexes.
+  Question 3: yes, the parts of a pattern turn.

@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M18
 title: Comet on a Stick
 bands: [middle]
+minutes: 30
+
+objective: Model why a comet's tail points away from the Sun.
+
+materials:
+  - { item: craft-stick, qty: 1 }
+  - { item: foil-15, qty: 1 }
+  - { item: ribbon-thin, qty: 150 }
+  - { item: tissue-paper, qty: 1 }
+  - { item: fan, qty: 1, shared: true }
+  - { item: masking-tape, qty: 20 }
+  - { item: scissors, qty: 1 }
+
+steps:
+  - Crush the foil into a ball around the end of the stick. This is the nucleus.
+  - Tape on 5 ribbons and a tissue strip for the tails.
+  - Stand in front of the fan. The fan is the solar wind.
+  - Walk around the fan and keep the comet facing it.
+  - Watch the tail as you move toward the fan and away.
+
+results:
+  label: Tail direction
+  columns: [Toward or away from the Sun?]
+  rows: [Moving toward the Sun, Moving away from the Sun]
+
+questions:
+  - Does the tail always follow behind the comet?
+  - What makes the tail in space?
+  - Why is the tail longer near the Sun?
+
+notes: Keep ribbons, hair and fingers away from the fan blades.
+answers: >-
+  The tail points away from the Sun both times.
+  Question 1: no; moving away from the Sun, the tail goes in front.
+  Question 2: sunlight and the solar wind push gas and dust off the comet.
+  Question 3: more ice turns to gas where it is warmer.

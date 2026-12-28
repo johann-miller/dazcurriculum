@@ -1,4 +1,43 @@
-dummy: true # Dummy data. Not written yet.
 id: M27
 title: Paper Circuits
 bands: [middle]
+minutes: 30
+
+objective: Make a card that lights up when a corner is pressed.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: copper-tape, qty: 40 }
+  - { item: led-5mm, qty: 1 }
+  - { item: coin-cell, qty: 1 }
+  - { item: clear-tape, qty: 20 }
+  - { item: binder-clip-small, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Fold the card in half and open it. Copy the picture onto the inside, about 14 cm wide.
+  - Lay copper tape on the two thick lines. Bend the tape at each turn; do not cut it.
+  - Bend the LED legs flat and tape them down over the gap. The long leg goes on the right side.
+  - Tape one edge of the battery down on the end of the left line, with the + side up.
+  - Fold the corner over so that its copper touches the battery. Press. Clip it to keep the light on.
+
+figure: A rectangle with two copper lines. The left line runs from the battery up to the LED. The right line runs from the LED down to the bottom right corner, which folds over onto the battery.
+
+results:
+  label: Light
+  columns: ["On or off?"]
+  rows: [Corner open, Corner pressed, LED turned around]
+
+questions:
+  - Where is the switch in your circuit?
+  - Why does the LED work in only one direction?
+  - If the light flickers, what would you check first?
+
+notes: >-
+  Coin cells cause severe injury if swallowed. Count them out and in, and send none home unless a responsible adult is told of the hazard.
+  Press the tape down firmly; loose tape is the usual cause of failure.
+answers: >-
+  Off, on, off.
+  Question 1: the folded corner.
+  Question 2: an LED is a diode, which lets current pass from the long leg to the short leg only.
+  Question 3: the contact between the LED legs and the copper, then the contact at the battery.

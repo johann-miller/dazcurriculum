@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: M15
 title: Gravity Well Orbits
 bands: [middle]
+minutes: 30
+
+objective: Use a stretched sheet to model how mass curves the path of an object.
+
+materials:
+  - { item: stretch-fabric-1-5-m-square, qty: 1, shared: true }
+  - { item: hula-hoop, qty: 1, shared: true }
+  - { item: binder-clip-large, qty: 12, shared: true }
+  - { item: marble, qty: 5 }
+  - { item: timer, qty: 1 }
+  - { item: weight-1kg, qty: 2, shared: true }
+
+steps:
+  - Clip the fabric to the hoop. Hold it level at waist height.
+  - Roll a marble across the empty sheet.
+  - Put one weight in the middle. Roll the marble the same way.
+  - Launch the marble sideways to make it orbit. Time it.
+  - Add the second weight and repeat.
+
+results:
+  label: Marble path
+  columns: [Drawing or time (seconds)]
+  rows: [No weight, One weight, Two weights]
+
+questions:
+  - How did the weight change the path?
+  - Where in its orbit was the marble fastest?
+  - Why does the marble spiral in when a planet does not?
+
+notes: One set serves 6 to 8 students. The sheet is an analogy, not a full explanation of gravity.
+answers: >-
+  Question 1: it bent the path toward the weight, and more weight bent it more.
+  Question 2: closest to the weight.
+  Question 3: friction slows the marble; a planet moves through almost empty space.

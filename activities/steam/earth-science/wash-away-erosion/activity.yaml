@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: E34
 title: Wash Away Erosion
 bands: [elementary]
+minutes: 30
+
+objective: Find out what keeps soil from washing away.
+
+materials:
+  - { item: tray, qty: 3 }
+  - { item: wood-block, qty: 3 }
+  - { item: soil, qty: 1500 }
+  - { item: gravel, qty: 200 }
+  - { item: leaves, qty: 1 }
+  - { item: cup-paper, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: bucket, qty: 1, shared: true }
+
+steps:
+  - Raise one end of each tray on a block. Pat 2 cups of soil onto the high end of each.
+  - Leave tray 1 bare. Cover the soil in tray 2 with gravel. Cover the soil in tray 3 with leaves.
+  - Poke 10 small holes in the bottom of the paper cup.
+  - Fill the cup and let it rain on tray 1. Do the same for trays 2 and 3.
+  - Look at the water at the low end of each tray.
+
+results:
+  label: Water at the low end
+  columns: ["Clear, cloudy or muddy?"]
+  rows: [Bare soil, Gravel, Leaves]
+
+questions:
+  - Which soil washed away the most?
+  - What do plants and leaves do for soil?
+  - Where have you seen soil wash away near your home?
+
+notes: Work outdoors if possible. Hold the cup at the same height each time. Save the soil for reuse; none goes in a sink. Wash hands.
+answers: >-
+  Question 1: the bare soil. Its water is usually the muddiest.
+  Question 2: they slow the falling water and hold the soil in place. Roots also hold soil from below.

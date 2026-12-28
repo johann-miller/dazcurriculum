@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M24
 title: Center of Mass Challenge
 bands: [middle]
+minutes: 30
+
+objective: Find the center of mass of an irregular shape by experiment.
+
+materials:
+  - { item: cardboard-medium, qty: 1, reusable: false }
+  - { item: string, qty: 40 }
+  - { item: steel-washer, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: modeling-clay, qty: 20 }
+
+steps:
+  - Cut an irregular shape with no holes. Predict its balance point.
+  - Pin it near an edge so that it swings freely. Hang the string and washer from the same pin.
+  - Draw a line along the string.
+  - Pin it at 2 more places and draw the lines.
+  - Balance the shape on a pencil where the lines cross.
+
+results:
+  label: Balance point
+  columns: [How far from my prediction (cm)]
+  rows: [Plain shape, With clay on one side]
+
+questions:
+  - Why do the lines cross at one point?
+  - How did the clay move the point?
+  - Why is a truck with a high load easier to tip?
+
+notes: The shape must swing freely on the pin; enlarge the holes if required.
+answers: >-
+  Question 1: when the shape hangs still, its center of mass is directly below the pin, so it is on every line.
+  Question 2: it moved toward the clay.
+  Question 3: a high center of mass moves past the wheels with less tilt.

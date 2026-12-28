@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E47
 title: Symmetry Prints
 bands: [elementary]
+minutes: 30
+
+objective: Make a picture that is the same on both sides.
+
+materials:
+  - { item: paper, qty: 3 }
+  - { item: washable-paint, qty: 15 }
+  - { item: paintbrush, qty: 1 }
+  - { item: mirror-small, qty: 1 }
+  - { item: newspaper, qty: 1 }
+
+steps:
+  - Fold a paper in half and open it.
+  - Put drops of paint on one side only.
+  - Fold it and rub gently. Open it.
+  - Stand a mirror on the fold. Does it match?
+  - Fold a new paper twice and try again.
+
+results:
+  label: Lines of symmetry
+  columns: [How many?]
+  rows: [One fold, Two folds]
+
+questions:
+  - What is the fold line called?
+  - Which letters of the alphabet have symmetry?
+  - What animals have symmetry?
+
+notes: Allow space for drying.
+answers: >-
+  One fold gives 1 line; two folds give 2.
+  Question 1: the line of symmetry.
+  Question 2: examples are A, B, H, M, O, T and X.
+  Question 3: examples are butterflies, beetles and people.

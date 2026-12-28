@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H47
 title: Fibonacci Spirals
 bands: [high]
+minutes: 30
+
+objective: Build a spiral from a number sequence and find the ratio it approaches.
+
+materials:
+  - { item: graph-paper-0-5-cm, qty: 1 }
+  - { item: compass-drawing, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: calculator, qty: 1 }
+  - { item: pine-cone, qty: 1, shared: true }
+
+steps:
+  - Write the sequence 1, 1, 2, 3, 5, 8, 13. Continue it.
+  - Draw squares with these sides, each one against the last two, turning the same way.
+  - Draw a quarter circle in each square to form a spiral.
+  - Divide each number by the one before it.
+  - Count the spirals in both directions on the pine cone.
+
+results:
+  label: Ratio
+  columns: [Value]
+  rows: [3/2, 5/3, 8/5, 13/8, 21/13]
+
+questions:
+  - What number do the ratios approach?
+  - What were your two spiral counts?
+  - Many claims about this ratio in art are false. How would you test one?
+
+notes: Start the first square near the middle of the page.
+answers: >-
+  Ratios: 1.500, 1.667, 1.600, 1.625 and 1.615.
+  Question 1: about 1.618.
+  Question 2: usually 8 and 13 on a pine cone.
+  Question 3: measure many examples, state the error, and compare with other ratios.

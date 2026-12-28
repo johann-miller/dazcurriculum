@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M19
 title: Pendulum Swings
 bands: [middle]
+minutes: 30
+
+objective: Find which variable changes the time of a swing.
+
+materials:
+  - { item: string, qty: 80 }
+  - { item: steel-washer, qty: 3 }
+  - { item: masking-tape, qty: 20 }
+  - { item: ruler, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Tape a pencil to the desk so that it sticks out. Hang one washer 15 cm below it.
+  - Pull it back a little and release. Time 10 swings.
+  - Add 2 washers and time again.
+  - Use one washer and a bigger pull.
+  - Change the length to 30 cm, then 60 cm.
+
+results:
+  label: Pendulum
+  columns: [Time for 10 swings (seconds), Time for 1 swing]
+  rows: [15 cm, 15 cm with 3 washers, 15 cm with bigger pull, 30 cm, 60 cm]
+
+questions:
+  - Which change made a real difference?
+  - How much longer must the string be to double the time?
+  - Why time 10 swings and not 1?
+
+notes: Measure the length to the middle of the washers. Keep pulls small.
+answers: >-
+  For 10 swings: about 8 s at 15 cm, 11 s at 30 cm and 16 s at 60 cm. Weight and a small change in pull make almost no difference.
+  Question 1: length.
+  Question 2: 4 times as long.
+  Question 3: it makes the timing error 10 times smaller.

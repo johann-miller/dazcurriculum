@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H41
 title: Epidemic Handshake Model
 bands: [high]
+minutes: 30
+
+objective: Model how a disease spreads and trace it to its source.
+
+materials:
+  - { item: cup-clear-small, qty: 1 }
+  - { item: baking-soda, qty: 5, shared: true }
+  - { item: red-cabbage, qty: 5 }
+  - { item: index-card, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Each person has a cup, half full. One cup is infected; no one knows which.
+  - Pour your cup and a partner's cup together, then pour half back. Write down the name.
+  - Repeat with 2 more partners, a new one each time.
+  - Add cabbage juice to each cup. Blue or green means infected.
+  - Use the lists to find the first case.
+
+results:
+  label: Spread
+  columns: [Number infected (most possible)]
+  rows: [After round 1, After round 2, After round 3]
+
+questions:
+  - What is the largest number possible after 3 rounds?
+  - How did you narrow down the source?
+  - How would the result change if half the group were vaccinated?
+
+notes: For 8 or more people. Nothing is drunk. Do not single out students or refer to real illness.
+prepare: >-
+  Fill one cup per person with 50 mL of water, using distilled water if tap water turns cabbage juice blue. Stir 1 teaspoon of baking soda into one cup. Make the cabbage juice as in Color-Changing Cabbage Juice (E09). Test a cup diluted 8 times. About 15 minutes.
+answers: >-
+  Most possible: 2, 4 and 8.
+  Question 2: the first case is on every chain of contacts that ends in an infected cup; often two people remain possible.
+  Question 3: fewer chains continue, so fewer people are infected.

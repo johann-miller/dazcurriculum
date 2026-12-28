@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: M41
 title: Blind Spot Test
 bands: [middle]
+minutes: 30
+
+objective: Find the part of your eye that cannot see.
+
+materials:
+  - { item: index-card, qty: 2 }
+  - { item: marker, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Draw a small X on the left of the card and a dot 8 cm to its right.
+  - Close your left eye. Hold the card at arm's length and look at the X.
+  - Bring it closer slowly. Stop when the dot disappears. A partner measures the distance.
+  - Repeat with the right eye closed, looking at the dot.
+  - Draw a line through the dot and try again.
+
+results:
+  label: Distance when it disappears (cm)
+  columns: [Trial 1, Trial 2]
+  rows: [Right eye, Left eye]
+
+questions:
+  - Why is there a blind spot?
+  - What did your brain put in place of the dot?
+  - Why do we not notice this every day?
+
+notes: The card must move slowly and the eye must stay on the mark.
+answers: >-
+  Usually 25 to 35 cm.
+  Question 1: there are no light-sensing cells where the optic nerve leaves the eye.
+  Question 2: the color or line around it.
+  Question 3: the other eye sees that place.

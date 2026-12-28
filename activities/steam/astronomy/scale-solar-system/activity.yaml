@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: M13
 title: Scale Solar System
 bands: [middle]
+minutes: 30
+
+objective: Make a model showing the true spacing of the planets.
+
+materials:
+  - { item: adding-machine-tape, qty: 100 }
+  - { item: pencil, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: round-sticker, qty: 11 }
+
+steps:
+  - Put the Sun at one end of the tape and Pluto at the other.
+  - Fold in half and mark Uranus with a sticker.
+  - Fold the Pluto half again and mark Neptune. Fold the Sun half again and mark Saturn.
+  - "Keep folding toward the Sun: Jupiter, then the asteroid belt, then Mars."
+  - Squeeze Earth, Venus and Mercury between the Sun and Mars.
+
+results:
+  label: Distance from the Sun (cm)
+  columns: [On my tape]
+  rows: [Jupiter, Saturn, Uranus, Neptune]
+
+questions:
+  - What is surprising about the spacing?
+  - Why do most pictures show the planets evenly spaced?
+  - Pluto is about 40 times farther from the Sun than Earth. How many centimeters away is Earth on your tape?
+
+notes: Crease each fold sharply; check that Uranus is at the middle first.
+answers: >-
+  The spacing by folding is within about 6% of the true distances for Jupiter to Neptune. On 1 m of tape: Jupiter 12.5, Saturn 25, Uranus 50 and Neptune 75 cm.
+  Question 1: the inner planets are crowded near the Sun.
+  Question 2: to fit on a page.
+  Question 3: 2.5 cm.

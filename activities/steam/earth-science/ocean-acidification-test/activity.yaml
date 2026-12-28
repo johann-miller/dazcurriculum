@@ -1,4 +1,46 @@
-dummy: true # Dummy data. Not written yet.
 id: H33
 title: Ocean Acidification Test
 bands: [high]
+minutes: 30
+
+objective: Show that carbon dioxide makes water more acidic, and compare fresh water with seawater.
+
+materials:
+  - { item: cup-clear-small, qty: 3 }
+  - { item: straw, qty: 2 }
+  - { item: bromothymol-blue, qty: 1, shared: true }
+  - { item: salt, qty: 2 }
+  - { item: baking-soda, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: marker, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Put on goggles. Label 3 cups and put 50 mL of water in each. Set them on white paper.
+  - In cup 3, dissolve the salt and a pinch of baking soda. This is model seawater.
+  - Add 6 drops of indicator to each cup. Record the colors.
+  - Blow gently through a straw into cup 2. Time how long it takes to change color. Stop after 2 minutes.
+  - Repeat with a new straw in cup 3.
+
+results:
+  label: Water
+  columns: [Start color, End color, Time to change (seconds)]
+  rows: [1. Control, 2. Fresh water, 3. Model seawater]
+
+questions:
+  - Which gas in your breath caused the change, and what did it form in the water?
+  - Why did the model seawater change more slowly?
+  - How could more acidic water harm animals with shells?
+
+notes: >-
+  Blow out only; never draw liquid in. One straw per person. Rest between breaths to prevent dizziness.
+  The indicator stains. Rinse everything down the sink.
+prepare: >-
+  Cut a small notch near the top of each straw so that liquid cannot be drawn up. The indicator is sold online and in some aquarium pH kits; confirm the name on the label.
+  Test the tap water first. If it is not blue or green with the indicator, or does not change within 2 minutes, use distilled water with a few grains of baking soda.
+answers: >-
+  The indicator is blue above about pH 7.6, green near 7 and yellow below about 6.
+  Question 1: carbon dioxide, which forms carbonic acid.
+  Question 2: the baking soda (bicarbonate) reacts with the added acid. The seawater is buffered.
+  Question 3: acid reduces the carbonate that animals need to build shells, and can dissolve shells.

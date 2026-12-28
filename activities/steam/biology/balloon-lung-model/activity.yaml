@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: M40
 title: Balloon Lung Model
 bands: [middle]
+minutes: 30
+
+objective: Build a model that shows how the diaphragm moves air.
+
+materials:
+  - { item: plastic-bottle-500-ml-bottom-cut-off, qty: 1 }
+  - { item: balloon, qty: 2 }
+  - { item: straw, qty: 1 }
+  - { item: rubber-band, qty: 2 }
+  - { item: modeling-clay, qty: 30, reusable: false }
+  - { item: scissors, qty: 1 }
+
+steps:
+  - Fix one balloon to the end of the straw with a rubber band.
+  - Put it inside the bottle. Seal the straw in the neck with clay.
+  - Cut the neck off the second balloon. Stretch the rest over the bottom of the bottle.
+  - Pull the bottom balloon down gently.
+  - Push it up. Watch the balloon inside.
+
+figure: A cut bottle with a balloon on a straw inside it. Clay seals the neck, and a second balloon is stretched across the open bottom.
+
+results:
+  label: Model
+  columns: [Inside balloon, Air moves in or out?]
+  rows: [Pull down, Push up]
+
+questions:
+  - Which part is the lung, the diaphragm and the windpipe?
+  - What happens to the pressure when you pull down?
+  - How is the model different from a real lung?
+
+notes: An air leak at the clay is the usual cause of failure. Pull gently.
+prepare: Cut the bottles and tape the edges.
+answers: >-
+  Pull down: inflates, air moves in. Push up: deflates, air moves out.
+  Question 1: the inside balloon, the stretched balloon and the straw.
+  Question 2: it falls, so outside air is pushed in.
+  Question 3: examples are that a person has two lungs, and that ribs move too.

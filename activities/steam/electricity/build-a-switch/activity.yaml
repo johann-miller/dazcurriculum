@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M29
 title: Build a Switch
 bands: [middle]
+minutes: 30
+
+objective: Design a switch that solves a problem.
+
+materials:
+  - { item: battery-aa, qty: 2 }
+  - { item: battery-holder-2aa, qty: 1 }
+  - { item: bulb-2-5v, qty: 1 }
+  - { item: alligator-lead, qty: 3 }
+  - { item: foil-15, qty: 1 }
+  - { item: index-card, qty: 2 }
+  - { item: paper-clips, qty: 2 }
+  - { item: brass-fastener, qty: 2 }
+  - { item: masking-tape, qty: 30 }
+  - { item: sponge-piece, qty: 1 }
+
+steps:
+  - Build a circuit that lights a bulb. Open it at one place.
+  - Make a simple switch from a card, 2 fasteners and a paper clip.
+  - "Choose a problem: a door alarm, a pressure mat or a tilt sensor."
+  - Design a switch from foil, card and sponge that solves it.
+  - Test it 5 times.
+
+results:
+  label: Switch
+  columns: [Times it worked out of 5]
+  rows: [Paper clip switch, My design]
+
+questions:
+  - When the switch is open, does current flow?
+  - What made your design fail?
+  - Where would your switch be useful?
+
+notes: Check that the switch is in the loop and not across the battery, which would be a short circuit.
+answers: >-
+  Question 1: no.

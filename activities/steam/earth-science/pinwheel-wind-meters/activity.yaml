@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: E36
 title: Pinwheel Wind Meters
 bands: [elementary]
+minutes: 30
+
+objective: Build a pinwheel and use it to compare wind.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: marker, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Fold the square corner to corner both ways. Cut on the 4 solid lines, halfway to the middle.
+  - Bend the 4 dotted corners to the middle. Push the pin through all of them.
+  - Push the pin into the eraser. Color one blade.
+  - Go outside. Count the colored blade for 10 seconds.
+  - Try 3 different places.
+
+figure: A square with a solid cut line from each corner halfway to the middle, and a dot in the left side of each corner to bend to the middle.
+
+results:
+  label: Turns in 10 seconds
+  columns: [Turns]
+  rows: [Place 1, Place 2, Place 3]
+
+questions:
+  - Where was the wind strongest?
+  - What blocked the wind?
+  - Who needs to know how hard the wind blows?
+
+notes: >-
+  Leave slight slack at the pin so that it turns. Use a fan indoors. Staff insert pins for grades 1 and 2.
+answers: >-
+  Question 1: usually an open place.
+  Question 2: buildings, trees and fences.
+  Question 3: examples are pilots, sailors and builders.

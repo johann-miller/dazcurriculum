@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M07
 title: Ink Chromatography
 bands: [middle]
+minutes: 30
+
+objective: Separate black ink into its colors and compare markers.
+
+materials:
+  - { item: coffee-filter, qty: 3 }
+  - { item: markers-black, qty: 1 }
+  - { item: cup-clear-small, qty: 3 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: masking-tape, qty: 20 }
+  - { item: pencil, qty: 3 }
+
+steps:
+  - Cut 3 strips of filter. Draw a pencil line 2 cm from one end.
+  - Put a dot of a different marker on each line.
+  - Tape each strip to a pencil so that it hangs in a cup. Add water below the dot.
+  - Wait until the water is near the top.
+  - Measure how far the water and each color moved.
+
+results:
+  label: Marker
+  columns: [Colors seen, Farthest color (cm), Water (cm)]
+  rows: [Marker 1, Marker 2, Marker 3]
+
+questions:
+  - Is black ink one substance or a mixture?
+  - Which color traveled farthest?
+  - Divide the color distance by the water distance. Why is this ratio useful?
+
+notes: >-
+  The dot must stay above the water line. Permanent markers do not separate in water; one can be used as a contrast.
+answers: >-
+  Question 1: a mixture.
+  Question 2: the color that dissolves best in water and holds least to the paper.
+  Question 3: the ratio stays the same even when the water travels a different distance, so it can identify a color.

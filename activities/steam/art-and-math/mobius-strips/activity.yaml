@@ -1,4 +1,35 @@
-dummy: true # Dummy data. Not written yet.
 id: M49
 title: Mobius Strips
 bands: [middle]
+minutes: 30
+
+objective: Make a surface with only one side and predict what happens when it is cut.
+
+materials:
+  - { item: adding-machine-tape, qty: 300 }
+  - { item: clear-tape, qty: 30 }
+  - { item: scissors, qty: 1 }
+  - { item: marker, qty: 1 }
+
+steps:
+  - Make a plain loop. Make a second loop with a half twist.
+  - Draw a line down the middle of each without lifting the marker.
+  - Predict, then cut each loop along the line.
+  - Make a new twisted loop. Cut it one third of the way from the edge.
+  - Try 2 half twists and cut down the middle.
+
+results:
+  label: Loop
+  columns: [My prediction, What happened]
+  rows: [Plain, Half twist, Half twist cut at one third, Two half twists]
+
+questions:
+  - How many sides does the twisted loop have?
+  - Which result was the most surprising?
+  - Why might a conveyor belt have a half twist?
+
+notes: Tape across the full width of the strip so that cuts do not separate it.
+answers: >-
+  Plain: 2 separate loops. Half twist: 1 long loop. Cut at one third: 2 linked loops, one long and one short. Two half twists: 2 linked loops.
+  Question 1: one.
+  Question 3: both sides wear evenly.

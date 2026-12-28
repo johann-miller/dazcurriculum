@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E15
 title: Crater Impacts
 bands: [elementary]
+minutes: 30
+
+objective: Find out how drop height changes the size of a crater.
+
+materials:
+  - { item: sand, qty: 1500 }
+  - { item: colored-sand, qty: 50 }
+  - { item: tub, qty: 1 }
+  - { item: marble, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: newspaper, qty: 2 }
+
+steps:
+  - Fill the tub with sand 3 cm deep and smooth it. Sprinkle colored sand on top.
+  - Drop the marble from 10 cm. Lift it out gently.
+  - Measure how wide the crater is. Smooth the sand and do it again.
+  - Do the same from 50 cm and 100 cm.
+  - Look at the lines of sand around each crater.
+
+results:
+  label: Crater width (cm)
+  columns: [Drop 1, Drop 2]
+  rows: [10 cm, 50 cm, 100 cm]
+
+questions:
+  - Which drop made the widest crater?
+  - What did the sand do when the marble hit?
+  - Why does the Moon have so many craters?
+
+notes: Do not throw marbles. Keep sand away from eyes. The sand is reused.
+answers: >-
+  Question 1: the highest drop, because the marble is moving fastest.
+  Question 2: it flew out and made a rim.
+  Question 3: rocks from space have hit it for billions of years, and it has no air or rain to wear the craters away.

@@ -1,4 +1,42 @@
-dummy: true # Dummy data. Not written yet.
 id: H34
 title: Groundwater Contamination Model
 bands: [high]
+minutes: 30
+
+objective: Track how pollution moves underground and reaches a well.
+
+materials:
+  - { item: clear-plastic-container-shoebox-size, qty: 1 }
+  - { item: gravel, qty: 1000 }
+  - { item: sand, qty: 500 }
+  - { item: lotion-pump, qty: 1 }
+  - { item: coffee-filter, qty: 1 }
+  - { item: rubber-band, qty: 1 }
+  - { item: food-coloring, qty: 1, shared: true }
+  - { item: cup-paper, qty: 2 }
+  - { item: pushpin, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Cover the end of the pump with filter and a rubber band. Stand it at one end. This is the well.
+  - Fill the container with gravel, sloping it. Cover the high end with sand.
+  - Add water until it fills half of the depth. This is the water table.
+  - Put food coloring in the sand at the high end. Rain on it with a cup with holes.
+  - Pump the well. Record when color appears.
+
+results:
+  label: Well water
+  columns: [Number of pumps, Color]
+  rows: [First color, After 10 more pumps, After clean rain]
+
+questions:
+  - How did pumping affect the movement of the color?
+  - Why is cleaning groundwater slow?
+  - Name three real sources of this kind of pollution.
+
+notes: Rinse the gravel outdoors and reuse it.
+prepare: Rinse the gravel and sand. Check that each pump works with the filter in place.
+answers: >-
+  Question 1: it pulled the color toward the well.
+  Question 2: water moves slowly through small spaces, and some pollution clings to the grains.
+  Question 3: examples are fuel tanks, farm chemicals, road salt and landfills.

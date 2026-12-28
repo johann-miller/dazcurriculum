@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: M33
 title: Crayon Rock Cycle
 bands: [middle]
+minutes: 30
+
+objective: Turn one kind of rock into another with pressure and heat.
+
+materials:
+  - { item: crayon-old, qty: 4 }
+  - { item: plastic-knife, qty: 1 }
+  - { item: foil-15, qty: 2 }
+  - { item: plastic-bowl, qty: 1 }
+  - { item: clothespin, qty: 1 }
+  - { item: ice, qty: 4 }
+  - { item: paper-towel, qty: 1 }
+
+steps:
+  - Scrape 4 colors of crayon into small pieces on a piece of foil. This is sediment.
+  - Fold the foil and press as hard as you can. Open it. This is sedimentary rock.
+  - Fold it again. Hold it with the clothespin on the hot water for 20 seconds, then press it on the table with a towel. This is metamorphic rock.
+  - Make a boat from the second foil. Put half of your rock in it and float it until it melts completely.
+  - Set the boat on ice until the wax is hard. This is igneous rock.
+
+results:
+  label: Rock
+  columns: [What it looks like]
+  rows: [Sedimentary, Metamorphic, Igneous]
+
+questions:
+  - What changed the sediment into rock?
+  - Could you still see the separate pieces in the metamorphic rock? How had they changed?
+  - What would turn your igneous rock back into sediment?
+
+notes: Staff pour the hot water and stay at the bowls. Scrape away from fingers. If the wax does not melt, replace the water. Wax goes in the trash.
+prepare: >-
+  Remove the paper from the crayons. Heat water to about 70 C, 300 mL per kit, and keep it in a thermos or kettle. Bring ice in a cooler.
+answers: >-
+  Question 1: pressure.
+  Question 2: usually yes, but flattened, smeared or partly joined by the heat and pressure.
+  Question 3: breaking it into pieces, which wind, water and ice do in nature (weathering and erosion).

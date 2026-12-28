@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: M04
 title: Rubber Band Catapult
 bands: [middle]
+minutes: 30
+
+objective: Find how launch angle affects distance.
+
+materials:
+  - { item: craft-stick, qty: 9 }
+  - { item: rubber-band, qty: 6 }
+  - { item: plastic-spoon, qty: 1 }
+  - { item: marshmallow-mini, qty: 5 }
+  - { item: tape-measure, qty: 1 }
+  - { item: protractor, qty: 1 }
+  - { item: textbook, qty: 2 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Band 7 sticks into a stack. Band the other 2 together at one end and slide the stack between them.
+  - Band the spoon to the top stick.
+  - Set the base flat and launch 3 times with the same pull.
+  - Raise the front of the base on a book. Measure the angle. Launch 3 times.
+  - Repeat with 2 books.
+
+figure: A side view of the launcher. A stack of sticks lies between two long sticks that are banded together at one end. A spoon is fastened to the raised upper stick.
+
+results:
+  label: Distance (cm)
+  columns: [Shot 1, Shot 2, Shot 3, Average]
+  rows: [Flat, Tilt 1, Tilt 2]
+
+questions:
+  - Which variable did you change, and which did you hold constant?
+  - Which angle gave the longest average?
+  - Which result would you repeat, and why?
+
+notes: Goggles are required. Launch only in the marked direction.
+answers: >-
+  Question 1: the angle was changed; the pull, the object and the launcher were constant.
+  Question 2: this depends on the launcher. The best launch angle is near 45 degrees from the floor.
+  Question 3: a result far from the others in its row.

@@ -1,4 +1,43 @@
-dummy: true # Dummy data. Not written yet.
 id: H40
 title: Diffusion Through a Bag
 bands: [high]
+minutes: 30
+
+objective: Show that a membrane lets some molecules through and blocks others.
+
+materials:
+  - { item: sandwich-bag-thin-no-zipper, qty: 1 }
+  - { item: cornstarch, qty: 5 }
+  - { item: povidone-iodine, qty: 2 }
+  - { item: cup-clear-small, qty: 1 }
+  - { item: twist-tie, qty: 1 }
+  - { item: dropper, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+  - { item: gloves-disposable-pair, qty: 1 }
+
+steps:
+  - Mix the cornstarch with 50 mL of water in the bag. Tie it tightly and rinse the outside.
+  - Half fill the cup with water. Add iodine until it is light amber.
+  - Put the bag in the cup. Record the colors.
+  - Predict what will happen inside and outside.
+  - Record the colors after 5, 10 and 15 minutes.
+
+results:
+  label: Color
+  columns: [Start, 5 min, 10 min, 15 min]
+  rows: [Inside the bag, In the cup]
+
+questions:
+  - Which molecule passed through the plastic?
+  - Why did the starch not leave the bag?
+  - How is this like a cell membrane, and how is it different?
+
+notes: >-
+  Iodine stains; gloves and goggles required. Inexpensive thin bags work; freezer bags do not. Test the brand first. Rinse the liquid down the sink with water.
+prepare: >-
+  Test the brand of bag beforehand. Prepare the iodine: 1 part povidone-iodine from a pharmacy to 10 parts water.
+answers: >-
+  The inside turns blue-black; the cup stays amber or becomes lighter.
+  Question 1: iodine.
+  Question 2: its molecules are too large.
+  Question 3: both let small molecules pass; a cell membrane can also control and move them actively.

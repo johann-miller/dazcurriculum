@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: H18
 title: Inverse Square Starlight
 bands: [high]
+minutes: 30
+
+objective: Discover how light spreads with distance.
+
+materials:
+  - { item: light-point, qty: 1 }
+  - { item: index-card, qty: 1 }
+  - { item: graph-paper, qty: 3 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: modeling-clay, qty: 30 }
+
+steps:
+  - Cut a 1 cm square hole in the card. Stand it 10 cm from the light.
+  - Hold graph paper against the card. Count the lit squares.
+  - Move the paper to 20, 30 and 40 cm from the light. Count each time.
+  - "Calculate the light per square: 1 divided by the squares lit."
+  - Graph it against distance.
+
+results:
+  label: Distance from the light
+  columns: [Squares lit, Light per square]
+  rows: [10 cm, 20 cm, 30 cm, 40 cm]
+
+questions:
+  - What is the pattern of 1, 4, 9 and 16?
+  - Two stars are identical, but one looks 100 times dimmer. How many times farther is it?
+  - Why does a flashlight with a reflector not follow this rule?
+
+notes: >-
+  Dark room. A single bare LED is needed; a phone with 2 LEDs gives a double image unless one is covered.
+answers: >-
+  Squares lit: about 1, 4, 9 and 16.
+  Question 1: the area grows as the square of the distance.
+  Question 2: 10 times.
+  Question 3: a reflector sends the light in a beam and does not let it spread in all directions.

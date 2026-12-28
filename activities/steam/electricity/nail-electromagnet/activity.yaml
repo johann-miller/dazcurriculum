@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M26
 title: Nail Electromagnet
 bands: [middle]
+minutes: 30
+
+objective: Find how the number of turns changes the strength of an electromagnet.
+
+materials:
+  - { item: iron-nail, qty: 1 }
+  - { item: wire-22, qty: 150 }
+  - { item: battery-aa, qty: 1 }
+  - { item: paper-clips, qty: 20, reusable: true }
+  - { item: masking-tape, qty: 10 }
+
+steps:
+  - Leave 15 cm of wire free. Wrap 10 tight turns around the nail, all in the same direction.
+  - Hold the bare ends on the battery. Touch the nail to the paper clips and lift. Count them.
+  - Disconnect within 5 seconds. Repeat 2 more times.
+  - Add turns to make 20, then 40. Test each 3 times.
+bonus: Turn the battery around and test again. Does it still lift the clips?
+
+results:
+  label: Clips lifted
+  columns: [Trial 1, Trial 2, Trial 3, Average]
+  rows: [10 turns, 20 turns, 40 turns]
+
+questions:
+  - What pattern do you see?
+  - What happened when you disconnected the battery?
+  - Name a use for a magnet that can be turned off.
+
+notes: The wire and battery become hot. Connect for 5 seconds at most, and let them cool between trials. The nail may stay slightly magnetic.
+prepare: Cut 150 cm of wire per kit and strip 2 cm from each end. The wires are reusable.
+answers: >-
+  Question 1: more turns lift more clips. The number does not always double, because the battery weakens with use.
+  Question 2: the clips fell, although a few may stay because the nail remains slightly magnetic.
+  Question 3: examples are a scrapyard crane, a doorbell, a door lock or an electric motor.
+  Bonus: it still lifts the clips; only the north and south ends are exchanged.

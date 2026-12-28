@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: H01
 title: Paper Cantilever
 bands: [high]
+minutes: 30
+
+objective: Design a cantilever that extends as far as possible from a table edge and explain the loads in it.
+
+materials:
+  - { item: paper, qty: 8 }
+  - { item: masking-tape, qty: 100 }
+  - { item: penny, qty: 20 }
+  - { item: tape-measure, qty: 1 }
+  - { item: scissors, qty: 1 }
+
+steps:
+  - Sketch a design. Mark where you expect tension and compression.
+  - Tape the base to a 15 cm square area of the table only.
+  - Build outward for 12 minutes.
+  - Measure the reach. Hang a paper loop at the tip and add pennies until it sags 5 cm.
+  - Redesign one element and test again.
+
+results:
+  label: Cantilever
+  columns: [Reach (cm), Pennies at 5 cm sag]
+  rows: [Design 1, Design 2]
+
+questions:
+  - Where did it fail, and was that member in tension or compression?
+  - Why is a deep section stiffer than a flat one?
+  - The torque at the base is force times distance. How did this limit your reach?
+
+notes: Provide no extra paper; the constraint drives the design.
+answers: >-
+  Question 1: usually the lower members buckle in compression, or the tape at the base fails in tension.
+  Question 2: material farther from the middle resists bending more.
+  Question 3: each added length increases the torque on the base.

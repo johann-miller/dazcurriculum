@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: H27
 title: Pencil Line Resistors
 bands: [high]
+minutes: 30
+
+objective: Find how the resistance of a conductor depends on its length and width.
+
+materials:
+  - { item: pencil-6b, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: multimeter, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+
+steps:
+  - Draw a bar 10 cm long and 0.5 cm wide. Shade it very dark and evenly, with no gaps.
+  - Set the multimeter to ohms. Hold one probe at the end of the bar.
+  - Hold the other probe at 2, 4, 6, 8 and 10 cm. Record each reading.
+  - Draw a second bar, 1 cm wide and just as dark. Repeat.
+  - Graph resistance against length for both bars.
+
+results:
+  label: Resistance (kilohms)
+  columns: [2 cm, 4 cm, 6 cm, 8 cm, 10 cm]
+  rows: [0.5 cm wide, 1 cm wide]
+
+questions:
+  - What is the shape of each graph?
+  - What did doubling the width do to the resistance?
+  - How could a pencil line be used as a dimmer for a light?
+
+notes: Go over each bar several times; ordinary No. 2 pencils give weak readings. Press the probes with the same force each time.
+answers: >-
+  Question 1: close to a straight line, so resistance is proportional to length. It may not pass through zero because of resistance where the probes touch.
+  Question 2: it is roughly halved, because the current has twice the width to flow through. Uneven shading causes large differences.
+  Question 3: sliding a contact along the line changes the length, and so the resistance and the current.

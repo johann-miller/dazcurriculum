@@ -1,0 +1,40 @@
+id: M17
+title: Constellations in 3D
+bands: [middle]
+minutes: 30
+
+objective: Build the Big Dipper to scale and find that its stars are at different distances.
+
+materials:
+  - { item: cardstock, qty: 1 }
+  - { item: pony-bead-white, qty: 7 }
+  - { item: masking-tape, qty: 30 }
+  - { item: ruler, qty: 1 }
+  - { item: pushpin, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: string, qty: 100 }
+
+steps:
+  - Copy the Big Dipper onto the card from the picture. Poke a hole at each star.
+  - "Work out each string length: (130 - distance) / 5. The answer is in cm."
+  - Tie a bead to a string for each star. Hang it below its hole at the right length.
+  - Tape the strings on top.
+  - Look up with one eye from 25 cm below the card. Then look from the side.
+
+figure: The seven stars of the Big Dipper with their names, drawn backward, left to right.
+
+results:
+  label: Star
+  columns: [Distance (light-years), String (cm)]
+  rows: [[Alkaid, 104], [Mizar, 83], [Alioth, 83], [Megrez, 81], [Phecda, 83], [Merak, 80], [Dubhe, 123]]
+
+questions:
+  - Which two stars are not close to the other five?
+  - Does it look like a dipper from the side?
+  - Light left Dubhe 123 years ago. What was happening on Earth then?
+
+notes: The scale is 1 cm for 5 light-years. The picture is backward so that it looks right from below.
+answers: >-
+  Strings: Alkaid 5.2, Mizar 9.4, Alioth 9.4, Megrez 9.8, Phecda 9.4, Merak 10.0 and Dubhe 1.4 cm. Your eye is Earth, so nearer stars hang lower.
+  Question 1: Alkaid and Dubhe.
+  Question 2: no.

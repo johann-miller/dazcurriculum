@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M34
 title: Convection Currents
 bands: [middle]
+minutes: 30
+
+objective: See how temperature differences move a fluid.
+
+materials:
+  - { item: clear-plastic-container-shoebox-size, qty: 1 }
+  - { item: cup-paper, qty: 3 }
+  - { item: ice-cube-blue, qty: 2 }
+  - { item: food-coloring, qty: 1, shared: true }
+  - { item: dropper, qty: 1 }
+
+steps:
+  - Fill the container with room-temperature water. Set it on 2 upside-down cups. Let it become still.
+  - An adult puts a cup of hot water under the middle.
+  - Put a few drops of red coloring on the bottom, above the hot cup.
+  - Put a blue ice cube at one end.
+  - Watch for 5 minutes. Draw arrows for the motion.
+
+results:
+  label: Water
+  columns: [Direction it moved]
+  rows: ["Red, warm", "Blue, cold"]
+
+questions:
+  - Why does the warm water rise?
+  - Draw the full path of the water.
+  - Where does convection happen on Earth?
+
+notes: The water must be still before the coloring is added. Do not bump the table.
+prepare: >-
+  Freeze water with blue food coloring the day before. Heat water, not boiling, just before the activity.
+answers: >-
+  The red water rises, spreads along the top and sinks at the sides; the blue water sinks and moves along the bottom.
+  Question 1: warm water is less dense.
+  Question 3: in the air, the oceans and the mantle.

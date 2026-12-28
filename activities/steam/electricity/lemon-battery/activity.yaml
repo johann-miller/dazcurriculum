@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: M28
 title: Lemon Battery
 bands: [middle]
+minutes: 30
+
+objective: Make electricity from two metals and an acid, and measure it.
+
+materials:
+  - { item: lemon, qty: 1 }
+  - { item: galvanized-nail, qty: 4 }
+  - { item: copper-strip, qty: 4 }
+  - { item: alligator-lead, qty: 5 }
+  - { item: multimeter, qty: 1 }
+  - { item: led-red, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Push a nail and a piece of copper into one piece of lemon. They must not touch.
+  - Set the multimeter to DC volts. Touch the red probe to the copper and the black probe to the nail.
+  - Join a second piece. Clip the copper of one to the nail of the next. Predict, then measure from end to end.
+  - Do the same with 3 pieces, then 4.
+  - "Connect the LED to the 4 pieces: long leg to the copper end, short leg to the nail end."
+
+results:
+  label: Voltage (V)
+  columns: [Predicted, Measured]
+  rows: [1 piece, 2 pieces, 3 pieces, 4 pieces]
+
+questions:
+  - How much does each piece add?
+  - "Where does the energy come from: the lemon or the metals?"
+  - The voltage is high enough for the LED. Why is the light so dim?
+
+notes: The LED is very dim; shade it with a hand or darken the room. Do not eat the lemons. Put them in the trash and rinse the metals.
+prepare: Cut each lemon into 4 pieces shortly before the session. Clean the copper with a scouring pad if it is dark.
+answers: >-
+  Question 1: about 0.9 V.
+  Question 2: the metals. Zinc on the nail reacts and is used up; the lemon juice lets charge move between the metals.
+  Question 3: the battery can supply only a very small current.

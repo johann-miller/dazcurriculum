@@ -2,7 +2,7 @@
 
 Drafts, 148 lessons. The drafts are not used by the build.
 
-**Now written as activities** (edit their `activity.yaml`, not the draft): E20, E21, E22, E23, M20, M21, M22, M50, H20, H21, H22, H24.
+**All lessons are now written as activities.** Edit `activity.yaml`, not the draft. The drafts are kept for reference and differ from the activities where errors were corrected.
 
 - `elementary.md`: 50 lessons
 - `middle.md`: 49 lessons, plus Paper Helicopter Drop
@@ -13,7 +13,7 @@ To review: write notes in `notes.md`, or send them with the lesson ID, such as `
 
 ## Decisions made (2026-12-28)
 
-1. **Answers** are on the web page only, in a collapsed section, never on the printed sheet. 50 lessons have them.
+1. **Answers** are on the web page only, in a collapsed section, never on the printed sheet.
 2. **Advance preparation** is on the web page only. The instructor notes on the sheet state that it is required and give the page address. 20 lessons have it.
 3. **Results tables** may have values already filled in: Constellations in 3D and Locating an Epicenter.
 4. **Orders** have three sections: to buy, reusable (rulers, scissors), and shared (one set for the room).
@@ -51,7 +51,7 @@ The proposed lesson takes the same place in the schedule.
 ## What was checked
 
 - Every planned activity has one lesson, in the correct topic and level.
-- Every lesson was test-printed with the current template. All fit on one page with one answer line per question. Pictures were not included and will use additional space.
+- Every activity is built with the current template and fits on one page, pictures included.
 - Calculated values were recomputed: Huffman bit counts, key exchange, epicenter location, fall distances and times, LED energies, voltage dividers, ellipses, parallax error, the sorting network and the neural network example. Two errors were found and corrected in the first draft.
 
 ## What was not checked
@@ -68,7 +68,7 @@ Lessons to test first, because they are most likely to exceed 30 minutes or fail
 - Steady Hand Game: wiring
 - Simple Motor: sanding and balance
 - Vitamin C Titration: drop counting
-- Hexaflexagons and Tangram Animals: folding without a diagram
+- Hexaflexagons and Tangram Animals: folding
 - Stomata Prints: drying time
 - Steel Wool Oxidation: size of the temperature change
 - Egg Drop: whether a potato chip survives or breaks at a useful rate
@@ -76,7 +76,7 @@ Lessons to test first, because they are most likely to exceed 30 minutes or fail
 
 ## Pictures
 
-Every sheet is currently text only. A picture is most needed for: Tangram Animals, Hexaflexagons, Balancing Toys, Cotton Ball Launcher, Paper Circuits, Simple Motor, Series and Parallel Circuits, Cardboard Linkages, Truss Bridge, Balloon Lung Model, Secret Codes and Ciphers, Sorting Networks and Perspective Drawing.
+Pictures are included where the steps depend on one. The rest of the sheets are text only.
 
 ## Safety summary
 

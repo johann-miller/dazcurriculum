@@ -45,16 +45,16 @@ academic:
   32: { elementary: symmetry-prints, middle: tessellations, high: perspective-drawing }
   33: { elementary: toothpick-shapes, middle: hexaflexagons, high: fibonacci-spirals }
   # Extra weeks, reached only when the school year is longer than 33 weeks
-  34: { elementary: tangram-animals, middle: mobius-strips, high: penrose-tiles }
+  34: { elementary: tangram-animals, middle: mobius-strips, high: curves-from-straight-lines }
   35: { elementary: paper-chain-challenge, middle: balloon-car, high: origami-load-test }
   36: { elementary: magnet-maze, middle: center-of-mass-challenge, high: inverse-square-starlight }
 
 summer:
   1: { elementary: cotton-ball-launcher, middle: paper-table, high: wind-turbine-blades }
-  2: { elementary: lemon-juice-volcanoes, middle: ice-cream-in-a-bag, high: copper-electroplating }
-  3: { elementary: pocket-sundial, middle: star-clock, high: kepler-ellipses }
+  2: { elementary: lemon-juice-volcanoes, middle: ice-cream-in-a-bag, high: steel-wool-oxidation }
+  3: { elementary: shadow-tracker, middle: constellations-in-3d, high: kepler-ellipses }
   4: { elementary: paper-plane-flights, middle: cartesian-diver, high: free-fall-by-phone-video }
-  5: { elementary: bending-water-with-static, middle: build-a-switch, high: paper-cup-speaker }
+  5: { elementary: bending-water-with-static, middle: build-a-switch, high: falling-magnet-brake }
   6: { elementary: paper-mountain-watershed, middle: convection-currents, high: groundwater-contamination-model }
   7: { elementary: blubber-glove, middle: balloon-lung-model, high: diffusion-through-a-bag }
   8: { elementary: color-mixing-spinners, middle: anamorphic-drawing, high: chaos-game-fractals }

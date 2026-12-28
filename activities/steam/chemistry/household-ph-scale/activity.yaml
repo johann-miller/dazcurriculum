@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: M08
 title: Household pH Scale
 bands: [middle]
+minutes: 30
+
+objective: Measure common liquids and place them on the pH scale.
+
+materials:
+  - { item: cup-clear-small, qty: 6 }
+  - { item: vinegar, qty: 10 }
+  - { item: lemon-juice, qty: 10 }
+  - { item: baking-soda, qty: 2 }
+  - { item: dish-soap, qty: 5 }
+  - { item: clear-soda, qty: 10 }
+  - { item: paper-towel, qty: 2 }
+  - { item: ph-strip, qty: 10 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Pour a small amount of each liquid in a cup. Label the cups.
+  - Predict the order from most acidic to most basic.
+  - Dip a strip for 1 second and compare it to the chart.
+  - Record each pH.
+  - Mix vinegar and baking soda solution a little at a time, and find pH 7.
+
+results:
+  label: pH
+  columns: [Predicted, Measured]
+  rows: [Vinegar, Lemon juice, Clear soda, Water, Baking soda in water, Dish soap]
+
+questions:
+  - Which liquid was farthest from neutral?
+  - A pH of 3 is how many times more acidic than a pH of 5?
+  - What happened to the acid when you added baking soda?
+
+notes: Do not add bleach, ammonia or drain cleaner.
+answers: >-
+  Typical values: lemon juice 2, vinegar 3, soda 3 to 4, water 7, baking soda 8 to 9, dish soap 7 to 9.
+  Question 2: 100 times.
+  Question 3: it reacted with the acid, made carbon dioxide and raised the pH.

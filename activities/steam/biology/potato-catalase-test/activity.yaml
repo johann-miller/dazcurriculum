@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: H36
 title: Potato Catalase Test
 bands: [high]
+minutes: 30
+
+objective: Test how temperature and surface area affect an enzyme.
+
+materials:
+  - { item: potato, qty: 1 }
+  - { item: hydrogen-peroxide, qty: 100 }
+  - { item: cup-clear-small, qty: 4 }
+  - { item: plastic-knife, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: ice, qty: 3 }
+  - { item: timer, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Cut 3 equal cubes of raw potato, 1.5 cm wide. Put one on ice for 5 minutes. Chop one finely.
+  - Get one cooked cube.
+  - Put each of the 4 samples in its own cup.
+  - Add 20 mL of peroxide to each at the same time.
+  - Measure the foam height after 1 and 3 minutes.
+
+results:
+  label: Foam height (mm)
+  columns: [1 minute, 3 minutes]
+  rows: [Room temperature, Cold, Cooked, Chopped]
+
+questions:
+  - Which gave the most foam?
+  - What did cooking do to the enzyme?
+  - Why do living cells need to break down peroxide?
+
+notes: >-
+  Goggles required. The gas is oxygen: no flames.
+prepare: Cook one potato in advance (a microwave is adequate) and cool it.
+answers: >-
+  Chopped potato foams the most and cooked potato almost not at all.
+  Question 2: heat changed its shape (denatured it), so it no longer works.
+  Question 3: peroxide is made in cells and is harmful.

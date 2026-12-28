@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: E32
 title: Cloud in a Jar
 bands: [elementary]
+minutes: 30
+
+objective: See how a cloud forms from warm water, cold air and tiny specks.
+
+materials:
+  - { item: jar-glass, qty: 1 }
+  - { item: construction-paper-black, qty: 1 }
+  - { item: ice, qty: 8 }
+  - { item: hairspray, qty: 1, shared: true }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Stand the black paper behind the jar.
+  - An adult pours in warm water, 3 cm deep, and swirls it.
+  - Turn the lid upside down on top of the jar. Put the ice in it. Wait 1 minute. Look inside.
+  - An adult lifts the lid, sprays one short puff and puts the lid back.
+  - Watch for 1 minute. Then lift the lid and see the cloud come out.
+
+results:
+  label: Inside the jar
+  columns: [What I saw]
+  rows: [Before the spray, After the spray, Lid lifted]
+
+questions:
+  - Where did the water in the cloud come from?
+  - What did the ice do?
+  - What three things does a cloud need?
+
+notes: >-
+  Staff handle the hot water and the spray. No flames nearby; the spray can ignite. Do not breathe the spray.
+  Run it as 2 or 3 stations with groups watching.
+prepare: >-
+  Heat water until it is hot but not boiling, about 60 C; boiling water can crack the glass. Rinse each jar with warm water first.
+  Each jar uses about 250 mL. Bring ice in a cooler.
+answers: >-
+  Question 1: the warm water. Some of it became an invisible gas (water vapor) in the air of the jar.
+  Question 2: it cooled the air at the top, so the vapor turned back into tiny drops.
+  Question 3: water vapor, cooling, and tiny specks for the drops to form on. The spray supplies the specks; outside, they are dust, smoke or sea salt.

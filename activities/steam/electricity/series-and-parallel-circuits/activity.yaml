@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M25
 title: Series and Parallel Circuits
 bands: [middle]
+minutes: 30
+
+objective: Compare two ways of connecting bulbs to a battery.
+
+materials:
+  - { item: battery-aa, qty: 2 }
+  - { item: battery-holder-2aa, qty: 1 }
+  - { item: bulb-2-5v, qty: 2 }
+  - { item: alligator-lead, qty: 5 }
+
+steps:
+  - Connect one bulb to the battery. Note how bright it is.
+  - Build the series circuit in the picture. Compare the brightness.
+  - Unscrew one bulb. Record what happens to the other.
+  - Build the parallel circuit. Compare the brightness.
+  - Unscrew one bulb. Record what happens to the other.
+
+figure: Two circuit diagrams. In the series circuit, the battery and two bulbs are in one loop. In the parallel circuit, each bulb is on its own branch across the battery.
+
+results:
+  label: Circuit
+  columns: [Brightness, When one bulb is removed]
+  rows: [One bulb, Series, Parallel]
+
+questions:
+  - Which circuit had dimmer bulbs? Why?
+  - Which circuit is used for the lights in a house? How do you know?
+  - Where would you put one switch to control both bulbs in the parallel circuit?
+
+notes: Do not connect the two ends of the battery holder directly; the wires become hot. Use two bulbs of the same type.
+answers: >-
+  Series bulbs are dimmer, and both go out when one is removed. Parallel bulbs are about as bright as a single bulb, and the other stays lit.
+  Question 1: series, because the bulbs share the voltage of the battery.
+  Question 2: parallel; turning off one light does not turn off the others.
+  Question 3: next to the battery, before the path divides.

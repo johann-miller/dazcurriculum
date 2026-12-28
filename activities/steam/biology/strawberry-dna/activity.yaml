@@ -1,4 +1,42 @@
-dummy: true # Dummy data. Not written yet.
 id: M36
 title: Strawberry DNA
 bands: [middle]
+minutes: 30
+
+objective: Extract DNA that can be seen without a microscope.
+
+materials:
+  - { item: strawberry-ripe-or-thawed, qty: 1 }
+  - { item: zip-bag-sandwich, qty: 1 }
+  - { item: dish-soap, qty: 5 }
+  - { item: salt, qty: 1 }
+  - { item: coffee-filter, qty: 1 }
+  - { item: cup-clear-small, qty: 2 }
+  - { item: rubbing-alcohol, qty: 15 }
+  - { item: wooden-skewer, qty: 1 }
+
+steps:
+  - Mash the strawberry in the sealed bag for 2 minutes.
+  - Add 2 tablespoons of water, the soap and the salt. Mix gently for 1 minute.
+  - Filter the liquid into a cup.
+  - Tilt the cup. An adult pours the cold alcohol slowly down the side.
+  - Wait 2 minutes. Lift out the white strands with the skewer.
+
+results:
+  label: Step
+  columns: [What it does to the cell]
+  rows: [Mashing, Soap, Cold alcohol]
+
+questions:
+  - Where in the cell was the DNA?
+  - Why must the soap break the membranes?
+  - Does the food you eat contain DNA?
+
+notes: >-
+  Rubbing alcohol is flammable and poisonous: staff dispense it, with no flames and with ventilation. Strawberry allergy: use banana. No eating. Rinse the liquid down the sink with water.
+prepare: Put the alcohol in a freezer overnight.
+answers: >-
+  Mashing opens the cells apart, soap breaks the membranes, and cold alcohol makes the DNA come out of the water.
+  Question 1: in the nucleus.
+  Question 2: the DNA is inside them.
+  Question 3: yes; all food from plants and animals had cells with DNA.

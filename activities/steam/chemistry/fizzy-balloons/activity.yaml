@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: E08
 title: Fizzy Balloons
 bands: [elementary]
+minutes: 30
+
+objective: Use a gas from a chemical reaction to blow up a balloon.
+
+materials:
+  - { item: plastic-bottle-500-ml, qty: 1 }
+  - { item: balloon, qty: 1 }
+  - { item: vinegar, qty: 100 }
+  - { item: baking-soda, qty: 10 }
+  - { item: funnel, qty: 1 }
+  - { item: measuring-spoons, qty: 1 }
+  - { item: string, qty: 60 }
+
+steps:
+  - Pour the vinegar into the bottle.
+  - Use the funnel to put 2 teaspoons of baking soda in the balloon.
+  - Stretch the balloon over the bottle. Do not let the powder fall yet.
+  - Lift the balloon so the powder drops in.
+  - Wrap string around the balloon and measure it.
+
+results:
+  label: What I saw
+  columns: [Before mixing, After mixing]
+  rows: [Balloon, Liquid]
+
+questions:
+  - What did you see and hear?
+  - Where did the gas come from?
+  - What might happen with more baking soda?
+
+notes: Hold the balloon on the neck of the bottle. Keep faces back.
+answers: >-
+  Question 1: bubbles, a fizzing sound and a growing balloon.
+  Question 2: the vinegar and baking soda reacted and made carbon dioxide gas.
+  Question 3: a bigger balloon, until the vinegar is used up.

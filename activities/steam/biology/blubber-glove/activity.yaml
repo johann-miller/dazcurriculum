@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: E41
 title: Blubber Glove
 bands: [elementary]
+minutes: 30
+
+objective: Find out how fat keeps animals warm in icy water.
+
+materials:
+  - { item: zip-bag-quart, qty: 4 }
+  - { item: vegetable-shortening, qty: 250 }
+  - { item: ice, qty: 20 }
+  - { item: tub, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: paper-towel, qty: 3 }
+allergens: [soy]
+
+steps:
+  - Put ice and water in the tub.
+  - Put your hand in an empty bag and hold it in the water. Stop when it feels too cold.
+  - Now use the blubber glove. Hold it in the water.
+  - Time both. Never go past 60 seconds.
+  - Compare with a partner.
+
+results:
+  label: Time in ice water
+  columns: [Seconds]
+  rows: [Plain bag, Blubber glove]
+
+questions:
+  - Which hand felt colder?
+  - What does the fat do?
+  - Which animals have blubber?
+
+notes: >-
+  60 seconds is the maximum. The shortening stays sealed in the bags and is reused. This is not a contest; anyone may stop at any time.
+prepare: >-
+  Put shortening in one bag, turn a second bag inside out inside it, and zip the edges together. Make the plain glove from the other two bags. The gloves are reusable for several groups.
+answers: >-
+  Question 1: the hand in the plain bag.
+  Question 2: it slows heat leaving the hand.
+  Question 3: whales, seals, walruses and polar bears.

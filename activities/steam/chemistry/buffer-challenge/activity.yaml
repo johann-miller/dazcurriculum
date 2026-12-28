@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H12
 title: Buffer Challenge
 bands: [high]
+minutes: 30
+
+objective: Compare how water and a buffer resist a change in pH.
+
+materials:
+  - { item: baking-soda, qty: 5 }
+  - { item: vinegar, qty: 60 }
+  - { item: ph-strip, qty: 12 }
+  - { item: cup-clear-small, qty: 3 }
+  - { item: dropper, qty: 1 }
+  - { item: measuring-spoons, qty: 1 }
+
+steps:
+  - Put 50 mL of water in cup 1. Put 50 mL of water with 1/2 teaspoon of baking soda in cup 2.
+  - Measure the pH of each.
+  - Add 10 drops of vinegar to each. Stir and measure.
+  - Repeat until 40 drops have been added.
+  - Graph pH against drops.
+
+results:
+  label: pH
+  columns: [0 drops, 10 drops, 20 drops, 30 drops, 40 drops]
+  rows: [Water, Baking soda solution]
+
+questions:
+  - Which solution resisted the change?
+  - Where do the added H+ ions go in cup 2?
+  - Blood is buffered at about pH 7.4. Why does this matter?
+
+notes: Use a new test strip for each reading.
+answers: >-
+  Water falls to about pH 3 or 4 within the first 10 drops. The baking soda solution stays near 7 to 8.
+  Question 1: the baking soda solution.
+  Question 2: they join with bicarbonate and form carbonic acid, which becomes carbon dioxide and water.
+  Question 3: enzymes and cells work only in a narrow range of pH.

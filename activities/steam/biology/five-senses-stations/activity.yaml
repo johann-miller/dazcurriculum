@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E42
 title: Five Senses Stations
 bands: [elementary]
+minutes: 30
+
+objective: Use one sense at a time to solve mysteries.
+
+materials:
+  - { item: paper-bag, qty: 3, shared: true }
+  - { item: paper-cup-with-lid, qty: 8, shared: true }
+  - { item: cotton-ball, qty: 4, shared: true }
+  - { item: test-objects, qty: 1, shared: true }
+  - { item: close-up-picture, qty: 3, shared: true }
+
+steps:
+  - "Touch: reach in each bag. Guess the object."
+  - "Hearing: shake each cup. Guess what is inside."
+  - "Smell: sniff each cotton ball cup. Guess the smell."
+  - "Sight: look at each close-up picture. Guess the object."
+  - Check your guesses.
+
+results:
+  label: Station
+  columns: [How many I got right]
+  rows: [Touch, Hearing, Smell, Sight]
+
+questions:
+  - Which sense was easiest to use?
+  - Which was hardest?
+  - What sense did we not use, and why?
+
+notes: >-
+  Taste is omitted for allergy reasons. Scents: vanilla, cinnamon, lemon, mint; exclude nut extracts.
+prepare: >-
+  For the room: put one object in each of 3 bags. Put rice, coins, paper clips and a cork in 4 closed cups. Put a scented cotton ball in each of 4 more cups. Print 3 close-up pictures. About 15 minutes; the sets are reusable.
+answers: >-
+  Question 3: taste, because of food allergies.

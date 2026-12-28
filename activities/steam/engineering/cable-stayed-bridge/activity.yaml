@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: H02
 title: Cable-Stayed Bridge
 bands: [high]
+minutes: 30
+
+objective: Build a bridge whose deck is held by cables, and compare it with an unsupported deck.
+
+materials:
+  - { item: cardstock-strip-5-x-60-cm, qty: 1 }
+  - { item: ruler, qty: 2 }
+  - { item: string, qty: 400 }
+  - { item: masking-tape, qty: 100 }
+  - { item: cup-paper, qty: 1 }
+  - { item: penny, qty: 100 }
+  - { item: textbook, qty: 4 }
+
+steps:
+  - Rest the deck across a 50 cm gap. Add pennies at the middle until it sags 3 cm.
+  - Stand a ruler tower at each side, clamped between books.
+  - Run strings from the top of each tower to several points on the deck.
+  - Anchor back cables to the table behind each tower.
+  - Load it again to the same sag.
+
+figure: A side view of the bridge. A tower stands at each side of the gap. Strings run from the top of each tower to the deck and back to the table.
+
+results:
+  label: Pennies at 3 cm sag
+  columns: [Pennies]
+  rows: [Deck only, With cables, With back cables removed]
+
+questions:
+  - By what factor did the cables increase the load?
+  - Which parts are in tension and which are in compression?
+  - What do the back cables prevent?
+
+notes: Two sheets of cardstock taped end to end with a 5 cm overlap can form the deck.
+answers: >-
+  Question 2: the cables are in tension; the towers and deck are in compression.
+  Question 3: the towers from bending toward the middle.

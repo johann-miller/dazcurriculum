@@ -1,4 +1,32 @@
-dummy: true # Dummy data. Not written yet.
 id: E50
 title: Tangram Animals
 bands: [elementary]
+minutes: 30
+
+objective: Cut a square into 7 pieces and use them all to make animals.
+
+materials:
+  - { item: construction-paper, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Fold the square corner to corner and cut. Cut one half into triangles 1 and 2.
+  - On the other half, fold the square corner to the middle of the long side. Cut on the fold. This is piece 3.
+  - Fold the piece that is left in half. Cut on the fold.
+  - Cut one part into pieces 4 and 5. Cut the other into pieces 6 and 7.
+  - Use all 7 pieces to make a cat, a fish or a bird. They may not overlap.
+
+figure: "A square cut into seven numbered pieces: two large triangles, one medium triangle, two small triangles, a square and a slanted four-sided shape."
+
+questions:
+  - How many triangles are there?
+  - Which pieces make a square together?
+  - Is your animal bigger or smaller than the first square?
+
+notes: >-
+  Pieces: 2 large, 1 medium and 2 small triangles, 1 square, 1 parallelogram. For grades 1 and 2, give out pre-cut sets.
+answers: >-
+  Question 1: 5.
+  Question 2: the two small triangles, and also the two large ones.
+  Question 3: the same size, because it uses the same pieces.

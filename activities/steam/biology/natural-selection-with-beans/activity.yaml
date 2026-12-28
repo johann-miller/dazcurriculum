@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: H37
 title: Natural Selection With Beans
 bands: [high]
+minutes: 30
+
+objective: Model how predators change a population over several generations.
+
+materials:
+  - { item: bean-set, qty: 1 }
+  - { item: patterned-fabric-or-paper-50-cm, qty: 1 }
+  - { item: cup-paper, qty: 3 }
+  - { item: timer, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+
+steps:
+  - Scatter 10 beans of each color on the fabric.
+  - The predator picks up beans one at a time for 10 seconds.
+  - Count the survivors of each color.
+  - "Each survivor has one offspring: add one bean of the same color."
+  - Repeat for 4 generations. Graph the results.
+
+results:
+  label: Beans at the start
+  columns: [Color 1, Color 2, Color 3]
+  rows: [Generation 1, Generation 2, Generation 3, Generation 4]
+
+questions:
+  - Which color increased, and why?
+  - Did any single bean change?
+  - Predict the result on a different fabric. How would you test it?
+
+notes: >-
+  Choose a fabric that matches one of the bean colors. The predator looks away while beans are spread. If a color runs out, stop at that generation.
+prepare: Count the beans into bags of 50 of each color.
+answers: >-
+  Question 1: usually the color that matches the fabric.
+  Question 2: no; only the numbers of each color changed.
+  Question 3: a different color should increase; repeat the test with the new fabric.

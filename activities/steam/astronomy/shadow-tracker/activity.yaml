@@ -1,0 +1,36 @@
+id: E17
+title: Shadow Tracker
+bands: [elementary]
+minutes: 30
+
+objective: Track how a shadow moves as Earth turns.
+
+materials:
+  - { item: paper, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: modeling-clay, qty: 30 }
+  - { item: ruler, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Go to a sunny spot. Stand the pencil up in clay on the paper.
+  - Mark the tip of the shadow. Write the time.
+  - Mark it again every 5 minutes.
+  - While you wait, measure your own shadow.
+  - Draw a line through the marks.
+
+results:
+  label: Shadow
+  columns: [Length (cm)]
+  rows: [Start, 5 minutes, 10 minutes, 15 minutes, 20 minutes]
+
+questions:
+  - Which way did the shadow move?
+  - Did it get longer or shorter?
+  - How could you use this to tell time?
+
+notes: Requires sun. Children must not look at the Sun. On a cloudy day use a spare activity.
+answers: >-
+  Question 1: in Ohio the shadow moves clockwise, from west toward east.
+  Question 2: shorter in the morning, longer in the afternoon.
+  Question 3: this is how a sundial works.

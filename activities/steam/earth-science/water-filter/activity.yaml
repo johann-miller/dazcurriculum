@@ -1,4 +1,46 @@
-dummy: true # Dummy data. Not written yet.
 id: M32
 title: Water Filter
 bands: [middle]
+minutes: 30
+
+objective: Design a filter and measure how well it cleans muddy water.
+
+materials:
+  - { item: bottle-half, qty: 1 }
+  - { item: coffee-filter, qty: 1 }
+  - { item: rubber-band, qty: 1 }
+  - { item: cotton-ball, qty: 4 }
+  - { item: charcoal, qty: 25 }
+  - { item: sand, qty: 100 }
+  - { item: gravel, qty: 100 }
+  - { item: soil, qty: 10, reusable: false }
+  - { item: cup-clear-small, qty: 3 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Cover the mouth of the bottle with the coffee filter and rubber band. Set the top half upside down in the bottom half.
+  - Decide the order of the cotton, charcoal, sand and gravel. Add them in layers.
+  - Save a little muddy water in a cup to compare. Pour 100 mL into the filter slowly and time it.
+  - Pour the filtered water into a cup. Compare it with the muddy water.
+  - Filter it a second time. Compare your result and order with another group.
+
+figure: A bottle cut in half. The top half is upside down in the bottom half and holds four layers, numbered 1 to 4. Water drips through the coffee filter into the bottom half.
+
+results:
+  label: Water
+  columns: ["Color: 1 (clear) to 5 (muddy)", Time (seconds)]
+  rows: [Before, After 1 pass, After 2 passes]
+
+questions:
+  - Which order did your group use, and why?
+  - Did a slower filter give cleaner water? Compare with another group.
+  - Why is clear water not always safe to drink?
+
+notes: No one drinks the water. The first water may look gray from charcoal dust. Rinse the sand and gravel outdoors for reuse; nothing goes in a sink.
+prepare: >-
+  Cut the bottles in half and cover the edges with tape. Rinse the sand, gravel and charcoal until the water runs clear.
+  Mix the muddy water: about 10 mL (2 teaspoons) of garden soil in 200 mL of water for each kit. Stir before pouring.
+answers: >-
+  Question 1: water usually comes out clearest when it meets coarse layers first: gravel, then sand, then charcoal, with cotton at the bottom.
+  Question 2: often yes, because small spaces slow the water and trap more.
+  Question 3: germs and dissolved chemicals are too small to see and pass through this filter.

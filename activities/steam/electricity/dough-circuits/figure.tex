@@ -1,0 +1,13 @@
+% dough-circuits
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.27in,y=0.27in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \draw (-2,0) circle (1.3); \draw (2,0) circle (1.3);
+ \draw (-1.6,0.5)--(-0.45,2.2)--(-0.45,2.6) (1.6,0.5)--(0.45,2.2)--(0.45,2.6);
+ \draw[fill=white] (-0.75,2.6)--(-0.75,3.3) arc (180:0:0.75)--(0.75,2.6)--cycle;
+ \node at (0,3.25) {LED};
+ \draw[line width=0.3pt] (-1.1,1.25)--(-2.0,2.1); \node[anchor=south] at (-2.2,2.05) {long leg};
+ \draw[line width=0.3pt] (1.1,1.25)--(2.0,2.1); \node[anchor=south] at (2.2,2.05) {short leg};
+ \draw (-2,-0.7)--(-2,-2.5)--(-1.3,-2.5) (2,-0.7)--(2,-2.5)--(1.3,-2.5);
+ \draw (-1.3,-3) rectangle (1.3,-2); \node at (0,-2.5) {4 AA batteries};
+ \node[anchor=east] at (-2.05,-1.9) {red +}; \node[anchor=west] at (2.05,-1.9) {black \ensuremath{-}};
+ \node at (-2,0.1) {dough}; \node at (2,0.1) {dough};
+\end{tikzpicture}

@@ -1,4 +1,41 @@
-dummy: true # Dummy data. Not written yet.
 id: H30
 title: Voltage Divider Dimmer
 bands: [high]
+minutes: 30
+
+objective: Predict and measure how two resistors share a voltage, then build a light sensor.
+
+materials:
+  - { item: battery-9v, qty: 1 }
+  - { item: battery-9v-clip, qty: 1 }
+  - { item: breadboard, qty: 1 }
+  - { item: resistor-1k, qty: 2 }
+  - { item: resistor-2-2-kilohm, qty: 1 }
+  - { item: resistor-10-kilohm, qty: 1 }
+  - { item: photoresistor, qty: 1 }
+  - { item: multimeter, qty: 1 }
+  - { item: calculator, qty: 1 }
+
+steps:
+  - Connect two 1 kilohm resistors in series with the battery.
+  - "Predict the voltage across the second: V × R2 / (R1 + R2). Measure it."
+  - Replace R2 with 2.2 kilohms and then 10 kilohms. Predict and measure.
+  - Replace R2 with the photoresistor. Measure in light and in shade.
+  - Explain how this could switch on a night light.
+
+results:
+  label: Voltage across R2 (V)
+  columns: [Predicted, Measured]
+  rows: [1 kilohm, 2.2 kilohm, 10 kilohm, Photoresistor in light, Photoresistor in shade]
+
+questions:
+  - Why do the two voltages add up to the battery voltage?
+  - Which way did the voltage change in the dark?
+  - Name a device that uses this kind of sensor.
+
+notes: Measure the real battery voltage first.
+answers: >-
+  With exactly 9 V: 4.5, 6.2 and 8.2 V.
+  Question 1: the same current passes through both, and the battery supplies the total.
+  Question 2: it rose, because the photoresistor has more resistance in the dark.
+  Question 3: examples are a street light, a phone screen and a camera.

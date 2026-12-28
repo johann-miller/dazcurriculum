@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: H45
 title: Neural Network Role Play
 bands: [high]
+minutes: 30
+
+objective: Act as artificial neurons and train a network to recognize a pattern.
+
+materials:
+  - { item: index-card, qty: 12 }
+  - { item: marker, qty: 1 }
+  - { item: pencil, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+
+steps:
+  - "Three students are inputs. Each shows 1 or 0 for one feature: wheels, engine, carries people."
+  - One student is the neuron. Start all three weights at 0.
+  - "For each example in the notes, add the weights of the inputs that show 1. If the total is above 3, say \"car\"."
+  - If it is wrong, change the weights of the inputs that show 1. Add 1 if it is a car; subtract 1 if it is not.
+  - Repeat all the examples until there are no mistakes.
+
+results:
+  label: Round
+  columns: [Weight 1, Weight 2, Weight 3, Mistakes]
+  rows: ["1", "2", "3", "4"]
+
+questions:
+  - What did the network learn?
+  - What happens if an example is labeled incorrectly?
+  - Can the network judge something it never saw? Is it always right?
+
+notes: >-
+  Read the examples in this order (wheels, engine, people): car 1, 1, 1; bicycle 1, 0, 1; lawn mower 1, 1, 0; elevator 0, 1, 1. Only the first is a car. Groups of 4 or 5.
+answers: >-
+  Training ends in round 3 with weights 1, 2 and 1.
+  Question 1: a car needs all three features together.
+  Question 2: the weights move in the wrong direction, and it may never finish.
+  Question 3: it can give an answer, but not always a correct one; a bus would be called a car.

@@ -1,0 +1,44 @@
+id: H11
+title: Steel Wool Oxidation
+bands: [high]
+minutes: 30
+
+objective: Measure the heat released when iron reacts with oxygen, and test what speeds it up.
+
+materials:
+  - { item: steel-wool-pad-no-soap, qty: 2 }
+  - { item: vinegar, qty: 60 }
+  - { item: cup-clear-small, qty: 2 }
+  - { item: thermometer, qty: 2 }
+  - { item: plastic-wrap, qty: 2 }
+  - { item: rubber-band, qty: 2 }
+  - { item: graph-paper, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+  - { item: gloves-disposable-pair, qty: 1 }
+  - { item: safety-goggles, qty: 1 }
+
+steps:
+  - Soak one pad in vinegar for 1 minute. Squeeze it out and pat it dry. Leave the other pad dry.
+  - Wrap each pad around the bulb of a thermometer and put it in a cup.
+  - Cover each cup with plastic wrap and a rubber band. Record the temperature.
+  - Record it every 3 minutes for 15 minutes.
+  - Graph both on the same axes while you wait.
+
+results:
+  label: Temperature (°C)
+  columns: [0 min, 3 min, 6 min, 9 min, 12 min, 15 min]
+  rows: [Dry pad, Vinegar pad]
+
+questions:
+  - Is the reaction exothermic or endothermic? Give evidence.
+  - The vinegar removes a protective coating. Why does this matter?
+  - Iron loses electrons to oxygen. Which one is oxidized and which is reduced?
+
+notes: >-
+  Goggles and gloves: steel wool fibers can cut skin. Buy plain steel wool without soap. Keep it away from batteries and flames, since it can ignite. Pads go in the trash; vinegar goes down the sink.
+answers: >-
+  The vinegar pad warms by several degrees; the dry pad changes little.
+  Question 1: exothermic, because the temperature rises.
+  Question 2: oxygen can then reach the iron.
+  Question 3: iron is oxidized and oxygen is reduced.

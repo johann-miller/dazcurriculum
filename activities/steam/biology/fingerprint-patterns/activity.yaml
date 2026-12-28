@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: E39
 title: Fingerprint Patterns
 bands: [elementary]
+minutes: 30
+
+objective: Find the three main fingerprint patterns on your own hand.
+
+materials:
+  - { item: pencil, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: clear-tape, qty: 30 }
+  - { item: magnifying-glass, qty: 1 }
+  - { item: wet-wipe, qty: 2 }
+
+steps:
+  - Rub a pencil on the paper to make a dark patch.
+  - Press a finger on the patch.
+  - Put clear tape on the finger. Peel it off.
+  - Stick the tape on the back of this page. Write which finger it is.
+  - "Look at it: is it a loop, a whorl or an arch?"
+
+results:
+  label: Pattern
+  columns: ["Loop, whorl or arch?"]
+  rows: [Thumb, Pointer, Middle, Ring, Little]
+
+questions:
+  - Which pattern do you have the most?
+  - Are all your fingers the same?
+  - Why are fingerprints useful?
+
+notes: >-
+  Children keep their own sheets. Do not collect, photograph or post fingerprints. Draw the three patterns on a board.
+answers: >-
+  A loop enters and leaves on the same side, a whorl is a circle or spiral, and an arch is a hill. Loops are the most common.
+  Question 2: often not.
+  Question 3: no two people have the same prints.

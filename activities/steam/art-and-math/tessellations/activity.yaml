@@ -1,4 +1,32 @@
-dummy: true # Dummy data. Not written yet.
 id: M46
 title: Tessellations
 bands: [middle]
+minutes: 30
+
+objective: Create a shape that covers a page with no gaps.
+
+materials:
+  - { item: index-card, qty: 1 }
+  - { item: paper, qty: 1 }
+  - { item: clear-tape, qty: 10 }
+  - { item: pencil, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: colored-pencil, qty: 3 }
+
+steps:
+  - Cut a 6 cm square from the card.
+  - Cut a shape from the left side. Slide it straight across to the right side and tape it.
+  - Cut a shape from the top. Slide it straight down to the bottom and tape it.
+  - Trace the tile. Slide it and trace again until the page is full.
+  - Turn the shape into a creature or an object.
+
+questions:
+  - Why does the tile fit with itself?
+  - Did the area of the square change?
+  - "Which regular shapes tessellate alone: triangle, square, pentagon, hexagon?"
+
+notes: Slide the pieces; do not flip or turn them.
+answers: >-
+  Question 1: each bump fits the gap it was cut from.
+  Question 2: no.
+  Question 3: triangle, square and hexagon.

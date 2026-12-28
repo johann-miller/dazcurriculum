@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: H44
 title: Shortest Path Networks
 bands: [high]
+minutes: 30
+
+objective: Find the shortest route in a network with string, then with an algorithm.
+
+materials:
+  - { item: string, qty: 200 }
+  - { item: masking-tape, qty: 20 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: marker, qty: 1 }
+  - { item: paper, qty: 1 }
+
+steps:
+  - Draw 6 towns, A to F. Join them with 8 roads and give each a length from 5 to 20 cm.
+  - Cut string to each length. Tie the strings together at the towns.
+  - Hold A and F and pull gently apart. The tight strings are the shortest route.
+  - "Now use Dijkstra's method: from A, always visit the nearest town not yet visited, and record its total distance."
+  - Compare the results.
+
+results:
+  label: Route A to F
+  columns: [Route, Total (cm)]
+  rows: [My guess, String, Algorithm]
+
+questions:
+  - Did the two methods agree?
+  - Why does the tight string show the shortest route?
+  - What would a map application add to the lengths besides distance?
+
+notes: Allow 2 cm extra on each string for knots. Limit the network to 8 roads to stay within the time.
+answers: >-
+  The two methods should agree.
+  Question 2: the shortest route becomes tight first and holds the towns at that distance.
+  Question 3: examples are speed limits, traffic and tolls.

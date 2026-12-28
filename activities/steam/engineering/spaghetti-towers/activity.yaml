@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M01
 title: Spaghetti Towers
 bands: [middle]
+minutes: 30
+
+objective: Build the tallest freestanding tower that supports a marshmallow, and identify where it fails.
+
+materials:
+  - { item: spaghetti, qty: 20 }
+  - { item: masking-tape, qty: 100 }
+  - { item: string, qty: 100 }
+  - { item: marshmallow-large, qty: 1 }
+  - { item: tape-measure, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: timer, qty: 1 }
+allergens: [wheat]
+
+steps:
+  - Sketch a design for 2 minutes before touching materials.
+  - Build a tower that stands without being taped to the table.
+  - Test early with the marshmallow on top.
+  - Record the height at 10 minutes, then improve the design.
+  - Record the final height at 18 minutes.
+
+results:
+  label: Tower
+  columns: [Height (cm), Where it bent or failed]
+  rows: [10 minutes, 18 minutes]
+
+questions:
+  - Which members were in compression and which were in tension?
+  - What did testing early reveal?
+  - How would you change the base with more material?
+
+notes: The usual failure is adding the marshmallow only at the end. The food is not eaten.
+answers: >-
+  Question 1: upright pieces are usually in compression and bend; diagonal pieces and string are in tension.
+  Question 2: the marshmallow is heavier than it looks.

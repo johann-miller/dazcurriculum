@@ -1,4 +1,34 @@
-dummy: true # Dummy data. Not written yet.
 id: E04
 title: Foil Boat Challenge
 bands: [elementary]
+minutes: 30
+
+objective: Shape a boat that carries the most pennies before it sinks.
+
+materials:
+  - { item: foil-15, qty: 2 }
+  - { item: penny, qty: 60 }
+  - { item: tub, qty: 1 }
+  - { item: paper-towel, qty: 2 }
+
+steps:
+  - Fill the tub with water about 8 cm deep.
+  - Fold one foil square into a boat.
+  - Float it and add pennies one at a time.
+  - Count the pennies when it sinks.
+  - Use the second square to make a better boat.
+
+results:
+  label: Boat
+  columns: [Pennies held]
+  rows: [Boat 1, Boat 2]
+
+questions:
+  - Which boat held more?
+  - Was it wide or narrow? Were the sides tall or short?
+  - Why does a flat boat hold more than a foil ball?
+
+notes: Dry spilled water at once.
+answers: >-
+  Question 1: usually the wide boat with tall sides.
+  Question 3: a wide boat pushes aside more water, and the water pushes back up on it.

@@ -1,4 +1,44 @@
-dummy: true # Dummy data. Not written yet.
 id: M11
 title: Ice Cream in a Bag
 bands: [middle]
+minutes: 30
+
+objective: Use salt to make ice cold enough to freeze a liquid.
+
+materials:
+  - { item: half-and-half, qty: 120 }
+  - { item: sugar, qty: 15 }
+  - { item: vanilla-extract, qty: 1 }
+  - { item: zip-bag-quart, qty: 1, reusable: false }
+  - { item: zip-bag-gallon, qty: 1 }
+  - { item: ice, qty: 30 }
+  - { item: rock-salt, qty: 100 }
+  - { item: thermometer, qty: 1 }
+  - { item: gloves-or-towel, qty: 1 }
+  - { item: plastic-spoon, qty: 1 }
+allergens: [milk]
+
+steps:
+  - Seal the half-and-half, sugar and vanilla in the small bag. Press out the air.
+  - Put the ice in the large bag and measure its temperature.
+  - Add the salt and the small bag. Seal it.
+  - Wear gloves. Shake for 8 minutes.
+  - Measure the ice again. Wipe off the small bag before you open it.
+
+results:
+  label: Temperature
+  columns: [Degrees]
+  rows: [Ice alone, Ice with salt]
+
+questions:
+  - How did the salt change the temperature?
+  - Where did the heat in the cream go?
+  - Why is salt put on icy roads?
+
+notes: >-
+  Lactose intolerance: use lactose-free half-and-half. Milk allergy: use oat creamer in a clean, separate kit. Read every label: no nuts, soy, egg or wheat, and no toppings. Salted ice can injure skin: gloves are required. Wash hands first.
+prepare: Bring the ice in a cooler. Keep the half-and-half cold until use.
+answers: >-
+  The ice alone is near 0 °C (32 F). With salt it falls to about -10 °C (14 F) or lower.
+  Question 2: into the ice, which used it to melt.
+  Question 3: salt lowers the freezing point, so the ice melts.

@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: M10
 title: Film Canister Rockets
 bands: [middle]
+minutes: 30
+
+objective: Test how water temperature changes the speed of a gas-producing reaction.
+
+materials:
+  - { item: film-canister-snap-in-lid, qty: 1 }
+  - { item: antacid-tablet-effervescent, qty: 3 }
+  - { item: safety-goggles, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Put on goggles and go outside.
+  - Fill the canister one third full of cold water.
+  - Drop in half a tablet. Snap the lid on, set it lid down on the ground and step back 2 m.
+  - Time from closing to launch. Do it again.
+  - Repeat with room-temperature and warm water.
+
+results:
+  label: Time to launch (seconds)
+  columns: [Trial 1, Trial 2]
+  rows: [Cold, Room temperature, Warm]
+
+questions:
+  - What builds up inside the canister?
+  - How did temperature change the time?
+  - Why do particles react faster when they are warmer?
+
+notes: >-
+  Goggles are required. If it does not launch, wait 60 seconds before approaching. No one leans over a canister.
+prepare: Bring cold and warm (not hot) water in bottles or a thermos. Break the tablets in half.
+answers: >-
+  Warm water launches first.
+  Question 1: carbon dioxide gas, which raises the pressure.
+  Question 3: the particles move faster and collide more often and harder.

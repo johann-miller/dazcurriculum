@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: E02
 title: Straw Bridge
 bands: [elementary]
+minutes: 30
+
+objective: Build a bridge that crosses a 25 cm gap and holds pennies.
+
+materials:
+  - { item: straw, qty: 12 }
+  - { item: masking-tape, qty: 60 }
+  - { item: cup-paper, qty: 1 }
+  - { item: penny, qty: 50 }
+  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1 }
+  - { item: textbook, qty: 4 }
+
+steps:
+  - Make two stacks of books 25 cm apart.
+  - Tape straws together to make a bridge across the gap.
+  - Set the cup on the middle of the bridge.
+  - Add pennies one at a time until the bridge bends or falls.
+  - Make the bridge stronger and test again.
+
+results:
+  label: Bridge
+  columns: [Pennies held]
+  rows: [First bridge, Second bridge]
+
+questions:
+  - Where did the bridge bend first?
+  - What made the second bridge stronger?
+  - What shapes do you see in real bridges?
+
+notes: The bridge rests on the supports; it is not taped to them.
+answers: >-
+  Question 1: usually in the middle.
+  Question 2: bundles of straws and triangles resist bending.
+  Question 3: triangles, arches and rectangles.

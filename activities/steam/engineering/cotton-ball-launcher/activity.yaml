@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: E05
 title: Cotton Ball Launcher
 bands: [elementary]
+minutes: 30
+
+objective: Build a launcher and find how far back to pull it for the longest shot.
+
+materials:
+  - { item: craft-stick, qty: 7 }
+  - { item: rubber-band, qty: 5 }
+  - { item: plastic-spoon, qty: 1 }
+  - { item: cotton-ball, qty: 3 }
+  - { item: tape-measure, qty: 1 }
+
+steps:
+  - Stack 5 sticks. Put a rubber band on each end.
+  - Put a rubber band on one end of the other 2 sticks.
+  - Slide the stack between the 2 sticks, as in the picture. Hold it with a rubber band.
+  - Fasten the spoon to the top stick with a rubber band.
+  - Hold the base. Launch a cotton ball with a small, medium and big pull.
+
+figure: A side view of the launcher. A stack of sticks lies between two long sticks that are banded together at one end. A spoon is fastened to the raised upper stick.
+
+results:
+  label: Distance (cm)
+  columns: [Shot 1, Shot 2, Shot 3]
+  rows: [Small pull, Medium pull, Big pull]
+
+questions:
+  - Which pull sent it farthest?
+  - Were the 3 shots the same?
+  - How could you make it go higher instead of farther?
+
+notes: Launch cotton balls only, and never toward a person.
+answers: >-
+  Question 1: usually the big pull, because the bent stick stores more energy.
+  Question 2: no; small differences in the pull and the air change each shot.
+  Question 3: tilt the launcher back.

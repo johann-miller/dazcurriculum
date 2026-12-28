@@ -1,4 +1,36 @@
-dummy: true # Dummy data. Not written yet.
 id: E44
 title: Binary Bracelets
 bands: [elementary]
+minutes: 30
+
+objective: Write a letter the way a computer does, with only two colors.
+
+materials:
+  - { item: pony-bead-any-other-color, qty: 2 }
+  - { item: elastic-cord, qty: 25 }
+  - { item: scissors, qty: 1 }
+  - { item: pony-bead-black, qty: 8 }
+  - { item: pony-bead-white, qty: 8 }
+
+steps:
+  - "Count your letter's place in the alphabet: A is 1, B is 2, C is 3."
+  - Look at the numbers at the top of the table. Pick the ones that add up to your letter's number.
+  - Write 1 under each number you use and 0 under the others.
+  - "String 5 beads in the same order: black for 1, white for 0."
+  - Add a color bead and do a second letter.
+
+results:
+  label: Letter
+  columns: ["16", "8", "4", "2", "1"]
+  rows: [Letter 1, Letter 2]
+
+questions:
+  - What number is your letter?
+  - Which letters use only one black bead?
+  - What is the biggest number 5 beads can make?
+
+notes: Beads are a choking hazard for younger siblings.
+answers: >-
+  Example: K is 11, or 8 + 2 + 1, so 0 1 0 1 1: white, black, white, black, black.
+  Question 2: A, B, D, H and P.
+  Question 3: 31.

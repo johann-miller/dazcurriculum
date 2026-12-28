@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: M02
 title: Truss Bridge
 bands: [middle]
+minutes: 30
+
+objective: Compare square and triangular frames, then build a truss bridge.
+
+materials:
+  - { item: strip-cardstock, qty: 20 }
+  - { item: brass-fastener, qty: 20 }
+  - { item: cup-paper, qty: 1 }
+  - { item: string, qty: 30 }
+  - { item: penny, qty: 100 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - Join 4 strips into a square and 3 strips into a triangle. Push on a corner of each.
+  - Add a diagonal to the square and push again.
+  - Take them apart. Build two copies of the truss in the picture.
+  - Connect the two with strips. Set the bridge across a 20 cm gap.
+  - Hang the cup from the middle and add pennies until the bridge bends or fails.
+
+figure: "One side of the bridge: seven strips joined by five fasteners into three triangles in a row."
+
+results:
+  label: Frame
+  columns: [Rigid or not?]
+  rows: [Square, Triangle, Square with diagonal]
+
+questions:
+  - Why does a triangle keep its shape?
+  - How many pennies did the bridge hold?
+  - Which member failed first?
+
+notes: The hinge effect of the fasteners is what makes the comparison visible.
+prepare: >-
+  Cut the strips and punch a hole 1 cm from each end: about 20 minutes per 10 kits with a paper cutter. The strips can be reused, or buy punched plastic strips.
+answers: >-
+  Square: not rigid. Triangle: rigid. Square with diagonal: rigid.
+  Question 1: its angles cannot change unless a side changes length.

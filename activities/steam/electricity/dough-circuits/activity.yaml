@@ -1,4 +1,45 @@
-dummy: true # Dummy data. Not written yet.
 id: E29
 title: Dough Circuits
 bands: [elementary]
+minutes: 30
+
+objective: Build a circuit from modeling dough and light an LED.
+
+materials:
+  - { item: dough-salt, qty: 60 }
+  - { item: modeling-clay, qty: 30 }
+  - { item: led-10mm, qty: 2 }
+  - { item: battery-holder-4aa, qty: 1 }
+  - { item: battery-aa, qty: 4 }
+  - { item: paper-towel, qty: 1 }
+
+steps:
+  - Make two balls of dough. Keep them apart.
+  - Push one battery wire into each ball.
+  - Push the long leg of the LED into the ball with the red wire. Push the short leg into the other ball.
+  - Push the balls together. What happens?
+  - Pull them apart. Put a wall of clay between them and push together. Add the second LED.
+
+figure: Two balls of dough with a gap between them. The red battery wire and the long leg of the LED go into one ball, and the black wire and the short leg go into the other.
+
+results:
+  label: LED
+  columns: ["On or off?"]
+  rows: [Dough apart, Dough touching, Clay between]
+
+questions:
+  - Why did the light go out when the dough touched?
+  - Which one lets electricity through, dough or clay?
+  - What happens if you turn the LED around?
+
+notes: >-
+  Never touch the LED legs to the battery wires; the LED burns out and can crack.
+  Nothing is eaten. Wipe the wires afterward, since salt corrodes them.
+prepare: >-
+  Test the dough with one LED. It must contain salt to carry electricity, and most brands contain wheat, so read the label.
+  The clay must be oil-based modeling clay, which does not carry electricity.
+answers: >-
+  On, off, on.
+  Question 1: electricity took the easier path through the dough and went around the LED. This is a short circuit.
+  Question 2: the dough, because it contains salt and water.
+  Question 3: it does not light. Electricity passes through an LED in only one direction.

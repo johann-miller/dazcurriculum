@@ -83,6 +83,7 @@ Needs Node 22.17 or newer, [Tectonic](https://tectonic-typesetting.github.io)
 npm install
 npm run check   # finds mistakes, in a second
 npm run build   # makes the PDFs, in dist/
+npm run print   # joins them into one PDF per grade band, in print/
 npm test
 ```
 
@@ -102,6 +103,8 @@ top of that file.
 - **The look is in one place.** Changing the template changes every sheet.
 - **Quantities are for one kit.** The website multiplies them by the number of
   kits someone enters, adds activities together, and rounds up to whole packs.
+  Reusable items are counted for the week that needs the most, not added across
+  weeks.
 - **Nothing says who a kit is for.** Whether it serves one student or a group is
   up to staff, so there is no field for it here and no mention on the website.
 - **Changes go through pull requests.** Each one is checked and approved before

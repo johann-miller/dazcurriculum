@@ -1,0 +1,15 @@
+% simple-motor
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.27in,y=0.27in,line cap=round,line join=round,font=\tiny,line width=0.6pt]
+ \draw[rounded corners=2pt] (-3,0) rectangle (3,1.8); \draw (3,0.65) rectangle (3.25,1.15);
+ \node at (0,0.7) {D battery};
+ \draw (-3.12,0.4)--(-3.12,3.5) (3.37,0.4)--(3.37,3.5);
+ \draw (-3.12,3.75) circle (0.25) (3.37,3.75) circle (0.25);
+ \draw[fill=black!20] (-0.8,1.8) rectangle (0.8,2.15);
+ \draw (-3.5,3.75)--(-1.05,3.75) (1.05,3.75)--(3.75,3.75);
+ \draw (0,3.75) ellipse (1.05 and 1.35); \draw (0,3.75) ellipse (0.95 and 1.25); \draw (0,3.75) ellipse (0.85 and 1.15);
+ \node[anchor=south] at (0,5.1) {coil};
+ \draw[line width=0.3pt] (0.8,2)--(1.6,2.3); \node[anchor=west] at (1.55,2.35) {magnet};
+ \draw[line width=0.3pt] (-3.05,2.6)--(-2.5,2.6); \node[anchor=west] at (-2.55,2.6) {safety pin};
+ \draw[line width=0.3pt] (-2,3.85)--(-2.2,4.5); \node[align=center,anchor=south] at (-2.3,4.45) {all sanded};
+ \draw[line width=0.3pt] (2.2,3.85)--(2.4,4.5); \node[align=center,anchor=south] at (2.5,4.45) {top half\\sanded};
+\end{tikzpicture}

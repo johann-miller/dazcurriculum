@@ -1,4 +1,38 @@
-dummy: true # Dummy data. Not written yet.
 id: M16
 title: Why We Have Seasons
 bands: [middle]
+minutes: 30
+
+objective: Measure how the angle of light changes how much each area receives.
+
+materials:
+  - { item: flashlight, qty: 1 }
+  - { item: graph-paper, qty: 2 }
+  - { item: protractor, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: foam-ball-5-cm, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Hold the flashlight 20 cm above the graph paper, pointing straight down. Trace the lit area.
+  - Tilt the flashlight to 60 degrees from the paper at the same distance. Trace it.
+  - Repeat at 30 degrees.
+  - Count the squares in each.
+  - Put the ball on the pencil and tilt it. Shine the flashlight on it from the left, then from the right. Keep the tilt the same.
+
+results:
+  label: Light
+  columns: [Squares lit]
+  rows: [90 degrees, 60 degrees, 30 degrees]
+
+questions:
+  - Which angle spread the light over the largest area?
+  - Which angle is most like winter in Ohio?
+  - Earth is closest to the Sun in January. What does this show about the cause of seasons?
+
+notes: A flashlight with a narrow, even beam works best.
+answers: >-
+  The areas are in a ratio of about 1 : 1.2 : 2.
+  Question 1: 30 degrees.
+  Question 2: 30 degrees, because the winter Sun is low.
+  Question 3: distance is not the cause; the tilt of Earth is.

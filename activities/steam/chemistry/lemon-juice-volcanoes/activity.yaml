@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: E11
 title: Lemon Juice Volcanoes
 bands: [elementary]
+minutes: 30
+
+objective: Find out which acid makes the biggest eruption.
+
+materials:
+  - { item: baking-soda, qty: 30 }
+  - { item: lemon-juice, qty: 30 }
+  - { item: vinegar, qty: 30 }
+  - { item: dish-soap, qty: 5 }
+  - { item: food-coloring, qty: 1, shared: true }
+  - { item: cup-clear-small, qty: 3 }
+  - { item: tray, qty: 1 }
+  - { item: measuring-spoons, qty: 1 }
+
+steps:
+  - Set 3 cups on the tray. Put 2 teaspoons of baking soda in each.
+  - Add a drop of soap and a drop of color to each.
+  - Pour 2 tablespoons of water in cup 1, lemon juice in cup 2 and vinegar in cup 3.
+  - Watch and compare the foam.
+  - Change one thing to make more foam. Try it in the best cup.
+
+results:
+  label: Foam
+  columns: ["None, some or a lot?"]
+  rows: [Water, Lemon juice, Vinegar]
+
+questions:
+  - Which cup made the most foam?
+  - Why did water not make foam?
+  - What does the soap do?
+
+notes: Lemon juice stings eyes and small cuts. Bottled juice is adequate.
+answers: >-
+  Question 1: lemon juice or vinegar; the strength differs by brand.
+  Question 2: water is not an acid, so no gas is made.
+  Question 3: it traps the gas in bubbles.

@@ -1,4 +1,40 @@
-dummy: true # Dummy data. Not written yet.
 id: H19
 title: Friction on a Ramp
 bands: [high]
+minutes: 30
+
+objective: Find the coefficient of static friction from the angle at which a block slides.
+
+materials:
+  - { item: wood-board-or-stiff-cardboard-50-cm, qty: 1 }
+  - { item: wood-block, qty: 1 }
+  - { item: sandpaper-sheet, qty: 1 }
+  - { item: aluminum-foil, qty: 1 }
+  - { item: protractor, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: penny, qty: 20 }
+  - { item: calculator, qty: 1 }
+  - { item: masking-tape, qty: 30 }
+
+steps:
+  - Place the block on the board. Raise one end slowly until the block just slides.
+  - Measure the angle. Repeat 3 times.
+  - "Calculate the coefficient: tan(angle)."
+  - Tape pennies on the block and repeat.
+  - Cover the board with sandpaper, then foil, and repeat.
+
+results:
+  label: Slide angle (degrees)
+  columns: [Trial 1, Trial 2, Trial 3, Coefficient]
+  rows: [Bare board, Bare board with pennies, Sandpaper, Foil]
+
+questions:
+  - Did the added mass change the angle? Explain.
+  - Draw the forces on the block just before it slides.
+  - Why does the mass cancel in the equation?
+
+notes: Raise the board smoothly; a jerk gives a low angle.
+answers: >-
+  Question 1: no, or very little.
+  Question 2: gravity (down), the normal force (out from the board) and friction (up along the board).
+  Question 3: weight along the ramp and friction both grow with mass.

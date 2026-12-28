@@ -1,4 +1,35 @@
-dummy: true # Dummy data. Not written yet.
 id: E48
 title: Toothpick Shapes
 bands: [elementary]
+minutes: 30
+
+objective: Build flat and solid shapes and find which are strongest.
+
+materials:
+  - { item: toothpick, qty: 30 }
+  - { item: marshmallow-mini, qty: 20 }
+
+steps:
+  - Build a triangle and a square. Push on a corner of each.
+  - Build a cube.
+  - Build a pyramid with a square bottom.
+  - Count the corners and the edges.
+  - Push gently on the top of each. Make the cube stronger.
+
+results:
+  label: Shape
+  columns: [Corners, Edges]
+  rows: [Cube, Pyramid]
+
+questions:
+  - Which shape was wobbly?
+  - How did you make the cube stronger?
+  - Where do you see triangles in buildings?
+
+notes: >-
+  Slightly stale marshmallows hold better. Marshmallows contain gelatin; clay is a substitute. Not for eating.
+answers: >-
+  The cube has 8 corners and 12 edges; the pyramid has 5 and 8.
+  Question 1: the square and the cube.
+  Question 2: a toothpick across a side makes triangles.
+  Question 3: roofs, bridges and towers.

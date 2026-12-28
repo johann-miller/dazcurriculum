@@ -8,6 +8,7 @@
 	"scripts": {
 		"check": "node scripts/build.mjs --check",
 		"build": "node scripts/build.mjs",
+		"print": "node scripts/print.mjs",
 		"test": "node --test"
 	},
 	"dependencies": {

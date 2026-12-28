@@ -1,4 +1,37 @@
-dummy: true # Dummy data. Not written yet.
 id: M43
 title: Sorting Networks
 bands: [middle]
+minutes: 30
+
+objective: Sort numbers by following a fixed set of comparisons.
+
+materials:
+  - { item: masking-tape, qty: 800 }
+  - { item: index-card, qty: 8 }
+  - { item: marker, qty: 1 }
+  - { item: timer, qty: 1 }
+
+steps:
+  - Tape the lanes on the floor from the picture. Four people stand at the left, one number card each.
+  - Walk along your lane. Where two lanes are joined, compare cards. The smaller number takes the upper lane.
+  - At the end, check the order.
+  - Mix the numbers and run it again.
+  - Race another group, or beat your own time.
+
+figure: Four lanes numbered 1 to 4. Lanes 1 and 2, and 3 and 4, are joined in step 1. Lanes 1 and 3, and 2 and 4, are joined in step 2. Lanes 2 and 3 are joined in step 3.
+
+results:
+  label: Run
+  columns: [Sorted?, Time (seconds)]
+  rows: [Run 1, Run 2, Run 3]
+
+questions:
+  - Did it work for every starting order?
+  - Which comparisons happened at the same time?
+  - Why would a computer do several comparisons at once?
+
+notes: One network serves 4 to 8 students. It can also be run on paper with cards.
+answers: >-
+  It sorts every starting order.
+  Question 2: the first two comparisons, and the next two.
+  Question 3: it finishes sooner: 5 comparisons in 3 steps.

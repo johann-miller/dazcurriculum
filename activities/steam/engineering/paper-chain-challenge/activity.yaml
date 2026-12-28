@@ -1,4 +1,33 @@
-dummy: true # Dummy data. Not written yet.
 id: E06
 title: Paper Chain Challenge
 bands: [elementary]
+minutes: 30
+
+objective: Make the longest paper chain from one sheet of paper.
+
+materials:
+  - { item: construction-paper, qty: 2 }
+  - { item: scissors, qty: 1 }
+  - { item: masking-tape, qty: 60 }
+  - { item: ruler, qty: 1 }
+
+steps:
+  - "Plan first: will you cut wide or thin strips?"
+  - Cut the sheet into strips.
+  - Tape the strips into linked loops.
+  - Stop after 10 minutes and measure the chain.
+  - Try a new plan with the second sheet.
+
+results:
+  label: Chain
+  columns: [Number of loops, Length (cm)]
+  rows: [Chain 1, Chain 2]
+
+questions:
+  - Which strips made the longer chain?
+  - What slowed you down?
+  - What would you do with one more minute?
+
+notes: The second attempt may be done by a pair working together.
+answers: >-
+  Question 1: thin strips make more loops, so the chain is longer, but they take more time and tear more easily.

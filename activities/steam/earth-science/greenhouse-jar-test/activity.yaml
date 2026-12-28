@@ -1,4 +1,43 @@
-dummy: true # Dummy data. Not written yet.
 id: H32
 title: Greenhouse Jar Test
 bands: [high]
+minutes: 30
+
+objective: Compare warming in open and covered containers, and evaluate the model.
+
+materials:
+  - { item: cup-clear-large, qty: 2 }
+  - { item: thermometer, qty: 2 }
+  - { item: construction-paper-black, qty: 1 }
+  - { item: plastic-wrap, qty: 1 }
+  - { item: rubber-band, qty: 1 }
+  - { item: graph-paper, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: timer, qty: 1 }
+  - { item: lamp-heat, qty: 2, shared: true }
+
+steps:
+  - Put an equal piece of black paper in the bottom of each cup. Stand a thermometer in each, with the bulb behind a paper flap for shade.
+  - Cover one cup with plastic wrap and a rubber band.
+  - Place both cups 25 cm from the lamp, at equal distances. Record the starting temperatures.
+  - Turn on the lamp. Record both temperatures every 3 minutes for 15 minutes.
+  - Between readings, graph both cups on the same axes.
+
+results:
+  label: Temperature (°C)
+  columns: [0 min, 3 min, 6 min, 9 min, 12 min, 15 min]
+  rows: [Open cup, Covered cup]
+
+questions:
+  - Which cup warmed more, and by how much?
+  - { ask: The cover mainly stops warm air from leaving. How is this different from what carbon dioxide does?, lines: 2 }
+  - Which part of the model is accurate?
+
+notes: The lamp becomes hot; keep paper and plastic at least 25 cm away. An LED bulb does not work. Direct sun is a substitute for the lamp.
+prepare: >-
+  Set up the lamps on heat-safe surfaces. One lamp serves up to 4 kits placed in a circle, so change the number of lamps to suit the room.
+  Check that the thermometers in each pair agree at room temperature. Incandescent bulbs may be sold as heat or appliance bulbs.
+answers: >-
+  Question 1: usually the covered cup, by a few degrees.
+  Question 2: carbon dioxide does not hold air in place. It absorbs infrared radiation (heat) coming from the ground and sends some of it back.
+  Question 3: light passes in and warms the dark surface, and slowing the loss of heat raises the temperature.

@@ -1,4 +1,35 @@
-dummy: true # Dummy data. Not written yet.
 id: H38
 title: Coin Toss Genetics
 bands: [high]
+minutes: 30
+
+objective: Compare predicted and observed genetic ratios.
+
+materials:
+  - { item: penny, qty: 2 }
+  - { item: masking-tape, qty: 5 }
+  - { item: calculator, qty: 1 }
+  - { item: pencil, qty: 1 }
+
+steps:
+  - Label one side of each coin T (dominant) and the other t. Draw the Punnett square for Tt x Tt.
+  - Predict the results of 40 tosses.
+  - Toss both coins 40 times and tally.
+  - Calculate the percentages.
+  - Combine the data from the whole class.
+
+results:
+  label: Offspring
+  columns: [Predicted out of 40, My result, Class total]
+  rows: [TT, Tt, tt]
+
+questions:
+  - How close was your ratio to 1:2:1?
+  - Was the class total closer than yours? Why?
+  - Two parents carry a recessive allele and have 3 children without the trait. What is the chance for the fourth?
+
+notes: Use generic traits, not family medical histories.
+answers: >-
+  Predicted: 10, 20 and 10.
+  Question 2: usually yes, because chance has less effect in a larger sample.
+  Question 3: 1 in 4. Each child is independent.

@@ -1,4 +1,39 @@
-dummy: true # Dummy data. Not written yet.
 id: H31
 title: Plate Boundary Models
 bands: [high]
+minutes: 30
+
+objective: Model four plate boundaries and link each one to a real landform.
+
+materials:
+  - { item: foam-sheet, qty: 2 }
+  - { item: dough-salt, qty: 200, reusable: true }
+  - { item: tray, qty: 1 }
+  - { item: ruler, qty: 1 }
+  - { item: plastic-knife, qty: 1 }
+
+steps:
+  - Spread the dough evenly on both foam sheets, about 0.5 cm thick. The foam is a plate and the dough is its crust.
+  - Set the sheets side by side with the edges touching. Move them as shown in picture 1. Record what the crust does.
+  - Smooth the dough and reset. Do pictures 2 and 3 the same way.
+  - Reset. Scratch a straight line across both plates with the knife. Do picture 4 and measure the offset.
+  - "Match each boundary to one landform: Andes, Himalayas, Mid-Atlantic Ridge, San Andreas Fault."
+
+figure: Four small diagrams of two plates. In 1 they move apart. In 2 they push together at the same level. In 3 they push together and one slides under the other. In 4, seen from above, they slide past each other.
+
+results:
+  label: Boundary
+  columns: [What the crust did, Real landform]
+  rows: ["1. Divergent", "2. Convergent: continents", "3. Convergent: subduction", "4. Transform"]
+
+questions:
+  - Which boundary made the highest feature?
+  - What fills the gap at a real divergent boundary?
+  - Name one important thing that this model leaves out.
+
+notes: Knead the dough until soft before the session. Seal it in a bag afterward for reuse. Move the plates slowly.
+answers: >-
+  1: a gap opens; Mid-Atlantic Ridge. 2: the crust folds and rises; Himalayas. 3: one plate sinks and the edge of the other wrinkles; Andes. 4: the line is broken and offset; San Andreas Fault.
+  Question 1: usually the collision of two continents.
+  Question 2: molten rock (magma), which cools into new crust.
+  Question 3: examples are heat and magma, the slow speed (a few centimeters per year), and earthquakes.
