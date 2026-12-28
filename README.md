@@ -9,7 +9,7 @@ anything else private.
 ## Change an activity
 
 1. Open its `activity.yaml` on GitHub, such as
-   [Paper Helicopter Drop](activities/steam/paper-helicopter-drop/activity.yaml),
+   [Paper Helicopter Drop](activities/steam/physics/paper-helicopter-drop/activity.yaml),
    and click the pencil.
 2. Make the change, click **Commit changes**, and choose **Create a new
    branch** and start a pull request.
@@ -20,15 +20,20 @@ anything else private.
 
 ## Add an activity
 
-Make a folder in the subject's folder, named in lowercase with dashes
-(`activities/steam/egg-drop/`). That name becomes the page's address. Copy an
-existing `activity.yaml` into it and change what it says.
+Activities are in `activities/<subject>/<topic>/<activity>/`. Make a folder in
+the topic's folder, named in lowercase with dashes
+(`activities/steam/physics/ramp-races/`). That name becomes the page's address.
+Copy an existing `activity.yaml` into it and change what it says. New topics go
+in [`subjects.yaml`](subjects.yaml).
+
+**Dummy activities** (`dummy: true`) hold a place until they are written: they
+have a title and levels, no PDF, and show as "in progress". To write one, delete
+the `dummy` line and fill in the fields below.
 
 | Field | |
 |---|---|
 | `title`, `objective` | |
 | `bands` | Any of `elementary`, `middle`, `high` |
-| `program`, `week` | `academic` or `summer`, and the week it's taught |
 | `minutes` | How long it takes |
 | `steps` | One `- ` line each |
 | `materials` | Optional. What's in one kit (below) |
@@ -47,13 +52,17 @@ get back, such as scissors, `reusable: true`.
 **Picture.** Add `figure.png`, `figure.jpg` or `figure.tex` (one TikZ picture)
 to the folder. Only use pictures we have the right to publish.
 
-**Extra pages.** A `handout.tex` in the folder, a complete LaTeX document, is
-added to the end of the PDF. It isn't shown on the web page.
+## Change the schedule
+
+[`schedule/steam.yaml`](schedule/steam.yaml) says which activity each level does
+in each week. It is separate from the activities: changing one never requires
+changing the other. An activity can be on the schedule once, several times or
+not at all.
 
 ## On your own computer (optional)
 
 Needs Node 22.17 or newer, [Tectonic](https://tectonic-typesetting.github.io)
-0.17.0 and `pdftocairo` (Poppler).
+0.17.0 and Poppler (`pdftocairo`, `pdfinfo`).
 
 ```sh
 npm install
@@ -62,13 +71,20 @@ npm run build   # makes the PDFs, in dist/
 npm test
 ```
 
-The look of the PDFs is in `template/stemactivity.sty`.
+The look of the PDFs is in `template/stemactivity.sty`. The name or logo at the
+bottom of every sheet is `\brand`, and the address is `\brandsite`, both at the
+top of that file.
 
 ## Why it works this way
 
 - **Activities are data files, not LaTeX documents.** The PDF, the web page and
   the shopping list all come from the same file, so they can't disagree.
   Quantities can't be read reliably out of a LaTeX document.
+- **The schedule is separate from the activities,** so weeks can be rearranged
+  without editing any activity.
+- **Every sheet fits on one page,** instructor notes included, so an activity
+  needs little preparation. The build refuses a longer one.
+- **The look is in one place.** Changing the template changes every sheet.
 - **Quantities are for one kit.** The website multiplies them by the number of
   kits someone enters, adds activities together, and rounds up to whole packs.
 - **Nothing says who a kit is for.** Whether it serves one student or a group is

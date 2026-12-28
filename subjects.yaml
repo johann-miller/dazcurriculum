@@ -1,4 +1,10 @@
-# Folder name in activities/: the name printed at the top of the page.
-steam: STEAM
-physical-education: Physical Education
-culture: Culture
+# Folder in activities/: the name people see, and its topics (the folders inside it).
+steam:
+  name: STEAM
+  topics: [physics, astronomy, biology, chemistry, engineering, electricity, earth-science, computing, art-and-math]
+physical-education:
+  name: Physical Education
+  topics: []
+culture:
+  name: Culture
+  topics: []

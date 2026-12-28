@@ -45,7 +45,7 @@ export function document(a, subjectName) {
 			? '\\input{figure.tex}'
 			: `\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics[width=\\linewidth,height=3in,keepaspectratio]{${a.picture}}}`;
 	const parts = [
-		`\\activityheader{${escape(a.title)}}{${bands}}{${a.minutes}}`,
+		`\\activityheader{${escape(a.title)}}{${escape(subjectName)}}{${bands}}{${a.minutes}}`,
 		environment('objective', escape(a.objective)),
 		a.materials.length &&
 			environment('materials', environment('matlist', items(a.materials.map((m) => escape(m.label))))),
@@ -65,17 +65,10 @@ export function document(a, subjectName) {
 					)
 				)
 			),
-		a.notes && `\\vfill\n${environment('teachernotes', escape(a.notes))}`,
-		a.handout && '\\includepdf[pages=-]{handout.pdf}'
+		a.notes && `\\vfill\n${environment('teachernotes', escape(a.notes))}`
 	];
 	return `\\documentclass[11pt]{article}
 \\usepackage{stemactivity}
-\\usepackage{graphicx,pdfpages}
-% Tectonic's default font has no bold small caps, which the headings use.
-\\DeclareFontFamily{T1}{lmr}{}
-\\DeclareFontShape{T1}{lmr}{bx}{sc}{<->ssub*cmr/bx/sc}{}
-\\DeclareFontShape{T1}{lmr}{b}{sc}{<->ssub*cmr/bx/sc}{}
-\\lhead{\\textsc{ETSS ${escape(subjectName)} activity series}}
 \\begin{document}
 ${parts.filter(Boolean).join('\n')}
 \\end{document}

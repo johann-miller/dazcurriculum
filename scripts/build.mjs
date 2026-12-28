@@ -1,7 +1,7 @@
 // Checks every activity, then makes dist/: the PDFs, the pictures and
 // activities.json, which the curriculum website downloads. --check only checks.
 import { execFile } from 'node:child_process';
-import { copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
@@ -14,13 +14,18 @@ const root = join(import.meta.dirname, '..');
 const dist = join(root, 'dist');
 const WIDTH = 270; // of a picture on the website
 
-const { subjects, materials, activities, errors } = load(root);
+const { subjects, materials, activities, schedule, unscheduled, errors } = load(root);
 if (errors.length) {
 	console.error(errors.map((e) => `✗ ${e}`).join('\n'));
 	process.exit(1);
 }
-console.log(`✓ ${activities.length} activities checked`);
+const dummies = activities.filter((a) => a.dummy).length;
+console.log(`✓ ${activities.length} activities checked (${dummies} dummy)`);
+if (unscheduled.length) console.log(`  Not on the schedule: ${unscheduled.join(', ')}`);
 if (process.argv.includes('--check')) process.exit();
+
+/** "earth-science" is Earth science. */
+const topicName = (id) => (id[0].toUpperCase() + id.slice(1)).replaceAll('-', ' ');
 
 /** What went wrong, without the pages of log around it. */
 function reason(log) {
@@ -43,14 +48,24 @@ async function latex(dir, name) {
 }
 
 async function build(a) {
+	const about = {
+		slug: a.slug,
+		title: a.title,
+		subject: a.subject,
+		topic: topicName(a.topic),
+		bands: a.bands.map((b) => BANDS[b])
+	};
+	if (a.dummy) return { ...about, dummy: true };
 	const dir = mkdtempSync(join(tmpdir(), 'activity-'));
 	try {
 		cpSync(a.dir, dir, { recursive: true });
-		copyFileSync(join(root, 'template/stemactivity.sty'), join(dir, 'stemactivity.sty'));
-		const handout = existsSync(join(dir, 'handout.tex'));
-		if (handout) await latex(dir, 'handout');
-		writeFileSync(join(dir, 'sheet-.tex'), document({ ...a, handout }, subjects[a.subject]));
+		cpSync(join(root, 'template'), dir, { recursive: true });
+		writeFileSync(join(dir, 'sheet-.tex'), document(a, subjects[a.subject].name));
 		await latex(dir, 'sheet-');
+		const { stdout } = await run('pdfinfo', ['sheet-.pdf'], { cwd: dir });
+		const pages = Number(/^Pages:\s*(\d+)/m.exec(stdout)?.[1]);
+		if (pages !== 1)
+			throw new Error(`The sheet is ${pages} pages; it must fit on one. Shorten the text or use fewer answer lines.`);
 		copyFileSync(join(dir, 'sheet-.pdf'), join(dist, `${a.slug}.pdf`));
 
 		let figure;
@@ -68,14 +83,7 @@ async function build(a) {
 			figure = { src, alt: a.figure, width: WIDTH, height: Math.round((WIDTH * height) / width) };
 		}
 		return {
-			slug: a.slug,
-			title: a.title,
-			for: {
-				subject: a.subject,
-				bands: a.bands.map((b) => BANDS[b]),
-				program: a.program,
-				week: a.week
-			},
+			...about,
 			time: `${a.minutes} minutes`,
 			objective: a.objective,
 			materials: a.materials.length ? a.materials : undefined,
@@ -101,7 +109,7 @@ const worker = async () => {
 		const [i, a] = job;
 		try {
 			built[i] = await build(a);
-			console.log(`✓ ${a.subject}/${a.slug}`);
+			if (!a.dummy) console.log(`✓ ${a.subject}/${a.slug}`);
 		} catch (e) {
 			console.error(`✗ ${a.subject}/${a.slug}\n${e.message}`);
 			process.exitCode = 1;
@@ -115,5 +123,5 @@ await Promise.all(
 if (!process.exitCode)
 	writeFileSync(
 		join(dist, 'activities.json'),
-		JSON.stringify({ format: 1, materials, activities: built }, null, '\t') + '\n'
+		JSON.stringify({ format: 2, materials, activities: built, schedule }, null, '\t') + '\n'
 	);

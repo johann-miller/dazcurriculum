@@ -1,4 +1,4 @@
-// Reads and checks materials.yaml, subjects.yaml and every activity.
+// Reads and checks materials.yaml, subjects.yaml, every activity and the schedule.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parseDocument } from 'yaml';
@@ -7,8 +7,10 @@ import { unsupported } from './latex.mjs';
 export const BANDS = { elementary: 'Elementary', middle: 'Middle', high: 'High school' };
 const PROGRAMS = ['academic', 'summer'];
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const REQUIRED = ['title', 'bands', 'program', 'week', 'minutes', 'objective', 'steps'];
-const OPTIONAL = ['materials', 'bonus', 'figure', 'questions', 'notes'];
+const REQUIRED = ['title', 'bands', 'minutes', 'objective', 'steps'];
+/** A dummy only holds a place: no PDF, and the website says it's in progress. */
+const DUMMY_REQUIRED = ['title', 'bands'];
+const OPTIONAL = ['dummy', 'materials', 'bonus', 'figure', 'questions', 'notes'];
 
 const isObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
@@ -69,17 +71,31 @@ export function load(root) {
 			bad('buy must be a link starting with https://');
 	}
 
+	for (const [id, s] of Object.entries(subjects))
+		if (!isObject(s) || !isText(s.name) || !Array.isArray(s.topics) || !s.topics.every((t) => SLUG.test(t))) {
+			errors.push(`subjects.yaml: ${id}: needs a name and a list of topics`);
+			subjects[id] = { name: id, topics: [] };
+		}
+
 	const activities = [];
 	for (const subject of folders(join(root, 'activities'))) {
-		if (!isText(subjects[subject])) errors.push(`activities/${subject}: not in subjects.yaml`);
-		for (const slug of folders(join(root, 'activities', subject))) {
-			const dir = join(root, 'activities', subject, slug);
+		if (!subjects[subject]) errors.push(`activities/${subject}: not in subjects.yaml`);
+		const topics = folders(join(root, 'activities', subject));
+		for (const topic of topics)
+			if (subjects[subject] && !subjects[subject].topics.includes(topic))
+				errors.push(`activities/${subject}/${topic}: this topic isn't in subjects.yaml`);
+		const inside = topics.flatMap((topic) =>
+			folders(join(root, 'activities', subject, topic)).map((slug) => [topic, slug])
+		);
+		for (const [topic, slug] of inside) {
+			const dir = join(root, 'activities', subject, topic, slug);
 			const where = relative(root, join(dir, 'activity.yaml'));
 			const bad = (message) => errors.push(`${where}: ${message}`);
 			const a = read(join(dir, 'activity.yaml'));
 			if (!a) continue;
 			if (!SLUG.test(slug)) bad('name the folder with lowercase letters, numbers and dashes');
-			for (const key of REQUIRED) if (a[key] == null) bad(`"${key}" is missing`);
+			if (a.dummy !== undefined && a.dummy !== true) bad('remove "dummy" once this is real');
+			for (const key of a.dummy ? DUMMY_REQUIRED : REQUIRED) if (a[key] == null) bad(`"${key}" is missing`);
 			for (const key of Object.keys(a))
 				if (![...REQUIRED, ...OPTIONAL].includes(key)) bad(`"${key}" isn't a known field`);
 
@@ -108,10 +124,7 @@ export function load(root) {
 			for (const b of bands)
 				if (!Object.hasOwn(BANDS, b))
 					bad(`"${b}" isn't a band; use ${Object.keys(BANDS).join(', ')}`);
-			if (a.program != null && !PROGRAMS.includes(a.program))
-				bad(`program must be ${PROGRAMS.join(' or ')}`);
-			for (const key of ['week', 'minutes'])
-				if (a[key] != null && !isCount(a[key])) bad(`${key} must be a whole number`);
+			if (a.minutes != null && !isCount(a.minutes)) bad('minutes must be a whole number');
 
 			const used = [];
 			const kit = list('materials').flatMap((m, i) => {
@@ -154,20 +167,66 @@ export function load(root) {
 			if (!a.figure && pictures.length)
 				bad(`describe ${pictures[0]} for people who can't see it, in "figure"`);
 
-			activities.push({ ...a, slug, subject, dir, bands, questions, materials: kit, picture: pictures[0] });
+			activities.push({ ...a, slug, subject, topic, dir, bands, questions, materials: kit, picture: pictures[0] });
 		}
 	}
 
-	// One page address and one place on the schedule each.
-	const seen = new Map();
-	const claim = (key, a, message) => {
-		if (seen.has(key)) errors.push(`${a.subject}/${a.slug}: ${message} as ${seen.get(key)}`);
-		else seen.set(key, `${a.subject}/${a.slug}`);
-	};
+	// One page address each.
+	const bySlug = new Map();
 	for (const a of activities) {
-		claim(a.slug, a, 'has the same folder name');
-		for (const b of new Set(a.bands))
-			claim([a.subject, a.program, a.week, b].join('|'), a, `is on the same week for "${b}"`);
+		const other = bySlug.get(a.slug);
+		if (other)
+			errors.push(`${a.subject}/${a.topic}/${a.slug}: same folder name as ${other.subject}/${other.topic}/${other.slug}`);
+		else bySlug.set(a.slug, a);
 	}
-	return { subjects, materials, activities, errors };
+
+	const { schedule, scheduled } = readSchedule(root, read, subjects, bySlug, errors);
+	const unscheduled = activities.filter((a) => !scheduled.has(a.slug)).map((a) => a.slug);
+	return { subjects, materials, activities, schedule, unscheduled, errors };
+}
+
+/** schedule/<subject>.yaml: program, week, level, activity. Activities don't know their weeks. */
+function readSchedule(root, read, subjects, bySlug, errors) {
+	const schedule = {};
+	const scheduled = new Set();
+	const dir = join(root, 'schedule');
+	const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort() : [];
+	for (const file of files) {
+		const subject = file.slice(0, -'.yaml'.length);
+		const bad = (message) => errors.push(`schedule/${file}: ${message}`);
+		if (!subjects[subject]) bad('no such subject in subjects.yaml');
+		schedule[subject] = {};
+		for (const [program, weeks] of Object.entries(read(join(dir, file)) ?? {})) {
+			if (!PROGRAMS.includes(program)) bad(`"${program}" must be ${PROGRAMS.join(' or ')}`);
+			if (!isObject(weeks)) {
+				bad(`${program} must be a list of weeks`);
+				continue;
+			}
+			schedule[subject][program] = {};
+			for (const [week, levels] of Object.entries(weeks)) {
+				const where = `${program} week ${week}`;
+				if (!/^[1-9]\d*$/.test(week)) bad(`${where}: the week must be a number`);
+				if (!isObject(levels)) {
+					bad(`${where}: must look like { elementary: egg-drop }`);
+					continue;
+				}
+				if ('all' in levels && Object.keys(levels).length > 1)
+					bad(`${where}: "all" can't be combined with other levels`);
+				const places =
+					'all' in levels ? Object.keys(BANDS).map((b) => [b, levels.all]) : Object.entries(levels);
+				const row = (schedule[subject][program][week] = {});
+				for (const [band, slug] of places) {
+					const a = bySlug.get(slug);
+					if (!Object.hasOwn(BANDS, band)) bad(`${where}: "${band}" isn't a level`);
+					else if (!a || a.subject !== subject) bad(`${where}: no ${subject} activity "${slug}"`);
+					else if (!a.bands.includes(band)) bad(`${where}: ${slug} isn't for "${band}"`);
+					else {
+						row[BANDS[band]] = slug;
+						scheduled.add(slug);
+					}
+				}
+			}
+		}
+	}
+	return { schedule, scheduled };
 }

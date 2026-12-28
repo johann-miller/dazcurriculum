@@ -1,0 +1,48 @@
+# When STEAM activities are taught. Each line is a week: { level: activity folder }.
+# Levels: elementary, middle, high, or all. A missing week or level shows as "In progress".
+
+academic:
+  # Engineering
+  1: { all: index-card-tower }
+  2: { elementary: straw-bridge, middle: truss-bridge, high: truss-bridge }
+  3: { all: egg-drop }
+  4: { elementary: cardboard-marble-run, middle: rubber-band-catapult, high: rubber-band-catapult }
+  # Chemistry
+  5: { all: oobleck }
+  6: { elementary: color-changing-cabbage-juice, middle: household-ph-scale, high: household-ph-scale }
+  7: { all: ink-chromatography }
+  8: { elementary: fizzy-balloons, middle: baking-soda-and-vinegar-ratios, high: baking-soda-and-vinegar-ratios }
+  # Astronomy
+  9: { all: moon-phases-with-a-lamp }
+  10: { elementary: constellation-viewers, middle: scale-solar-system, high: scale-solar-system }
+  11: { all: crater-impacts }
+  12: { elementary: pocket-sundial, middle: pocket-sundial, high: cardboard-spectroscope }
+  # Physics
+  13: { all: balloon-rockets }
+  14: { elementary: ramp-races, middle: paper-helicopter-drop, high: paper-helicopter-drop }
+  15: { all: pendulum-swings }
+  16: { elementary: sink-or-float, middle: density-column, high: density-column }
+  17: { elementary: balancing-toys, middle: balancing-toys, high: friction-on-a-ramp }
+  # Electricity
+  18: { all: static-electricity-tricks }
+  19: { elementary: conductor-or-insulator, middle: series-and-parallel-circuits, high: series-and-parallel-circuits }
+  20: { all: paper-circuits }
+  21: { elementary: nail-electromagnet, middle: nail-electromagnet, high: simple-motor }
+  # Earth science
+  22: { all: cloud-in-a-jar }
+  23: { elementary: water-cycle-in-a-bag, middle: water-filter, high: water-filter }
+  24: { all: earthquake-shake-table }
+  # Biology
+  25: { all: strawberry-dna }
+  26: { elementary: bean-sprout-diary, middle: leaf-transpiration, high: leaf-transpiration }
+  27: { all: heart-rate-lab }
+  28: { elementary: bird-beak-adaptations, middle: bird-beak-adaptations, high: yeast-respiration }
+  # Computing
+  29: { all: unplugged-sorting }
+  30: { elementary: grid-robot-commands, middle: secret-codes-and-ciphers, high: secret-codes-and-ciphers }
+  31: { all: binary-bracelets }
+  # Art and math
+  32: { elementary: symmetry-prints, middle: tessellations, high: tessellations }
+  33: { elementary: toothpick-shapes, middle: perspective-drawing, high: perspective-drawing }
+
+summer: {} # 8 weeks, not planned yet

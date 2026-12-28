@@ -7,13 +7,13 @@ import { label, load } from '../scripts/content.mjs';
 import { document, escape, unsupported } from '../scripts/latex.mjs';
 
 const root = join(import.meta.dirname, '..');
-const HELICOPTER = 'activities/steam/paper-helicopter-drop';
+const HELICOPTER = 'activities/steam/physics/paper-helicopter-drop';
 
 /** The errors after changing a copy of the real content. */
 function errorsAfter(change) {
 	const dir = mkdtempSync(join(tmpdir(), 'content-'));
 	try {
-		for (const f of ['activities', 'materials.yaml', 'subjects.yaml'])
+		for (const f of ['activities', 'schedule', 'materials.yaml', 'subjects.yaml'])
 			cpSync(join(root, f), join(dir, f), { recursive: true });
 		change(dir);
 		return load(dir).errors.join('\n');
@@ -38,8 +38,8 @@ test('says what is wrong', () => {
 	assert.match(edit('item: ruler', 'item: paper'), /"paper" is listed twice/);
 	assert.match(edit('qty: 3', 'qty: 0'), /above 0/);
 	assert.match(edit('[middle, high]', '[middle, hihg]'), /"hihg" isn't a band/);
-	assert.match(edit('program: academic', 'program: winter'), /academic or summer/);
-	assert.match(edit('week: 14', 'week: two'), /whole number/);
+	assert.match(edit('minutes: 30', 'minutes: soon'), /whole number/);
+	assert.match(edit('title:', 'dummy: false\ntitle:'), /remove "dummy"/);
 	assert.match(edit('"Bonus: What', 'Bonus: What'), /activity\.yaml/);
 	assert.match(edit('3 cm wide', '3 ㎝ wide'), /can't print: ㎝/);
 	assert.match(edit('steps:', 'steps: ['), /activity\.yaml/);
@@ -47,20 +47,36 @@ test('says what is wrong', () => {
 	assert.match(edit('size: 100', 'size: lots', 'materials.yaml'), /pack must look like/);
 });
 
-test('files, folders and the schedule', () => {
+test('files and folders', () => {
 	assert.match(errorsAfter((d) => rmSync(join(d, HELICOPTER, 'figure.tex'))), /no figure file/);
 	assert.match(errorsAfter((d) => rmSync(join(d, HELICOPTER, 'activity.yaml'))), /file is missing/);
 	assert.match(
-		errorsAfter((d) => renameSync(join(d, HELICOPTER), join(d, 'activities/steam/Paper Drop'))),
+		errorsAfter((d) => renameSync(join(d, HELICOPTER), join(d, 'activities/steam/physics/Paper Drop'))),
 		/name the folder/
 	);
 	const copied = (to) => (d) => cpSync(join(d, HELICOPTER), join(d, to), { recursive: true });
-	assert.match(errorsAfter(copied('activities/steam/other')), /same week for "middle"/);
 	assert.match(
-		errorsAfter(copied('activities/culture/paper-helicopter-drop')),
+		errorsAfter(copied('activities/steam/biology/paper-helicopter-drop')),
 		/same folder name/
 	);
-	assert.match(errorsAfter(copied('activities/art/drawing')), /not in subjects.yaml/);
+	assert.match(errorsAfter(copied('activities/art/ink/drawing')), /not in subjects.yaml/);
+	assert.match(errorsAfter(copied('activities/steam/magic/wand')), /topic isn't in subjects.yaml/);
+});
+
+test('the schedule is separate from the activities', () => {
+	const change = (from, to) => edit(from, to, 'schedule/steam.yaml');
+	assert.match(change('all: egg-drop', 'all: egg-dorp'), /week 3: no steam activity "egg-dorp"/);
+	assert.match(change('elementary: straw-bridge', 'high: straw-bridge'), /isn't for "high"|unique/i);
+	assert.match(change('1: { all: index-card-tower }', '1: { high: straw-bridge }'), /isn't for "high"/);
+	assert.match(change('{ all: egg-drop }', '{ all: egg-drop, high: egg-drop }'), /can't be combined/);
+	assert.match(change('{ all: egg-drop }', '{ adults: egg-drop }'), /"adults" isn't a level/);
+	assert.match(change('academic:', 'winter:'), /academic or summer/);
+	assert.match(change('  2: {', '  1: {'), /unique/i);
+	// Moving an activity, using it twice or leaving it out needs no change to the activity.
+	assert.equal(change('  3: {', '  40: {'), '');
+	assert.equal(change('summer: {}', 'summer: { 1: { all: egg-drop } }'), '');
+	assert.equal(change('  3: { all: egg-drop }\n', ''), '');
+	assert.equal(load(root).schedule.steam.academic[14].Middle, 'paper-helicopter-drop');
 });
 
 test('labels', () => {
@@ -78,7 +94,7 @@ test('text is only ever text in LaTeX', () => {
 });
 
 test('without a picture, the steps use the whole width', () => {
-	const a = load(root).activities[0];
+	const a = load(root).activities.find((x) => x.picture);
 	assert.match(document(a, 'STEAM'), /\\begin\{procedurefig\}/);
 	assert.match(document({ ...a, picture: undefined }, 'STEAM'), /\\begin\{procedure\}/);
 });

@@ -1,7 +1,16 @@
 \ProvidesPackage{stemactivity}[2026/11/16 STEM Activity Template (B&W)]
-\RequirePackage[letterpaper,left=1in,right=1in,top=1in,bottom=0.9in,headheight=14pt,headsep=14pt,footskip=24pt]{geometry}
+
+% ---------- branding: printed at the bottom of every sheet ----------
+% Text, or a logo: put logo.pdf or logo.png in this folder and use
+% \includegraphics[height=10pt]{logo}
+\newcommand{\brand}{ETSS}
+% The website, without https://
+\newcommand{\brandsite}{curriculum.citmetric.com}
+
+\RequirePackage[letterpaper,left=1in,right=1in,top=0.6in,bottom=0.75in,footskip=0.3in]{geometry}
+\RequirePackage{graphicx}
 \RequirePackage[T1]{fontenc}
-\RequirePackage{amssymb,xstring,enumitem,fancyhdr,tikz,multicol,eso-pic}
+\RequirePackage{amssymb,xstring,enumitem,tikz,multicol,eso-pic}
 \RequirePackage[most]{tcolorbox}
 \usetikzlibrary{arrows.meta}
 \setlength{\parindent}{0pt}
@@ -11,34 +20,14 @@
 \colorlet{sfl}{black!22}
 \colorlet{sfd}{black!42}
 % Page-corner art, bleeds off the page edges. Origin = lower-left of page; units: inches.
-\newcommand{\sfhex}[4]{\draw[#4,line width=0.6pt] (#1,#2)+(30:#3)--+(90:#3)--+(150:#3)--+(210:#3)--+(270:#3)--+(330:#3)--cycle;}
 \newcommand{\sfgear}[4]{\begin{scope}[shift={(#1,#2)}]\pgfmathsetmacro{\gs}{360/#4}\pgfmathtruncatemacro{\gn}{#4-1}%
  \foreach \i in {0,...,\gn}{\draw[sfl,line width=0.6pt] ({\i*\gs-0.22*\gs}:#3)--({\i*\gs-0.12*\gs}:{1.25*#3})--({\i*\gs+0.12*\gs}:{1.25*#3})--({\i*\gs+0.22*\gs}:#3) arc[start angle={\i*\gs+0.22*\gs},end angle={\i*\gs+0.78*\gs},radius=#3];}
  \draw[sfd,line width=0.6pt] (0,0) circle ({0.35*#3});\end{scope}}
 \newcommand{\sfleaf}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw[sfl,line width=0.6pt] (0,0) to[bend left=35] (#4,0) to[bend left=35] (0,0);\draw[sfd,line width=0.5pt] (0,0)--({0.85*#4},0);\end{scope}}
-\newcommand{\sfstar}[3]{\draw[sfd,line width=0.5pt] ({#1-#3},#2)--({#1+#3},#2) (#1,{#2-#3})--(#1,{#2+#3}) ({#1-0.6*#3},{#2-0.6*#3})--({#1+0.6*#3},{#2+0.6*#3}) ({#1-0.6*#3},{#2+0.6*#3})--({#1+0.6*#3},{#2-0.6*#3});}
 \newcommand{\sfpage}{\begin{tikzpicture}[overlay,x=1in,y=1in,line cap=round,line join=round]
- % ===== TOP-LEFT: CHEMISTRY (fused rings, bonds, atoms) =====
- \begin{scope}[shift={(0,11)}]
-  \sfhex{0.12}{-0.45}{0.28}{sfl} \sfhex{0.605}{-0.45}{0.28}{sfl} \sfhex{0.36}{-0.87}{0.28}{sfl}
-  \draw[sfl,line width=0.5pt] (0.12,-0.45) circle (0.17) (0.36,-0.87) circle (0.17);
-  \draw[sfl,line width=0.6pt] (0.603,-1.01)--(0.90,-1.16)--(1.17,-1.01)--(1.47,-1.16);
-  \draw[sfl,line width=0.6pt] (0.915,-1.10)--(1.15,-0.97);
-  \draw[sfl,line width=0.6pt] (0.36,-1.15)--(0.36,-1.5);
-  \draw[sfd,line width=0.6pt] (0.90,-1.16) circle (0.035) (1.17,-1.01) circle (0.035) (1.47,-1.16) circle (0.06) (0.36,-1.56) circle (0.06);
-  \draw[sfd,line width=1.1pt] (0.605,-0.73)--(0.363,-0.87);
- \end{scope}
+ % ===== LEFT EDGE (the top corners stay clear for the header) =====
  \draw[sfl,line width=0.6pt] (0,8.7)--(0.35,8.7)--(0.55,8.5)--(0.55,7.9); \draw[sfd,line width=0.6pt] (0.55,7.9) circle (0.03);
- % ===== TOP-RIGHT: ASTRONOMY (orbits, planets, stars, constellation) =====
- \begin{scope}[shift={(8.4,10.9)},rotate=45]
-  \foreach \rx/\ry in {0.8/0.35,1.2/0.55,1.6/0.72}{\draw[sfl,line width=0.6pt] (0,0) ellipse [x radius=\rx,y radius=\ry];}
-  \draw[sfd,line width=0.6pt] (0,0) circle (0.12); \draw[sfl,line width=0.6pt] (0,0) circle (0.2);
-  \draw[sfd,line width=0.6pt] (-1.128,-0.188) circle (0.1); \draw[sfd,line width=0.5pt] (-1.128,-0.188) ellipse [x radius=0.2,y radius=0.045];
-  \draw[sfd,line width=0.6pt] (-1.576,0.125) circle (0.055);
- \end{scope}
- \draw[sfl,line width=0.6pt] (6.4,10.85)--(6.85,10.6)--(7.2,10.8)--(7.7,10.55)--(8.0,10.75);
- \foreach \x/\y in {6.4/10.85,6.85/10.6,7.2/10.8,7.7/10.55,8.0/10.75}{\draw[sfd,line width=0.6pt] (\x,\y) circle (0.03);}
- \sfstar{7.3}{10.3}{0.07} \sfstar{6.1}{10.55}{0.05} \sfstar{8.2}{10.25}{0.09}
+ % ===== RIGHT EDGE =====
  \draw[sfl,line width=0.6pt] (8.5,6.0)--(8.2,6.0)--(8.05,5.85)--(8.05,5.2); \draw[sfd,line width=0.6pt] (8.05,5.2) circle (0.03);
  % ===== BOTTOM-LEFT: ECOLOGY (tree rings, sprig, droplet) =====
  \foreach \r/\s/\e in {0.3/0/90, 0.5/5/80, 0.7/0/40, 0.7/50/90, 0.9/10/70}{\draw[sfl,line width=0.6pt] (\s:\r) arc[start angle=\s,end angle=\e,radius=\r];}
@@ -64,34 +53,27 @@
 \end{tikzpicture}}
 \AtBeginDocument{\AddToShipoutPictureBG{\put(0,0){\sfpage}}}
 
-% ---------- header / footer ----------
-\newcommand{\acttitle}{}
-\newcommand{\actgrade}{}
-\newcommand{\acttime}{}
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0.5pt}
-\lhead{\textsc{ETSS STEAM activity series}}
+% ---------- footer ----------
+\newcommand{\ps@brand}{\let\@oddhead\@empty\let\@evenhead\@empty
+ \def\@oddfoot{\hfil{\small\brand\ \textperiodcentered\ \href{https://\brandsite}{\brandsite}}\hfil}\let\@evenfoot\@oddfoot}
+\pagestyle{brand}
 
-% \activityheader{Title}{Elementary or Middle School}{Minutes}
-\newcommand{\activityheader}[3]{%
- \renewcommand{\acttitle}{#1}\renewcommand{\actgrade}{#2}\renewcommand{\acttime}{#3}%
- \thispagestyle{fancy}%
- \noindent\begin{minipage}[c]{\textwidth}\centering
-  {\LARGE\bfseries #1}\end{minipage}\par
- \vspace{6pt}\hrule height 0.4pt\vspace{1.6pt}\hrule height 1.2pt\vspace{8pt}
- \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
-  \textbf{Grade band:} #2 & \textbf{Time:} #3 minutes
- \end{tabular*}\par
- \vspace{2pt}}
+% ---------- header ----------
+% \activityheader{Title}{Subject}{Levels}{Minutes}
+% One line; if the title is too long for that, the details move to the next, at the right.
+\newcommand{\activityheader}[4]{%
+ {\noindent{\Large\bfseries #1}\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil
+  \hbox{\small #2 \textperiodcentered\ #3 \textperiodcentered\ #4 min}%
+  \parfillskip=0pt\hyphenpenalty=10000\emergencystretch=3em\par}%
+ \vspace{4pt}\hrule height 0.8pt\vspace{2pt}}
 
 % ---------- sections ----------
-\newcommand{\worksection}[1]{\vspace{9pt}\noindent{\large\scshape\bfseries #1}\par\vspace{4pt}}
+\newcommand{\worksection}[1]{\vspace{8pt}\noindent{\bfseries #1}\par\vspace{2pt}}
 
 \newlist{matlist}{itemize}{1}
 \setlist[matlist]{label={\large$\square$},leftmargin=1.6em,itemsep=1pt,topsep=0pt,parsep=0pt,nosep}
 \newlist{steplist}{enumerate}{1}
-\setlist[steplist]{label=\arabic*.,leftmargin=1.6em,itemsep=3pt,topsep=0pt,parsep=0pt}
+\setlist[steplist]{label=\arabic*.,leftmargin=1.6em,itemsep=2pt,topsep=0pt,parsep=0pt}
 \newlist{qlist}{enumerate}{1}
 \setlist[qlist]{label=\textbf{Q\arabic*.},leftmargin=2.2em,itemsep=2pt,topsep=0pt,parsep=0pt}
 
@@ -105,7 +87,10 @@
 \newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{15pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
 
 \newtcolorbox{teachernotes}{colback=white,colframe=black,colbacktitle=white,coltitle=black,
- boxrule=0.5pt,arc=0pt,sharp corners,title={\scshape\bfseries Instructor Notes},fonttitle=\small,
+ boxrule=0.5pt,arc=0pt,sharp corners,title={\bfseries Instructor notes},fonttitle=\small,
  before upper={\small},left=5pt,right=5pt,top=3pt,bottom=3pt,toptitle=1pt,bottomtitle=1pt,
  before skip=0pt,after skip=0pt}
+% Only for links, which look like the text around them. Without implicit=false,
+% it also changes lists, which adds a gap above the steps.
+\RequirePackage[implicit=false,hidelinks]{hyperref}
 \endinput
