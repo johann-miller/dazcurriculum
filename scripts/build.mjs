@@ -78,7 +78,6 @@ async function build(a) {
 			},
 			time: `${a.minutes} minutes`,
 			objective: a.objective,
-			kit: a.kit,
 			materials: a.materials.length ? a.materials : undefined,
 			steps: a.steps,
 			bonus: a.bonus,

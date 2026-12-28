@@ -31,7 +31,7 @@ existing `activity.yaml` into it and change what it says.
 | `program`, `week` | `academic` or `summer`, and the week it's taught |
 | `minutes` | How long it takes |
 | `steps` | One `- ` line each |
-| `kit`, `materials` | Who one kit is for, and what's in it (below) |
+| `materials` | Optional. What's in one kit (below) |
 | `bonus`, `questions`, `notes` | Optional. `notes` are for instructors |
 | `figure` | Optional. Describes the picture for people who can't see it |
 
@@ -63,6 +63,18 @@ npm test
 ```
 
 The look of the PDFs is in `template/stemactivity.sty`.
+
+## Why it works this way
+
+- **Activities are data files, not LaTeX documents.** The PDF, the web page and
+  the shopping list all come from the same file, so they can't disagree.
+  Quantities can't be read reliably out of a LaTeX document.
+- **Quantities are for one kit.** The website multiplies them by the number of
+  kits someone enters, adds activities together, and rounds up to whole packs.
+- **Nothing says who a kit is for.** Whether it serves one student or a group is
+  up to staff, so there is no field for it here and no mention on the website.
+- **Changes go through pull requests.** Each one is checked and approved before
+  it reaches the public website.
 
 ## Setup (once, by the owner)
 

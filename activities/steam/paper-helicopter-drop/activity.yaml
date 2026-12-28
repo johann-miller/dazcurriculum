@@ -7,7 +7,6 @@ minutes: 30
 objective: Investigate how wing length affects the time it takes a paper helicopter to fall.
 
 # Quantities are for one kit. Item names come from materials.yaml.
-kit: one student
 materials:
   - { item: paper, qty: 1 }
   - { item: scissors, qty: 1, reusable: true }

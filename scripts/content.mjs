@@ -8,7 +8,7 @@ export const BANDS = { elementary: 'Elementary', middle: 'Middle', high: 'High s
 const PROGRAMS = ['academic', 'summer'];
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const REQUIRED = ['title', 'bands', 'program', 'week', 'minutes', 'objective', 'steps'];
-const OPTIONAL = ['kit', 'materials', 'bonus', 'figure', 'questions', 'notes'];
+const OPTIONAL = ['materials', 'bonus', 'figure', 'questions', 'notes'];
 
 const isObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
@@ -89,7 +89,7 @@ export function load(root) {
 				const odd = unsupported(value);
 				if (odd.length) bad(`${name} has characters the PDF can't print: ${odd.join(' ')}`);
 			};
-			for (const key of ['title', 'objective', 'kit', 'bonus', 'figure', 'notes'])
+			for (const key of ['title', 'objective', 'bonus', 'figure', 'notes'])
 				text(a[key], key);
 			const list = (key) => {
 				if (a[key] == null) return [];
@@ -145,7 +145,6 @@ export function load(root) {
 					}
 				];
 			});
-			if (kit.length && !a.kit) bad('say who one kit is for, such as "kit: one student"');
 
 			const pictures = ['figure.tex', 'figure.png', 'figure.jpg'].filter((f) =>
 				existsSync(join(dir, f))

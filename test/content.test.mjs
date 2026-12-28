@@ -40,7 +40,6 @@ test('says what is wrong', () => {
 	assert.match(edit('[middle, high]', '[middle, hihg]'), /"hihg" isn't a band/);
 	assert.match(edit('program: academic', 'program: winter'), /academic or summer/);
 	assert.match(edit('week: 14', 'week: two'), /whole number/);
-	assert.match(edit('kit: one student\n', ''), /who one kit is for/);
 	assert.match(edit('"Bonus: What', 'Bonus: What'), /activity\.yaml/);
 	assert.match(edit('3 cm wide', '3 ㎝ wide'), /can't print: ㎝/);
 	assert.match(edit('steps:', 'steps: ['), /activity\.yaml/);
