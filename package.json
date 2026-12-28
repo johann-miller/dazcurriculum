@@ -1,0 +1,17 @@
+{
+	"name": "dazcurriculum",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=22.17"
+	},
+	"scripts": {
+		"check": "node scripts/build.mjs --check",
+		"build": "node scripts/build.mjs",
+		"test": "node --test"
+	},
+	"dependencies": {
+		"image-size": "^2.4.0",
+		"yaml": "^2.9.1"
+	}
+}

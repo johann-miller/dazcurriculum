@@ -1,0 +1,38 @@
+title: Paper Helicopter Drop
+bands: [middle, high]
+program: academic
+week: 14
+minutes: 30
+
+objective: Investigate how wing length affects the time it takes a paper helicopter to fall.
+
+# Quantities are for one kit. Item names come from materials.yaml.
+kit: one student
+materials:
+  - { item: paper, qty: 1 }
+  - { item: scissors, qty: 1, reusable: true }
+  - { item: ruler, qty: 1, reusable: true }
+  - { item: paper-clips, qty: 3 }
+  - { item: timer, qty: 1, reusable: true }
+
+steps:
+  - Cut a paper strip about 3 cm wide and 12 cm long.
+  - Cut a 6 cm slit down the middle from the top.
+  - Fold the two top flaps in opposite directions to make wings.
+  - Add one paper clip to the bottom.
+  - Drop it from shoulder height and time the fall. Repeat 3 times.
+  - Cut each wing in half so the wings are half as long. Drop it 3 more times and time each fall.
+bonus: Add a second paper clip and drop it 3 times. Then add a third and repeat.
+
+# The picture is figure.tex, figure.png or figure.jpg in this folder.
+figure: A paper strip with one top flap folded toward you and the other folded away, making two wings, and a paper clip on the bottom edge.
+
+questions:
+  - "Which fell slower: long wings or short wings?"
+  - How did the spin change after you cut the wings?
+  - { ask: Why do you think wing length changed the fall time?, lines: 2 }
+  - "Bonus: What happened when you added more paper clips?"
+
+notes: >-
+  Change only one thing at a time: wing length first, then weight (paper clips).
+  Drops from a sturdy chair or stairs should be adult-supervised.

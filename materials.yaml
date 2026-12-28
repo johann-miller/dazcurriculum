@@ -1,0 +1,20 @@
+# Everything an activity can ask for. Activities use the short name on the left.
+#
+#   name  what people see
+#   unit  what one is called, when the name alone isn't clear: [one, many]
+#   pack  how it's sold, if not singly: { size, name: [one, many] }
+#   buy   a link to where to buy it (optional)
+
+paper:
+  name: Paper
+  unit: [sheet, sheets]
+  pack: { size: 500, name: [ream, reams] }
+paper-clips:
+  name: Paper clips
+  pack: { size: 100, name: [box, boxes] }
+ruler:
+  name: Ruler
+scissors:
+  name: Scissors
+timer:
+  name: Timer or phone

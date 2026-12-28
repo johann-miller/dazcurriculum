@@ -1,0 +1,82 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  TECTONIC: 0.17.0
+  TECTONIC_SHA256: 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7
+
+jobs:
+  # Checks every change. It runs people's LaTeX, so it gets no secrets.
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - name: Install Tectonic and pdftocairo
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq poppler-utils
+          curl -fsSL -o /tmp/tectonic.tgz "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%40$TECTONIC/tectonic-$TECTONIC-x86_64-unknown-linux-musl.tar.gz"
+          echo "$TECTONIC_SHA256  /tmp/tectonic.tgz" | sha256sum -c
+          sudo tar xzf /tmp/tectonic.tgz -C /usr/local/bin tectonic
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/Tectonic
+          key: tectonic-${{ env.TECTONIC }}-${{ hashFiles('template/**', 'scripts/latex.mjs', 'activities/**/*.tex') }}
+          restore-keys: tectonic-${{ env.TECTONIC }}-
+      - run: npm run build
+      # The PDFs, to look at before merging: at the bottom of the run's page.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: activities
+          path: dist
+          if-no-files-found: error
+
+  # After a merge: puts the result on the "published" branch, replacing what was
+  # there, and asks Cloudflare to rebuild the website from it.
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    concurrency: publish
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: activities
+          path: dist
+      - name: Update the published branch
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b published
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -A
+          git commit -qm "Built from $GITHUB_SHA"
+          git push -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" published
+      - name: Rebuild the website
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK" > /dev/null
+          else echo "::warning::CLOUDFLARE_DEPLOY_HOOK isn't set, so the website was not rebuilt"; fi
