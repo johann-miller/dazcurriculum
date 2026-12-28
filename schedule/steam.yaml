@@ -3,46 +3,56 @@
 
 academic:
   # Engineering
-  1: { all: index-card-tower }
-  2: { elementary: straw-bridge, middle: truss-bridge, high: truss-bridge }
-  3: { all: egg-drop }
-  4: { elementary: cardboard-marble-run, middle: rubber-band-catapult, high: rubber-band-catapult }
+  1: { elementary: index-card-tower, middle: spaghetti-towers, high: paper-cantilever }
+  2: { elementary: straw-bridge, middle: truss-bridge, high: cable-stayed-bridge }
+  3: { elementary: cardboard-marble-run, middle: egg-drop, high: cardboard-linkages }
+  4: { elementary: foil-boat-challenge, middle: rubber-band-catapult, high: syringe-hydraulic-lift }
   # Chemistry
-  5: { all: oobleck }
-  6: { elementary: color-changing-cabbage-juice, middle: household-ph-scale, high: household-ph-scale }
-  7: { all: ink-chromatography }
-  8: { elementary: fizzy-balloons, middle: baking-soda-and-vinegar-ratios, high: baking-soda-and-vinegar-ratios }
+  5: { elementary: oobleck, middle: ink-chromatography, high: antacid-reaction-rates }
+  6: { elementary: fizzy-balloons, middle: household-ph-scale, high: vitamin-c-titration }
+  7: { elementary: color-changing-cabbage-juice, middle: baking-soda-and-vinegar-ratios, high: yeast-and-peroxide-catalysis }
+  8: { elementary: magic-milk, middle: film-canister-rockets, high: hot-and-cold-packs }
   # Astronomy
-  9: { all: moon-phases-with-a-lamp }
-  10: { elementary: constellation-viewers, middle: scale-solar-system, high: scale-solar-system }
-  11: { all: crater-impacts }
-  12: { elementary: pocket-sundial, middle: pocket-sundial, high: cardboard-spectroscope }
+  9: { elementary: moon-phases-with-a-lamp, middle: scale-solar-system, high: cardboard-spectroscope }
+  10: { elementary: constellation-viewers, middle: eclipse-models, high: parallax-distances }
+  11: { elementary: crater-impacts, middle: gravity-well-orbits, high: expanding-universe-balloon }
+  12: { elementary: day-and-night-globe, middle: why-we-have-seasons, high: exoplanet-transits }
   # Physics
-  13: { all: balloon-rockets }
+  13: { elementary: balloon-rockets, middle: pendulum-swings, high: friction-on-a-ramp }
   14: { elementary: ramp-races, middle: paper-helicopter-drop, high: paper-helicopter-drop }
-  15: { all: pendulum-swings }
-  16: { elementary: sink-or-float, middle: density-column, high: density-column }
-  17: { elementary: balancing-toys, middle: balancing-toys, high: friction-on-a-ramp }
+  15: { elementary: balancing-toys, middle: density-column, high: slinky-waves }
+  16: { elementary: sink-or-float, middle: cd-hovercraft, high: projectile-landing-spot }
+  17: { elementary: straw-pan-flutes, middle: inertia-tricks, high: rubber-band-energy }
   # Electricity
-  18: { all: static-electricity-tricks }
-  19: { elementary: conductor-or-insulator, middle: series-and-parallel-circuits, high: series-and-parallel-circuits }
-  20: { all: paper-circuits }
-  21: { elementary: nail-electromagnet, middle: nail-electromagnet, high: simple-motor }
+  18: { elementary: static-electricity-tricks, middle: series-and-parallel-circuits, high: simple-motor }
+  19: { elementary: conductor-or-insulator, middle: nail-electromagnet, high: penny-battery }
+  20: { elementary: light-a-bulb, middle: paper-circuits, high: pencil-line-resistors }
+  21: { elementary: dough-circuits, middle: lemon-battery, high: led-color-voltages }
   # Earth science
-  22: { all: cloud-in-a-jar }
-  23: { elementary: water-cycle-in-a-bag, middle: water-filter, high: water-filter }
-  24: { all: earthquake-shake-table }
+  22: { elementary: cloud-in-a-jar, middle: earthquake-shake-table, high: plate-boundary-models }
+  23: { elementary: rock-detectives, middle: water-filter, high: greenhouse-jar-test }
+  24: { elementary: wash-away-erosion, middle: crayon-rock-cycle, high: ocean-acidification-test }
   # Biology
-  25: { all: strawberry-dna }
-  26: { elementary: bean-sprout-diary, middle: leaf-transpiration, high: leaf-transpiration }
-  27: { all: heart-rate-lab }
-  28: { elementary: bird-beak-adaptations, middle: bird-beak-adaptations, high: yeast-respiration }
+  25: { elementary: bird-beak-buffet, middle: strawberry-dna, high: potato-catalase-test }
+  26: { elementary: leaf-rubbings, middle: heart-rate-lab, high: natural-selection-with-beans }
+  27: { elementary: fingerprint-patterns, middle: reaction-time-ruler-drop, high: coin-toss-genetics }
+  28: { elementary: build-a-bug, middle: moth-camouflage-hunt, high: stomata-prints }
   # Computing
-  29: { all: unplugged-sorting }
-  30: { elementary: grid-robot-commands, middle: secret-codes-and-ciphers, high: secret-codes-and-ciphers }
-  31: { all: binary-bracelets }
+  29: { elementary: grid-robot-commands, middle: secret-codes-and-ciphers, high: text-compression-by-hand }
+  30: { elementary: binary-bracelets, middle: sorting-networks, high: public-key-color-mixing }
+  31: { elementary: pixel-pictures, middle: parity-card-trick, high: shortest-path-networks }
   # Art and math
-  32: { elementary: symmetry-prints, middle: tessellations, high: tessellations }
-  33: { elementary: toothpick-shapes, middle: perspective-drawing, high: perspective-drawing }
+  32: { elementary: symmetry-prints, middle: tessellations, high: perspective-drawing }
+  33: { elementary: toothpick-shapes, middle: hexaflexagons, high: fibonacci-spirals }
 
-summer: {} # 8 weeks, not planned yet
+summer:
+  1: { elementary: cotton-ball-launcher, middle: paper-table, high: wind-turbine-blades }
+  2: { elementary: lemon-juice-volcanoes, middle: ice-cream-in-a-bag, high: copper-electroplating }
+  3: { elementary: pocket-sundial, middle: star-clock, high: kepler-ellipses }
+  4: { elementary: paper-plane-flights, middle: cartesian-diver, high: free-fall-by-phone-video }
+  5: { elementary: bending-water-with-static, middle: build-a-switch, high: paper-cup-speaker }
+  6: { elementary: paper-mountain-watershed, middle: convection-currents, high: groundwater-contamination-model }
+  7: { elementary: blubber-glove, middle: balloon-lung-model, high: diffusion-through-a-bag }
+  8: { elementary: color-mixing-spinners, middle: anamorphic-drawing, high: chaos-game-fractals }
+
+# Not scheduled, to swap in: one activity per topic and level. "npm run check" lists them.

@@ -24,6 +24,12 @@ bonus: Add a second paper clip and drop it 3 times. Then add a third and repeat.
 # The picture is figure.tex, figure.png or figure.jpg in this folder.
 figure: A paper strip with one top flap folded toward you and the other folded away, making two wings, and a paper clip on the bottom edge.
 
+# A table to fill in. The label goes in its top left corner.
+results:
+  label: Fall time (seconds)
+  columns: [Drop 1, Drop 2, Drop 3]
+  rows: [Long wings, Short wings, "Bonus: 2 clips", "Bonus: 3 clips"]
+
 questions:
   - "Which fell slower: long wings or short wings?"
   - How did the spin change after you cut the wings?

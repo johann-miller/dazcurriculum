@@ -1,0 +1,6 @@
+academic:
+  1: { elementary: straw-bridge }
+  3: { all: egg-drop }
+  14: { middle: paper-helicopter-drop, high: paper-helicopter-drop }
+summer:
+  1: { all: egg-drop }

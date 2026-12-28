@@ -34,6 +34,20 @@ const items = (list) => list.map((t) => `\\item ${t}`).join('\n');
 const environment = (name, body, argument = '') =>
 	`\\begin{${name}}${argument}\n${body}\n\\end{${name}}\n`;
 
+/** A grid with room to write in: the labels take 28% of the width, the columns share the rest. */
+const table = ({ label = '', columns, rows }) => {
+	const cells = (first, others) => [first, ...others].join(' & ') + ' \\\\ \\hline';
+	const bold = (t) => `\\textbf{${escape(String(t))}}`;
+	return environment(
+		'resultstable',
+		[
+			cells(label && bold(label), columns.map(bold)),
+			...rows.map((r) => cells(escape(String(r)), columns.map(() => '')))
+		].join('\n'),
+		`{${columns.length}}`
+	);
+};
+
 export function document(a, subjectName) {
 	const bands = a.bands.map((b) => (b === 'middle' ? 'Middle school' : BANDS[b])).join('/');
 	const steps =
@@ -52,6 +66,7 @@ export function document(a, subjectName) {
 		a.picture
 			? environment('procedurefig', steps, `{${picture}}`)
 			: environment('procedure', steps),
+		a.results && table(a.results),
 		a.questions.length &&
 			environment(
 				'questions',

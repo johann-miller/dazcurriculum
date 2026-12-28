@@ -7,14 +7,15 @@ import { label, load } from '../scripts/content.mjs';
 import { document, escape, unsupported } from '../scripts/latex.mjs';
 
 const root = join(import.meta.dirname, '..');
+const fixture = join(import.meta.dirname, 'fixture');
 const HELICOPTER = 'activities/steam/physics/paper-helicopter-drop';
 
-/** The errors after changing a copy of the real content. */
+/** The errors after changing a copy of the tests' own content, so editing the real one can't break them. */
 function errorsAfter(change) {
 	const dir = mkdtempSync(join(tmpdir(), 'content-'));
 	try {
 		for (const f of ['activities', 'schedule', 'materials.yaml', 'subjects.yaml'])
-			cpSync(join(root, f), join(dir, f), { recursive: true });
+			cpSync(join(fixture, f), join(dir, f), { recursive: true });
 		change(dir);
 		return load(dir).errors.join('\n');
 	} finally {
@@ -29,7 +30,10 @@ const edit = (from, to, file = `${HELICOPTER}/activity.yaml`) =>
 		writeFileSync(path, text.replace(from, to));
 	});
 
-test('the real content has no mistakes', () => assert.deepEqual(load(root).errors, []));
+test('the real content has no mistakes', () => {
+	assert.deepEqual(load(root).errors, []);
+	assert.deepEqual(load(fixture).errors, []);
+});
 
 test('says what is wrong', () => {
 	assert.match(edit('minutes: 30\n', ''), /"minutes" is missing/);
@@ -37,8 +41,11 @@ test('says what is wrong', () => {
 	assert.match(edit('item: ruler', 'item: rulers'), /"rulers" isn't in materials.yaml/);
 	assert.match(edit('item: ruler', 'item: paper'), /"paper" is listed twice/);
 	assert.match(edit('qty: 3', 'qty: 0'), /above 0/);
+	assert.match(edit('[Drop 1, Drop 2, Drop 3]', '[]'), /results needs columns/);
+	assert.match(edit('rows: [Long', 'row: [Long'), /"row" isn't a known field/);
 	assert.match(edit('[middle, high]', '[middle, hihg]'), /"hihg" isn't a band/);
 	assert.match(edit('minutes: 30', 'minutes: soon'), /whole number/);
+	assert.match(edit('minutes: 30', 'minutes: 45'), /at most 30/);
 	assert.match(edit('title:', 'dummy: false\ntitle:'), /remove "dummy"/);
 	assert.match(edit('"Bonus: What', 'Bonus: What'), /activity\.yaml/);
 	assert.match(edit('3 cm wide', '3 ㎝ wide'), /can't print: ㎝/);
@@ -66,17 +73,16 @@ test('files and folders', () => {
 test('the schedule is separate from the activities', () => {
 	const change = (from, to) => edit(from, to, 'schedule/steam.yaml');
 	assert.match(change('all: egg-drop', 'all: egg-dorp'), /week 3: no steam activity "egg-dorp"/);
-	assert.match(change('elementary: straw-bridge', 'high: straw-bridge'), /isn't for "high"|unique/i);
-	assert.match(change('1: { all: index-card-tower }', '1: { high: straw-bridge }'), /isn't for "high"/);
-	assert.match(change('{ all: egg-drop }', '{ all: egg-drop, high: egg-drop }'), /can't be combined/);
-	assert.match(change('{ all: egg-drop }', '{ adults: egg-drop }'), /"adults" isn't a level/);
+	assert.match(change('1: { elementary:', '1: { high:'), /isn't for "high"/);
+	assert.match(change('3: { all: egg-drop }', '3: { all: egg-drop, high: egg-drop }'), /can't be combined/);
+	assert.match(change('3: { all: egg-drop }', '3: { adults: egg-drop }'), /"adults" isn't a level/);
 	assert.match(change('academic:', 'winter:'), /academic or summer/);
-	assert.match(change('  2: {', '  1: {'), /unique/i);
+	assert.match(change('  3: {', '  1: {'), /unique/i);
 	// Moving an activity, using it twice or leaving it out needs no change to the activity.
 	assert.equal(change('  3: {', '  40: {'), '');
-	assert.equal(change('summer: {}', 'summer: { 1: { all: egg-drop } }'), '');
+	assert.equal(change('  1: { all: egg-drop }', '  2: { all: egg-drop }'), '');
 	assert.equal(change('  3: { all: egg-drop }\n', ''), '');
-	assert.equal(load(root).schedule.steam.academic[14].Middle, 'paper-helicopter-drop');
+	assert.equal(load(fixture).schedule.steam.academic[14].Middle, 'paper-helicopter-drop');
 });
 
 test('labels', () => {
@@ -94,7 +100,7 @@ test('text is only ever text in LaTeX', () => {
 });
 
 test('without a picture, the steps use the whole width', () => {
-	const a = load(root).activities.find((x) => x.picture);
+	const a = load(fixture).activities.find((x) => x.picture);
 	assert.match(document(a, 'STEAM'), /\\begin\{procedurefig\}/);
 	assert.match(document({ ...a, picture: undefined }, 'STEAM'), /\\begin\{procedure\}/);
 });

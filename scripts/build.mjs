@@ -21,7 +21,8 @@ if (errors.length) {
 }
 const dummies = activities.filter((a) => a.dummy).length;
 console.log(`✓ ${activities.length} activities checked (${dummies} dummy)`);
-if (unscheduled.length) console.log(`  Not on the schedule: ${unscheduled.join(', ')}`);
+if (unscheduled.length)
+	console.log(`  ${unscheduled.length} not on the schedule: ${unscheduled.join(', ')}`);
 if (process.argv.includes('--check')) process.exit();
 
 /** "earth-science" is Earth science. */
@@ -90,6 +91,7 @@ async function build(a) {
 			steps: a.steps,
 			bonus: a.bonus,
 			figure,
+			results: a.results,
 			questions: a.questions.length ? a.questions.map((q) => q.ask) : undefined,
 			notes: a.notes,
 			pdf: `${a.slug}.pdf`

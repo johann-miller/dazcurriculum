@@ -6,11 +6,12 @@ import { unsupported } from './latex.mjs';
 
 export const BANDS = { elementary: 'Elementary', middle: 'Middle', high: 'High school' };
 const PROGRAMS = ['academic', 'summer'];
+const MAX_MINUTES = 30;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const REQUIRED = ['title', 'bands', 'minutes', 'objective', 'steps'];
 /** A dummy only holds a place: no PDF, and the website says it's in progress. */
 const DUMMY_REQUIRED = ['title', 'bands'];
-const OPTIONAL = ['dummy', 'materials', 'bonus', 'figure', 'questions', 'notes'];
+const OPTIONAL = ['dummy', 'materials', 'bonus', 'figure', 'results', 'questions', 'notes'];
 
 const isObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
@@ -120,11 +121,24 @@ export function load(root) {
 				if (!isCount(lines) || lines > 20) bad(`question ${i + 1}: lines must be from 1 to 20`);
 				return { ask, lines };
 			});
+			if (a.results != null) {
+				const { label, columns, rows, ...rest } = isObject(a.results) ? a.results : {};
+				for (const key of Object.keys(rest)) bad(`results: "${key}" isn't a known field`);
+				text(label, 'results label');
+				const size = (list, name, most) => {
+					if (!Array.isArray(list) || !list.length || list.length > most)
+						return bad(`results needs ${name}: a list of 1 to ${most}`);
+					list.forEach((t, i) => text(typeof t === 'number' ? String(t) : (t ?? ''), `results ${name} ${i + 1}`));
+				};
+				size(columns, 'columns', 6);
+				size(rows, 'rows', 10);
+			}
 			const bands = list('bands');
 			for (const b of bands)
 				if (!Object.hasOwn(BANDS, b))
 					bad(`"${b}" isn't a band; use ${Object.keys(BANDS).join(', ')}`);
-			if (a.minutes != null && !isCount(a.minutes)) bad('minutes must be a whole number');
+			if (a.minutes != null && !(isCount(a.minutes) && a.minutes <= MAX_MINUTES))
+				bad(`minutes must be a whole number, at most ${MAX_MINUTES}`);
 
 			const used = [];
 			const kit = list('materials').flatMap((m, i) => {

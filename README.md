@@ -34,9 +34,10 @@ the `dummy` line and fill in the fields below.
 |---|---|
 | `title`, `objective` | |
 | `bands` | Any of `elementary`, `middle`, `high` |
-| `minutes` | How long it takes |
+| `minutes` | How long it takes: at most 30 |
 | `steps` | One `- ` line each |
 | `materials` | Optional. What's in one kit (below) |
+| `results` | Optional. A table to fill in (below) |
 | `bonus`, `questions`, `notes` | Optional. `notes` are for instructors |
 | `figure` | Optional. Describes the picture for people who can't see it |
 
@@ -45,6 +46,9 @@ Put text in `"quotes"` if it has a colon followed by a space.
 **Materials.** Quantities are for **one kit**. Each `item` is a short name from
 [`materials.yaml`](materials.yaml); add it there if it's new. Mark things you
 get back, such as scissors, `reusable: true`.
+
+**Results table.** `columns` and `rows` are lists of labels; `label` is what's
+measured, such as `Fall time (seconds)`. At most 6 columns and 10 rows.
 
 **Question lines.** For more than one line to write on, use
 `- { ask: "Why?", lines: 3 }`.

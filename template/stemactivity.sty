@@ -10,48 +10,11 @@
 \RequirePackage[letterpaper,left=1in,right=1in,top=0.6in,bottom=0.75in,footskip=0.3in]{geometry}
 \RequirePackage{graphicx}
 \RequirePackage[T1]{fontenc}
-\RequirePackage{amssymb,xstring,enumitem,tikz,multicol,eso-pic}
+\RequirePackage{amssymb,xstring,enumitem,tikz,multicol,tabularx}
 \RequirePackage[most]{tcolorbox}
 \usetikzlibrary{arrows.meta}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-
-% ---------- sci-fi line art (light gray, no fills) ----------
-\colorlet{sfl}{black!22}
-\colorlet{sfd}{black!42}
-% Page-corner art, bleeds off the page edges. Origin = lower-left of page; units: inches.
-\newcommand{\sfgear}[4]{\begin{scope}[shift={(#1,#2)}]\pgfmathsetmacro{\gs}{360/#4}\pgfmathtruncatemacro{\gn}{#4-1}%
- \foreach \i in {0,...,\gn}{\draw[sfl,line width=0.6pt] ({\i*\gs-0.22*\gs}:#3)--({\i*\gs-0.12*\gs}:{1.25*#3})--({\i*\gs+0.12*\gs}:{1.25*#3})--({\i*\gs+0.22*\gs}:#3) arc[start angle={\i*\gs+0.22*\gs},end angle={\i*\gs+0.78*\gs},radius=#3];}
- \draw[sfd,line width=0.6pt] (0,0) circle ({0.35*#3});\end{scope}}
-\newcommand{\sfleaf}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw[sfl,line width=0.6pt] (0,0) to[bend left=35] (#4,0) to[bend left=35] (0,0);\draw[sfd,line width=0.5pt] (0,0)--({0.85*#4},0);\end{scope}}
-\newcommand{\sfpage}{\begin{tikzpicture}[overlay,x=1in,y=1in,line cap=round,line join=round]
- % ===== LEFT EDGE (the top corners stay clear for the header) =====
- \draw[sfl,line width=0.6pt] (0,8.7)--(0.35,8.7)--(0.55,8.5)--(0.55,7.9); \draw[sfd,line width=0.6pt] (0.55,7.9) circle (0.03);
- % ===== RIGHT EDGE =====
- \draw[sfl,line width=0.6pt] (8.5,6.0)--(8.2,6.0)--(8.05,5.85)--(8.05,5.2); \draw[sfd,line width=0.6pt] (8.05,5.2) circle (0.03);
- % ===== BOTTOM-LEFT: ECOLOGY (tree rings, sprig, droplet) =====
- \foreach \r/\s/\e in {0.3/0/90, 0.5/5/80, 0.7/0/40, 0.7/50/90, 0.9/10/70}{\draw[sfl,line width=0.6pt] (\s:\r) arc[start angle=\s,end angle=\e,radius=\r];}
- \foreach \r/\s/\e in {0.5/80/90, 0.7/40/50, 0.9/70/90}{\draw[sfd,line width=1.1pt] (\s:\r) arc[start angle=\s,end angle=\e,radius=\r];}
- \draw[sfl,line width=0.6pt] (0.4,1.1)--(0.4,3.2);
- \foreach \y in {1.3,1.75,2.2,2.65}{\sfleaf{0.4}{\y}{45}{0.4}\sfleaf{0.4}{\y+0.2}{135}{0.4}}
- \sfleaf{0.4}{3.2}{90}{0.35}
- \draw[sfd,line width=0.6pt] (1.6,0.5) .. controls (1.48,0.3) and (1.48,0.1) .. (1.6,0.08) .. controls (1.72,0.1) and (1.72,0.3) .. (1.6,0.5);
- \foreach \x/\y in {2.0/0.45, 2.45/0.2}{\draw[sfd,line width=0.6pt] (\x-0.05,\y)--(\x+0.05,\y) (\x,\y-0.05)--(\x,\y+0.05);}
- \draw[sfl,line width=0.6pt] (0,5.3)--(0.3,5.3)--(0.45,5.15)--(0.45,4.5); \draw[sfd,line width=0.6pt] (0.45,4.5) circle (0.03);
- % ===== BOTTOM-RIGHT: ENGINEERING (gears, truss, dimension, angle) =====
- \sfgear{8.35}{0.15}{0.62}{12}
- \sfgear{7.2}{0.45}{0.28}{8}
- \foreach \i in {0,...,7}{\draw[sfl,line width=0.6pt] ({4.9+0.2*\i},0)--({5.0+0.2*\i},0.28)--({5.1+0.2*\i},0);}
- \draw[sfl,line width=0.6pt] (4.9,0.28)--(6.5,0.28);
- \draw[sfd,line width=0.5pt,{Stealth[length=3pt]}-{Stealth[length=3pt]}] (8.1,1.4)--(8.1,3.0);
- \draw[sfd,line width=0.5pt] (7.95,1.4)--(8.25,1.4) (7.95,3.0)--(8.25,3.0);
- \begin{scope}[shift={(8.5,3.6)}]
-  \draw[sfl,line width=0.6pt] (180:0)--(180:0.8) (0,0)--(210:0.8);
-  \draw[sfd,line width=0.6pt] (180:0.5) arc[start angle=180,end angle=210,radius=0.5];
-  \draw[sfl,line width=0.5pt] (180:0.65) arc[start angle=180,end angle=210,radius=0.65];
- \end{scope}
-\end{tikzpicture}}
-\AtBeginDocument{\AddToShipoutPictureBG{\put(0,0){\sfpage}}}
 
 % ---------- footer ----------
 \newcommand{\ps@brand}{\let\@oddhead\@empty\let\@evenhead\@empty
@@ -65,7 +28,8 @@
  {\noindent{\Large\bfseries #1}\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil
   \hbox{\small #2 \textperiodcentered\ #3 \textperiodcentered\ #4 min}%
   \parfillskip=0pt\hyphenpenalty=10000\emergencystretch=3em\par}%
- \vspace{4pt}\hrule height 0.8pt\vspace{2pt}}
+ \vspace{4pt}\hrule height 0.8pt\vspace{12pt}%
+ \noindent{\small Name\enspace\hrulefill\quad Date\enspace\rule{1.4in}{0.4pt}}\par}
 
 % ---------- sections ----------
 \newcommand{\worksection}[1]{\vspace{8pt}\noindent{\bfseries #1}\par\vspace{2pt}}
@@ -79,12 +43,15 @@
 
 \newenvironment{objective}{\worksection{Objective}}{}
 \setlength{\multicolsep}{0pt}
-\newenvironment{materials}{\worksection{Materials}\begin{multicols}{2}}{\end{multicols}}
+\newenvironment{materials}{\worksection{Materials}\begin{multicols}{3}}{\end{multicols}}
 \newenvironment{procedure}{\worksection{Procedure}}{}
 \newcommand{\procfig}{}
 \newenvironment{procedurefig}[1]{\renewcommand{\procfig}{#1}\worksection{Procedure}\noindent\begin{minipage}[t]{0.57\textwidth}}{\end{minipage}\hfill\begin{minipage}[t]{0.40\textwidth}\centering\procfig\end{minipage}\par}
+% \begin{resultstable}{number of columns, not counting the labels}
+\newenvironment{resultstable}[1]{\worksection{Results}\noindent\small\renewcommand{\arraystretch}{1.35}%
+ \tabularx{\textwidth}{|p{0.28\textwidth}|*{#1}{>{\centering\arraybackslash}X|}}\hline}{\endtabularx\par}
 \newenvironment{questions}{\worksection{Questions}}{}
-\newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{15pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
+\newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{9pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
 
 \newtcolorbox{teachernotes}{colback=white,colframe=black,colbacktitle=white,coltitle=black,
  boxrule=0.5pt,arc=0pt,sharp corners,title={\bfseries Instructor notes},fonttitle=\small,
