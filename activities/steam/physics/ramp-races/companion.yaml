@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Everything on Earth is pulled down. This pull is called gravity. When you put a car at
+    the top of a ramp and let go, gravity pulls it down the slope, and it speeds up all
+    the way to the bottom.
+  - When you lift the car higher, you give it more energy to use. So a car on a higher
+    ramp is going faster at the bottom, and it rolls farther across the floor.
+  - What makes it stop? The wheels rub, and the floor rubs on the wheels. This rubbing is
+    called friction. A smooth floor has only a little friction. A carpet has a lot, so the
+    car stops sooner.
+connections:
+  - Roller coasters start by pulling you up a tall hill. After that, gravity does the work.
+  - Wheelchair ramps are long and low, so that they are easy and safe to use.
+  - Truck drivers can use sandy ramps beside steep roads if their brakes stop working. The
+    sand has lots of friction.
+history:
+  - About 400 years ago in Italy, Galileo wanted to know how things fall. But falling
+    things are too fast to watch, and he had no good clock! So he rolled balls down ramps,
+    which is like falling slowly. He found that they keep speeding up in a steady way.
+vocabulary:
+  - term: Ramp
+    meaning: a slope that joins a low place and a high place.
+  - term: Gravity
+    meaning: the pull that brings things down to the ground.
+  - term: Friction
+    meaning: rubbing that slows things down.
+  - term: Energy
+    meaning: what makes things move or change.
+pictures:
+  - file: companion-speedup.tex
+    alt: A ball rolling down a ramp, shown at four times. The spaces between the balls get
+      bigger toward the bottom.
+    caption: A rolling ball, shown again and again after equal times. The spaces grow because
+      it is speeding up.
+  - file: companion-galileo.jpg
+    alt: A painting of Galileo Galilei, an old man with a gray beard.
+    caption: Galileo Galilei used ramps too.
+    credit: Justus Sustermans
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff
+sources:
+  - https://en.wikipedia.org/wiki/Galileo_Galilei
+  - https://en.wikipedia.org/wiki/Two_New_Sciences
+  - https://en.wikipedia.org/wiki/Inclined_plane

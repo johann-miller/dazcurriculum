@@ -3,6 +3,8 @@ title: Friction on a Ramp
 bands: [high]
 minutes: 30
 
+context: Without friction you could not walk, write or stop a car. Engineers need to put a
+  number on it. Today you will measure that number with nothing more than a tilted board.
 objective: Find the coefficient of static friction from the angle at which a block slides.
 
 materials:

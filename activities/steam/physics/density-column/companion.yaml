@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Density is how much mass is packed into a space. A spoon of corn syrup and a spoon of
+    water take up the same room, but the syrup has more mass, so it is denser. Denser
+    liquids sink below less dense ones. That is the order you saw: syrup, then dish soap,
+    then water."
+  - Solid objects follow the same rule. An object sinks through each liquid that is less
+    dense than it is, and stops at the first one that is denser. If something sinks in
+    water but floats on corn syrup, its density must be between the two.
+  - Pouring slowly matters because these three liquids can all mix with water. If you stir
+    them, they blend into one liquid with one density, and the layers do not come back.
+    Oil is different. It does not mix with water, so it separates again by itself.
+connections:
+  - Ships float higher in salty water than in fresh water. Marks on the hull show how deep
+    a ship may safely sit in each.
+  - Hot-air balloons rise because hot air is less dense than the cooler air around it.
+  - Recycling plants separate some plastics by dropping them into liquids. Some float and
+    some sink.
+history:
+  - In the 1800s, some owners overloaded old ships and insured them for a lot of money.
+    Sailors called them "coffin ships". Samuel Plimsoll, a member of the British
+    Parliament, fought for a law requiring a line on the hull. Ship owners fought back,
+    but public anger won, and the law passed in 1876. Ships around the world still carry
+    the "Plimsoll line".
+vocabulary:
+  - term: Density
+    meaning: mass divided by volume.
+  - term: Mass
+    meaning: how much matter something has.
+  - term: Volume
+    meaning: how much space something takes up.
+  - term: Dissolve
+    meaning: to mix completely into a liquid.
+  - term: Prediction
+    meaning: what you expect to happen, before you test it.
+pictures:
+  - file: companion-density.tex
+    alt: A scale of density. Ice is 0.92, water 1.00, sea water about 1.03, dish soap about
+      1.05 and corn syrup about 1.4.
+    caption: Typical densities, in grams per cubic centimeter. Brands of soap and syrup vary.
+  - file: companion-plimsoll.jpg
+    alt: A white circle with a line through it, the letters L and R, and the letters F W
+      painted on the side of a ship.
+    caption: A load line on the ship Cutty Sark. FW stands for fresh water, where a ship sits
+      deeper.
+    credit: Robert Brook on Flickr
+    license: CC BY 2.0
+    source: https://commons.wikimedia.org/wiki/File:Lloydsloadlinecuttysark.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Density
+  - https://en.wikipedia.org/wiki/Samuel_Plimsoll
+  - https://en.wikipedia.org/wiki/Load_line_(watercraft)

@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When two surfaces slide, tiny bumps on them catch each other. That is friction, and it
+    turns motion into heat. Your push gives the CD a certain amount of energy, and
+    friction uses it up over a short distance.
+  - The balloon squeezes air down through the hole and out under the rim. The air holds
+    the CD up by a fraction of a millimeter. Now the CD slides on air, not on the table.
+    There is far less friction, so the same push carries it much farther.
+  - The air layer is thin, so the surface matters. On a smooth table the air spreads out
+    evenly. On carpet it leaks away through the gaps, and the CD sinks down and drags.
+    Real hovercraft solve this with a flexible rubber skirt that holds the air in over
+    rough ground and waves.
+connections:
+  - "Air hockey tables use the same trick upside down: the table blows the air, and the
+    puck floats."
+  - Rescue teams use hovercraft on thin ice and mudflats, where a boat or a truck would
+    get stuck.
+  - Some factories move very heavy machines on air pads, and a few people can push them.
+  - Low friction is dangerous when you need to stop. On a wet road, tires can ride up on a
+    layer of water. That is called hydroplaning.
+history:
+  - In the 1950s the British engineer Christopher Cockerell tested the idea with a vacuum
+    cleaner and two tin cans. By 1955 he had built a working model from balsa wood.
+  - The first full-size craft, the SR.N1, flew in public in June 1959. On July 25, 1959,
+    it crossed the English Channel from Calais to Dover in just over two hours, with
+    Cockerell on board.
+vocabulary:
+  - term: Friction
+    meaning: a force that resists sliding between surfaces.
+  - term: Air pressure
+    meaning: the push of air on a surface.
+  - term: Hovercraft
+    meaning: a vehicle that rides on a cushion of air.
+  - term: Surface
+    meaning: the outside layer of something.
+pictures:
+  - file: companion-srn1.jpg
+    alt: A black and white photograph of a low, wide craft skimming over the water in a cloud
+      of spray.
+    caption: The SR.N1, the first practical hovercraft, in about 1963.
+    credit: The National Archives UK
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:SRN1_Hovercraft.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Christopher_Cockerell
+  - https://en.wikipedia.org/wiki/SR.N1
+  - https://en.wikipedia.org/wiki/Hovercraft

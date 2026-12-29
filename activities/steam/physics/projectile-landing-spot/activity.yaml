@@ -3,6 +3,9 @@ title: Projectile Landing Spot
 bands: [high]
 minutes: 30
 
+context: A ball thrown sideways and a ball simply dropped hit the ground at the same
+  moment. It seems wrong, but it is true, and it lets you predict exactly where something
+  will land. Today you get one try to prove it.
 objective: Predict where a marble will land before letting it fall.
 
 materials:

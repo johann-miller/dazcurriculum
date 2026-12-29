@@ -3,6 +3,7 @@ title: Paper Helicopter Drop
 bands: [middle]
 minutes: 30
 
+context: Maple seeds spin as they fall, so the wind can carry them far. Copy their trick.
 objective: Investigate how wing length affects the time it takes a paper helicopter to fall.
 
 # Quantities are for one kit. Item names come from materials.yaml.
@@ -34,7 +35,7 @@ results:
 questions:
   - "Which fell slower: long wings or short wings?"
   - How did the spin change after you cut the wings?
-  - { ask: Why do you think wing length changed the fall time?, lines: 2 }
+  - Why do you think wing length changed the fall time?
   - "Bonus: What happened when you added more paper clips?"
 
 notes: >-

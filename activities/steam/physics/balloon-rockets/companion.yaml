@@ -1,0 +1,42 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you blow up a balloon, the stretchy skin squeezes the air inside. When you let
+    go, the skin pushes the air out of the hole. The air goes back, and the balloon goes
+    forward.
+  - "This always happens. When you push something away, it pushes you too, the other way.
+    Try it on a chair with wheels: push on a wall, and you roll backward!"
+  - A big balloon holds more air and more push, so it usually goes farther. The string
+    keeps your rocket going straight. Without it, a balloon flies around in loops.
+connections:
+  - Fireworks and space rockets fly this way. They throw hot gas down, and they go up.
+  - A squid squirts water out behind it to zoom away from danger.
+  - When you swim, you push the water back, and the water pushes you forward.
+history:
+  - "In 1687, Isaac Newton wrote down the rule your balloon follows: every push has an
+    equal push the other way."
+  - The Saturn V rocket used this rule to send astronauts to the Moon. It was taller than
+    a 30-story building. Thirteen of them were launched, from 1967 to 1973.
+vocabulary:
+  - term: Rocket
+    meaning: a machine that moves by throwing gas out the back.
+  - term: Force
+    meaning: a push or a pull.
+  - term: Thrust
+    meaning: the push that moves a rocket forward.
+  - term: Gas
+    meaning: something like air that spreads out to fill a space.
+pictures:
+  - file: companion-push.tex
+    alt: A balloon with an arrow showing air going left and an arrow showing the balloon going
+      right.
+    caption: The air is pushed one way. The balloon is pushed the other way.
+  - file: companion-launch.jpg
+    alt: A tall white rocket rises above orange flames.
+    caption: This rocket took the first people to land on the Moon, in 1969.
+    credit: NASA
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Newton's_laws_of_motion
+  - https://en.wikipedia.org/wiki/Saturn_V
+  - https://en.wikipedia.org/wiki/Apollo_11

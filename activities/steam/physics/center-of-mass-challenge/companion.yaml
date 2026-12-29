@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The center of mass is the average position of all the matter in an object. In a ruler
+    it is in the middle. In an odd shape it could be anywhere, and it can even be outside
+    the object. The center of mass of a doughnut is in the hole!
+  - A hanging object swings until its center of mass is as low as it can get. That is
+    straight below the pin. So the string always passes through the center of mass. One
+    line does not tell you where on the line it is, but where two lines cross, you have
+    it. A third line checks your work.
+  - Clay on one side adds mass there, so the center moves toward the clay.
+  - An object tips over when its center of mass is no longer above its base. A truck with
+    a high load has a high center of mass, so it does not have to lean far before that
+    happens.
+connections:
+  - Race cars are built low and wide so that they do not tip in fast turns.
+  - Ships carry heavy cargo and extra weight low in the hull to stay upright.
+  - Dancers and gymnasts keep their center of mass above the foot or hand they balance on.
+history:
+  - More than 2,200 years ago Archimedes made wide use of the idea of a center of gravity
+    in his work on levers.
+  - At the 1968 Olympics in Mexico City, the American Dick Fosbury won the high jump by
+    going over backward, with his body arched around the bar. Other jumpers soon copied
+    the "Fosbury Flop". While one part of the body is over the bar, the rest hangs lower,
+    so the center of mass does not have to go as high.
+vocabulary:
+  - term: Center of mass
+    meaning: the balance point of all the matter in an object.
+  - term: Base
+    meaning: the part an object stands on.
+  - term: Stable
+    meaning: not easy to tip over.
+  - term: Irregular
+    meaning: without a simple, even shape.
+pictures:
+  - file: companion-jumper.tex
+    alt: A high jumper bent backward over a bar like an arch. The center of mass, marked with
+      a cross, is just below the bar.
+    caption: In a good jump, the center of mass (x) can pass under the bar while the body goes
+      over it.
+sources:
+  - https://en.wikipedia.org/wiki/Center_of_mass
+  - https://en.wikipedia.org/wiki/Fosbury_flop
+  - https://en.wikipedia.org/wiki/Archimedes

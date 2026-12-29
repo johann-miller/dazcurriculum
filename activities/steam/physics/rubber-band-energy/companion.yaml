@@ -1,0 +1,55 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "The farther you stretch a rubber band, the harder it pulls. For an ideal spring the
+    force is proportional to the stretch: F = kx. This is Hooke's law, and k says how
+    stiff the spring is."
+  - Energy is force times distance. The force starts at zero and grows as you pull, so you
+    use its average, half of kx, over the distance x. That gives E = 1/2 kx². Twice the
+    stretch stores four times the energy.
+  - How does a sliding box measure energy? Friction pulls on it with a nearly constant
+    force. The box stops when friction has used up all the energy, so slide distance is
+    proportional to stored energy. That is why your points should lie close to a straight
+    line when you plot distance against stretch squared.
+  - Rubber is not an ideal spring. It is made of long, tangled molecules. It stiffens when
+    they are nearly straight, and some energy turns into heat on every stretch, so your
+    line may bend.
+connections:
+  - Tendons in your legs stretch and spring back at every step, which saves energy when
+    you run.
+  - Climbing ropes stretch on purpose. They take in the energy of a fall over a longer
+    distance, so the stop is gentler.
+  - Car springs follow Hooke's law, and so does a bathroom scale.
+history:
+  - 'Robert Hooke found the law in 1660. In 1676 he published it only as a scrambled
+    puzzle, "ceiiinosssttuv", to claim the idea without giving it away. In 1678 he gave
+    the answer: "ut tensio, sic vis", Latin for "as the extension, so the force".'
+  - Hooke was also the first to use the word "cell" in biology, after he looked at cork
+    through a microscope.
+vocabulary:
+  - term: Elastic
+    meaning: able to return to its first shape after being stretched.
+  - term: Hooke's law
+    meaning: the force of a spring is proportional to its stretch.
+  - term: Potential energy
+    meaning: stored energy.
+  - term: Work
+    meaning: force times the distance moved in the direction of the force.
+  - term: Spring constant (k)
+    meaning: how stiff a spring is.
+pictures:
+  - file: companion-area.tex
+    alt: A graph of force against stretch. The line rises from zero, and the shaded triangle
+      under it is the stored energy.
+    caption: The stored energy is the shaded area. Double the stretch, and the triangle has
+      four times the area.
+  - file: companion-flea.jpg
+    alt: A very detailed old drawing of a flea.
+    caption: Hooke's drawing of a flea, from his book Micrographia (1665). Fleas jump with
+      energy stored in a springy material.
+    credit: Robert Hooke
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:HookeFlea01.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Hooke's_law
+  - https://en.wikipedia.org/wiki/Robert_Hooke
+  - https://en.wikipedia.org/wiki/Micrographia

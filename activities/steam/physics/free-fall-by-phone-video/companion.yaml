@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "A falling ball starts at rest and gains speed steadily. Because the speed keeps
+    growing, the distance grows faster and faster: d = 1/2 g t². After 0.1 s the ball has
+    fallen only 5 cm, but after 0.5 s it has fallen 1.23 m."
+  - A graph of distance against time is a curve, and it is hard to judge a curve by eye.
+    Plot distance against time squared and it becomes a straight line whose slope is g/2.
+    Double the slope and you have g. Turning a curve into a line is one of the most useful
+    tricks in data analysis.
+  - The camera can fool you. When the ball is far above or below the lens, you see it
+    against the wrong mark on the tape. This is parallax. It is smaller when the camera is
+    far away and the ball falls close to the wall.
+  - Why doesn't a heavier ball fall faster? Gravity pulls it harder, but it also takes
+    more force to speed it up. The two cancel exactly. Only air makes a feather fall
+    slowly.
+connections:
+  - The value of g is not the same everywhere. It ranges from about 9.76 m/s² on a high
+    mountain in Peru to 9.83 m/s² near the North Pole.
+  - Geologists map tiny changes in g to find dense ore or hollow spaces underground.
+  - On the Moon, g is about 1/6 as strong. A ball would take about 2.5 times as long to
+    fall the same distance.
+history:
+  - Galileo argued that without air, all objects would fall at the same rate. In 1971, at
+    the end of a Moon walk, Apollo 15 astronaut David Scott tested it in front of a
+    television camera. He dropped a hammer and a falcon feather at the same moment. With
+    almost no air to slow the feather, they landed together.
+vocabulary:
+  - term: Free fall
+    meaning: motion with gravity as the only force.
+  - term: Acceleration
+    meaning: how quickly velocity changes.
+  - term: Slope
+    meaning: "how steep a line on a graph is: rise divided by run."
+  - term: Frame
+    meaning: one picture of a video.
+  - term: Parallax
+    meaning: the shift in an object's apparent position when you look from a different place.
+pictures:
+  - file: companion-drops.tex
+    alt: A falling ball at equal times beside a scale. It is at 0, 5, 20, 44, 78 and 123 cm.
+    caption: A falling ball every 0.1 s. The gaps keep growing.
+  - file: companion-scott.jpg
+    alt: A blurry television image of an astronaut on the Moon with a hammer and a feather
+      falling beside him.
+    caption: David Scott drops a hammer and a feather on the Moon, August 2, 1971.
+    credit: NASA, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Astronaut_David_Scott_watching_hammer_and_feather_fall_to_lunar_surface_(S71-43788).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Free_fall
+  - https://en.wikipedia.org/wiki/Gravity_of_Earth
+  - https://en.wikipedia.org/wiki/Apollo_15

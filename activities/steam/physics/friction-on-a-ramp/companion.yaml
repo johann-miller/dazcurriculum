@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A block on a tilted board feels three forces. Gravity (mg) pulls it straight down. The
+    normal force pushes out from the board. Friction points up the slope and holds the
+    block in place.
+  - Split gravity into two parts. The part along the slope is mg sin(angle), and the part
+    into the board is mg cos(angle). As you tilt the board, the first grows and the second
+    shrinks. Friction can hold only up to a limit, the coefficient times the normal force.
+    At the moment of sliding, mg sin(angle) = coefficient x mg cos(angle).
+  - "The mass and g appear on both sides, so they cancel. What remains is coefficient =
+    tan(angle). That is why adding pennies does not change the angle: more mass pulls
+    harder down the slope, but it also presses harder against the board."
+  - The coefficient depends on the pair of surfaces, not on the block alone. It has no
+    unit, because it is one force divided by another.
+connections:
+  - Tire makers, shoe makers and road builders all test this number. On ice it can drop
+    below 0.1.
+  - Loose sand and gravel pile up at a steady angle for the same reason. Engineers use it
+    to design safe slopes and silos.
+  - Friction uses up about one fifth of all the energy the world produces.
+history:
+  - "Leonardo da Vinci worked out the basic rules of friction in 1493, but he left them
+    unpublished in his notebooks. Guillaume Amontons, a French inventor who had been
+    mostly deaf since his youth, found them again and published them in 1699: friction
+    grows with the load, and it does not depend on the area of contact."
+  - In 1779 Charles-Augustin de Coulomb published detailed experiments on friction. He is
+    even better known for his law of electric charge.
+vocabulary:
+  - term: Static friction
+    meaning: friction between surfaces that are not sliding.
+  - term: Coefficient of friction
+    meaning: the largest friction force divided by the normal force.
+  - term: Normal force
+    meaning: the push of a surface, at a right angle to it.
+  - term: Component
+    meaning: the part of a force that acts in one direction.
+  - term: Tangent (tan)
+    meaning: in a right triangle, the opposite side divided by the adjacent side.
+pictures:
+  - file: companion-forces.tex
+    alt: A block on a slope with arrows for gravity straight down, the normal force out from
+      the board, and friction up the slope.
+    caption: The three forces just before the block slides.
+  - file: companion-coulomb.jpg
+    alt: A portrait of Charles-Augustin de Coulomb in a dark coat with a medal.
+    caption: Charles-Augustin de Coulomb (1736-1806), in a portrait from 1894.
+    credit: Louis Hierle
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Charles_de_Coulomb.png
+sources:
+  - https://en.wikipedia.org/wiki/Friction
+  - https://en.wikipedia.org/wiki/Guillaume_Amontons
+  - https://en.wikipedia.org/wiki/Charles-Augustin_de_Coulomb

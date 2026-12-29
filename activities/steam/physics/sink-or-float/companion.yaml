@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you put something in water, it pushes some water out of the way. The water pushes
+    back up on it. If the water can push up as hard as the thing is heavy, it floats. If
+    not, it sinks.
+  - It is not only about being big or heavy. A big wood block floats, and a small coin
+    sinks. What matters is how heavy something is for its size.
+  - Clay in a ball is small and heavy, so it sinks. When you shape the same clay into a
+    boat, it takes up more room and pushes more water out of the way. Now the water can
+    push up hard enough to hold it. Big steel ships work the same way. They are hollow and
+    full of air.
+connections:
+  - Life jackets float because they are very light for their size.
+  - Ice floats in your drink. That is why lakes freeze on the top first and fish can live
+    below.
+  - It is easier to float in the sea than in a pool, because salty water is heavier.
+history:
+  - More than 2,200 years ago, a Greek thinker named Archimedes worked out why things
+    float. An old story says he had the idea when he got into his bath and the water went
+    up. He was so excited that he ran into the street shouting "Eureka!", which means "I
+    found it!" It is a fun story, but we do not know if it really happened.
+vocabulary:
+  - term: Float
+    meaning: to stay on top of the water.
+  - term: Sink
+    meaning: to go down to the bottom.
+  - term: Predict
+    meaning: to say what you think will happen.
+  - term: Hollow
+    meaning: empty on the inside.
+pictures:
+  - file: companion-boat.tex
+    alt: A clay ball at the bottom of the water, and the same clay shaped like a bowl floating
+      at the top.
+    caption: The same clay, two shapes. The boat pushes more water out of the way.
+  - file: companion-archimedes.jpg
+    alt: A painting of an old man thinking at a table with papers, a globe and tools.
+    caption: Archimedes, painted in 1620. No one knows what he really looked like.
+    credit: Domenico Fetti
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Archimedes
+  - https://en.wikipedia.org/wiki/Archimedes'_principle
+  - https://en.wikipedia.org/wiki/Buoyancy

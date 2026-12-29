@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Objects keep doing what they are already doing. If something is still, it stays still
+    until a force acts on it. If it is moving, it keeps moving in a straight line at the
+    same speed. This resistance to change is called inertia, and heavier objects have more
+    of it.
+  - When you flick the card, friction does pull on the penny, but only for a few
+    hundredths of a second. That is too short to get the penny moving much. Then the card
+    is gone, and gravity pulls the penny straight down into the cup.
+  - When you pull slowly, friction has plenty of time to act, so the penny rides along
+    with the card. The force is about the same. The time is different.
+  - In the stack of pennies, the hit goes to the bottom one. The rest stay behind and drop
+    straight down.
+connections:
+  - When a car brakes hard, the car slows down but your body keeps going forward. The seat
+    belt supplies the force that stops you.
+  - When a bus starts suddenly, you feel thrown back. In fact, you stay put while the bus
+    moves out from under you.
+  - Shaking water off your hands works by inertia. Your hands stop, and the drops keep
+    going.
+history:
+  - For centuries people thought that moving things naturally come to rest. Galileo argued
+    that they stop only because something, such as friction, stops them. Isaac Newton made
+    this the first of his three laws of motion in 1687.
+  - Nils Bohlin, an engineer who had designed ejection seats for airplanes, joined Volvo
+    in 1958. In 1959 he introduced the three-point seat belt, with one strap across the
+    hips and one across the chest. It is now standard in cars.
+vocabulary:
+  - term: Inertia
+    meaning: the tendency of an object to keep doing what it is doing.
+  - term: Force
+    meaning: a push or a pull.
+  - term: Friction
+    meaning: a force that resists sliding between surfaces.
+  - term: Mass
+    meaning: how much matter something has. More mass means more inertia.
+pictures:
+  - file: companion-newton.jpg
+    alt: A painting of Isaac Newton, a man with long gray hair.
+    caption: Isaac Newton in 1689, two years after he published his laws of motion.
+    credit: Godfrey Kneller
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Newton's_laws_of_motion
+  - https://en.wikipedia.org/wiki/Inertia
+  - https://en.wikipedia.org/wiki/Nils_Bohlin

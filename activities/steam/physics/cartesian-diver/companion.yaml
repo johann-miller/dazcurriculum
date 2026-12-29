@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "An object floats if it is less dense than water and sinks if it is denser. Your diver
+    is balanced just at the edge: plastic, a metal nut, some water and a bubble of air.
+    The air takes up space but weighs almost nothing, so the bubble decides what happens."
+  - Water is very hard to squeeze, but air is easy. When you press the bottle, the
+    pressure rises everywhere in the water. The bubble shrinks, and more water moves into
+    the diver. The diver now has more mass in the same space. It has become denser than
+    water, so it sinks.
+  - When you let go, the bubble expands, pushes the extra water out, and the diver rises.
+connections:
+  - Submarines let sea water into tanks to dive. To rise, they push the water out with
+    compressed air.
+  - Most bony fish have a swim bladder, a bag of gas that lets them hover without swimming.
+  - Scuba divers must breathe out as they rise. The air in their lungs expands, just like
+    your bubble.
+history:
+  - The first written description of this toy is from 1648, by Raffaello Magiotti in
+    Italy. It is named after the French thinker René Descartes, who was said to have
+    invented it, although Magiotti's book is the oldest record we have.
+  - The first submarine that worked was built in 1620 by Cornelis Drebbel, a Dutch
+    inventor in England. It had a wooden frame covered with leather, and it was rowed with
+    oars.
+vocabulary:
+  - term: Density
+    meaning: mass divided by volume.
+  - term: Pressure
+    meaning: how hard something pushes on each bit of a surface.
+  - term: Compress
+    meaning: to squeeze into a smaller space.
+  - term: Buoyancy
+    meaning: the upward push of a liquid on an object in it.
+  - term: Volume
+    meaning: how much space something takes up.
+pictures:
+  - file: companion-diver.tex
+    alt: Two divers. The one in the bottle that is not squeezed has a large bubble and floats.
+      In the squeezed bottle the bubble is small and the diver is at the bottom.
+    caption: Squeezing makes the bubble smaller and lets water in.
+  - file: companion-drebbel.jpg
+    alt: An old print of Cornelis Drebbel, a man with a beard and a ruffled collar.
+    caption: Cornelis Drebbel, in a print from about 1631.
+    credit: Christoffel van Sichem II
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Drebbel_Van_Sichem_ca_1631_groot.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Cartesian_diver
+  - https://en.wikipedia.org/wiki/Cornelis_Drebbel
+  - https://en.wikipedia.org/wiki/Submarine

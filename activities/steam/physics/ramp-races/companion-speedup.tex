@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[thick] (0,2.4)--(5.6,0)--(0,0)--cycle;
+\foreach \t in {0,1,2,3} \draw[fill=gray!40] ($(0.12,2.35)!{\t*\t/9.6}!(5.6,0)+(0.09,0.2)$) circle (0.2);
+\node at (1.9,2.35) {slow}; \node at (5.2,1.0) {fast};
+\end{tikzpicture}

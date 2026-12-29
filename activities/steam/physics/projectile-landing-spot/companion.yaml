@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "The key is to treat the motion as two separate motions. Sideways, nothing pushes on
+    the marble after it leaves the table (air resistance is tiny), so it keeps the same
+    speed: d = v x t. Downward, gravity acts as it does on any dropped object: h = 1/2 g
+    t², which gives t = square root of (2h / g)."
+  - Only the height sets the fall time. From a table 0.75 m high it is 0.39 s, whether the
+    marble leaves fast or slowly. A faster marble just gets farther in the same time.
+  - Put the two together and the path is a parabola.
+  - Your prediction may be a little too long. You measured the average speed over 1 m, but
+    the marble was slowing down, so it left the edge slightly slower than that.
+connections:
+  - Basketball shots, water from a hose and long jumpers all follow paths close to a
+    parabola.
+  - Pilots who drop supplies must release them well before they are over the target.
+  - Investigators can estimate how fast a car left a road by measuring how far it flew and
+    how far it fell.
+history:
+  - Galileo worked this out and published it in 1638 in his last book, Two New Sciences.
+    He wrote it under house arrest, after the Inquisition had condemned him for teaching
+    that Earth moves around the Sun. The book was printed in Leiden, in the Netherlands,
+    where the Inquisition had little power.
+  - In it he shows that a projectile combines steady sideways motion with accelerated
+    downward motion, and that the result is a parabola.
+vocabulary:
+  - term: Projectile
+    meaning: an object that moves only under gravity after it is launched.
+  - term: Velocity
+    meaning: speed in a certain direction.
+  - term: Acceleration
+    meaning: how quickly velocity changes. For falling, it is 9.8 m/s².
+  - term: Parabola
+    meaning: the curved shape of a projectile's path.
+  - term: Percent error
+    meaning: the difference from the true value, as a percentage of the true value.
+pictures:
+  - file: companion-parabola.tex
+    alt: Two marbles shown at equal times. One drops straight down. The other moves sideways
+      and curves, but both are at the same height each time.
+    caption: Equal times. The dropped marble and the launched one are always at the same height.
+  - file: companion-bounce.jpg
+    alt: Many images of one ball in a single photograph. Together they show a series of
+      arches.
+    caption: One bouncing ball, photographed 25 times per second. Each arch is a parabola.
+    credit: MichaelMaggs, edited by Richard Bartz, via Wikimedia Commons
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Two_New_Sciences
+  - https://en.wikipedia.org/wiki/Galileo_Galilei
+  - https://en.wikipedia.org/wiki/Projectile_motion

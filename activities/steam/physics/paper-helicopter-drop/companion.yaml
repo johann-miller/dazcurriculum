@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Gravity pulls the helicopter down, and air pushes up against the wings. The wings are
+    bent in opposite directions, so the air pushes one forward and the other backward.
+    Those two pushes turn the helicopter around, like two hands turning a steering wheel.
+  - Once it spins, each wing sweeps through a lot of air and pushes against it all the way
+    around. That gives much more upward push than the paper alone would. The fall settles
+    at a slow, steady speed.
+  - Long wings sweep a larger circle and push on more air, so the fall is slower. Short
+    wings push on less air, so the helicopter falls faster, and it usually spins faster
+    too. Extra paper clips add weight, and the wings must push harder to hold it up. That
+    happens only at a higher speed, so it drops faster.
+connections:
+  - If a helicopter's engine fails, the pilot can let the rotor spin freely as the craft
+    comes down. The air turns the blades, and the helicopter can land safely. This is
+    called autorotation.
+  - Parachutes and gliding animals also use a large area to push on more air.
+  - Engineers have built tiny sensors with wings like maple seeds that can be dropped from
+    the air to measure weather.
+history:
+  - The word autorotation comes from the early days of helicopters, between 1915 and 1920.
+    In 1939 Igor Sikorsky, who had moved to the United States from Russia, designed and
+    flew the VS-300. It had one large rotor on top and a small one on the tail, the layout
+    that most helicopters still use.
+vocabulary:
+  - term: Rotor
+    meaning: the set of spinning blades on a helicopter.
+  - term: Air resistance (drag)
+    meaning: the push of air against something moving through it.
+  - term: Autorotation
+    meaning: spinning caused by air moving past, without an engine.
+  - term: Samara
+    meaning: a seed with a wing, such as a maple seed.
+  - term: Variable
+    meaning: something that can change in an experiment.
+pictures:
+  - file: companion-top.tex
+    alt: The helicopter seen from above. The two wings point in opposite directions, and
+      curved arrows show it spinning.
+    caption: Seen from above. The wings sweep out a circle. Half the wing length makes a much
+      smaller circle.
+  - file: companion-samara.jpg
+    alt: Pairs of winged maple seeds hanging among green leaves.
+    caption: Winged seeds on a vine maple.
+    credit: Walter Siegmund
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Acer_circinatum_9468.JPG
+sources:
+  - https://en.wikipedia.org/wiki/Autorotation
+  - https://en.wikipedia.org/wiki/Igor_Sikorsky
+  - https://en.wikipedia.org/wiki/Samara_(fruit)

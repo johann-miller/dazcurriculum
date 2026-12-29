@@ -3,6 +3,9 @@ title: Cartesian Diver
 bands: [middle]
 minutes: 30
 
+context: A submarine can sink, hover and rise without changing its shape. It does it by
+  changing how much water it carries. Today you will build a tiny diver that you control
+  with your fingertips.
 objective: Control whether an object sinks or floats by changing pressure.
 
 materials:

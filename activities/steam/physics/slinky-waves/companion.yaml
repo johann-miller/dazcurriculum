@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "A wave carries energy along the spring, but the spring itself only moves from side to
+    side. The speed depends on the spring: how tightly it is stretched and how heavy it is
+    for its length. How fast you shake it does not matter."
+  - When your wave reaches the fixed end, it bounces back and meets the next one. At most
+    frequencies the result is a mess. At certain frequencies the waves going out and the
+    waves coming back line up, and a steady pattern appears. Some points, the nodes, stay
+    still. The points between them swing widely.
+  - "Each hump is half a wavelength. With 3 m of spring, 1, 2 and 3 humps give wavelengths
+    of 6, 3 and 2 m. The frequencies are in the ratio 1 : 2 : 3. Multiply each pair and
+    you get the same speed every time: speed = wavelength x frequency. To change the
+    speed, you must change the spring, for example by stretching it farther."
+connections:
+  - A guitar player presses a string to shorten it. A shorter string has a shorter
+    wavelength, so the note is higher.
+  - Microwaves form standing waves inside the oven. That leaves hot and cold spots, and it
+    is why the plate turns.
+  - Earthquakes send out side-to-side waves (S waves) and push-pull waves (P waves). A
+    spring can carry both kinds.
+history:
+  - In 1636 the French mathematician Marin Mersenne published the rules for how a string's
+    length, tension and weight set its note. In 1831 Michael Faraday described standing
+    waves on a liquid in a vibrating container, and around 1860 Franz Melde showed them on
+    strings and gave them their name.
+  - The Slinky was an accident. In 1943 the naval engineer Richard James saw a spring fall
+    off a shelf and "step" down. His Slinky was first demonstrated in a Philadelphia store
+    in 1945.
+vocabulary:
+  - term: Wavelength
+    meaning: the length of one full wave.
+  - term: Frequency
+    meaning: how many waves pass, or shakes happen, each second. The unit is the hertz (Hz).
+  - term: Standing wave
+    meaning: a pattern made by two equal waves moving in opposite directions.
+  - term: Node
+    meaning: a point of a standing wave that does not move.
+  - term: Tension
+    meaning: the pull along a stretched string or spring.
+pictures:
+  - file: companion-parts.tex
+    alt: A standing wave with two humps between fixed ends. Nodes are at the ends and the
+      middle, and one wavelength spans both humps.
+    caption: Two humps make one full wavelength.
+  - file: companion-slinky.jpg
+    alt: A metal coil spring toy.
+    caption: A metal Slinky.
+    credit: Roger McLassus
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Standing_wave
+  - https://en.wikipedia.org/wiki/Mersenne's_laws
+  - https://en.wikipedia.org/wiki/Slinky

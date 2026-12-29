@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[thick] (-1,0)--(0,0)--(0,-0.3); \draw[thick] (-0.5,-3.4)--(5,-3.4);
+\foreach \t in {0,1,2,3,4} {\pgfmathsetmacro{\y}{-0.2*\t*\t} \fill (0.3,\y) circle (0.1); \draw[fill=white] (0.3+\t*1.05,\y) circle (0.1); \draw[gray,densely dotted] (0.45,\y)--(0.18+\t*1.05,\y);}
+\end{tikzpicture}

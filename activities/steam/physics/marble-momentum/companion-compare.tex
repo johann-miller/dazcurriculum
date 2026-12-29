@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\node[anchor=west] at (0,2.3) {1 marble, speed v}; \node[anchor=west] at (0,0.6) {2 marbles, speed v/2};
+\foreach \y/\e in {1.7/3,0/1.5} {\draw[fill=gray!55] (1.9,\y) rectangle (4.9,\y+0.25); \node[left] at (1.9,\y+0.12) {momentum}; \draw[fill=gray!20] (1.9,\y-0.4) rectangle (1.9+\e,\y-0.15); \node[left] at (1.9,\y-0.27) {energy};}
+\end{tikzpicture}

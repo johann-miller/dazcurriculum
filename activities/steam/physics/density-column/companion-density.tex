@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[->] (0,0)--(0,-4) node[below] {denser};
+\foreach \y/\n in {-0.2/{0.92 ice},-0.95/{1.00 fresh water},-1.6/{1.03 sea water},-2.25/{1.05 dish soap},-3.5/{1.4 corn syrup}} {\draw (-0.1,\y)--(0.1,\y); \node[right=4pt] at (0,\y) {\n};}
+\end{tikzpicture}

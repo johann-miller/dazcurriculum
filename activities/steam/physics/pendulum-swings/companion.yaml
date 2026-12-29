@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you pull the washer back, you lift it slightly. Gravity pulls it down, it speeds
+    up, and it coasts up the other side until gravity stops it. Then the trip starts
+    again.
+  - Weight does not matter. A heavier washer is pulled harder, but it is also harder to
+    get moving, and the two effects cancel. The size of a small pull hardly matters
+    either. A bigger swing is a longer trip, but the washer also moves faster.
+  - Length does matter. A longer string makes a wider, gentler path, so each swing takes
+    longer. But doubling the length does not double the time. To double the time, you need
+    4 times the length, which is why 60 cm takes about twice as long as 15 cm.
+  - Timing 10 swings and dividing by 10 is a standard trick in science. Your thumb is just
+    as late on the stopwatch either way, but the error is shared among 10 swings.
+connections:
+  - A playground swing is a pendulum. A small child and an adult on equal swings take
+    about the same time per swing.
+  - Grandfather clocks are tall because a pendulum that takes one second each way is about
+    1 m long.
+  - Some skyscrapers have a huge hanging weight near the top. It swings against the sway
+    of the building in high wind.
+history:
+  - Galileo studied pendulums and saw how steady they were. In 1656 the Dutch scientist
+    Christiaan Huygens used one to control a clock. Before that, good clocks were off by
+    about 15 minutes a day. With a pendulum, the error fell to about 15 seconds a day.
+  - Pendulum clocks remained the most exact in the world until the 1930s.
+vocabulary:
+  - term: Pendulum
+    meaning: a weight that swings from a fixed point.
+  - term: Period
+    meaning: the time for one full swing, there and back.
+  - term: Variable
+    meaning: something that can change in an experiment.
+  - term: Average
+    meaning: the total divided by how many there are.
+  - term: Gravity
+    meaning: the pull between masses, such as Earth's pull on the washer.
+pictures:
+  - file: companion-lengths.tex
+    alt: Two pendulums side by side. One is 15 cm long and takes 0.8 seconds. The other is 60
+      cm long and takes 1.6 seconds.
+    caption: Four times the length, twice the time.
+  - file: companion-huygens.jpg
+    alt: A painting of Christiaan Huygens, a man with long curly hair and a lace collar.
+    caption: Christiaan Huygens (1629-1695), painted in 1671.
+    credit: Caspar Netscher
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Caspar_Netscher_-_Christiaan_Huygens,_the_astronomer,_1671.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Christiaan_Huygens
+  - https://en.wikipedia.org/wiki/Pendulum_clock
+  - https://en.wikipedia.org/wiki/Pendulum

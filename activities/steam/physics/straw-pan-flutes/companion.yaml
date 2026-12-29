@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Every sound is made by something shaking very fast back and forth. This fast shaking
+    is called vibration. In a guitar the strings shake. In your straw, the air inside
+    shakes.
+  - When you blow across the top, the air in the straw starts to wobble. A long straw has
+    a lot of air in it, and that air wobbles slowly. That makes a low sound. A short straw
+    has only a little air. It wobbles faster and makes a high sound.
+  - It works that way with many things. Big things make low sounds, and little things make
+    high ones. Think of a big dog and a little dog!
+connections:
+  - Church organs have hundreds of pipes. The long ones can be taller than a person.
+  - Blow across the top of a bottle. Then add water and try again. The sound gets higher,
+    because there is less air.
+  - Your voice is made by two little folds in your throat that shake when you talk. Put
+    your hand on your neck and hum!
+history:
+  - People have made music for a very, very long time. In a cave in Germany, scientists
+    found a flute made from a bird's wing bone. It is about 35,000 years old and has five
+    finger holes. The people who played it lived in the Ice Age, when there were still
+    mammoths.
+vocabulary:
+  - term: Sound
+    meaning: something we hear, made when things shake.
+  - term: Vibration
+    meaning: fast shaking back and forth.
+  - term: Pitch
+    meaning: how high or low a sound is.
+  - term: Instrument
+    meaning: something you use to make music.
+pictures:
+  - file: companion-straws.tex
+    alt: Three straws, long, medium and short, labeled low, middle and high.
+    caption: Long straws make low sounds. Short straws make high sounds.
+  - file: companion-old-flute.jpg
+    alt: A copy of a bone flute with finger holes.
+    caption: A copy of an Ice Age flute that was found in a cave in Germany.
+    credit: José-Manuel Benito
+    license: CC BY-SA 2.5
+    source: https://commons.wikimedia.org/wiki/File:Flauta_paleol%C3%ADtica.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Pan_flute
+  - https://en.wikipedia.org/wiki/Paleolithic_flute

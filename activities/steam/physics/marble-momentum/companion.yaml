@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Momentum is mass times velocity. When marbles collide, each pushes on the other
+    equally hard, for the same time, in opposite directions. One loses exactly as much
+    momentum as the other gains.
+  - One marble rolls in, and one rolls out. But two marbles at half the speed would have
+    the same momentum, so why doesn't that happen? Because of energy. Kinetic energy is
+    1/2 mv². Two marbles at half speed would have only half the energy, and the rest would
+    have to go somewhere. Hard glass marbles lose very little, so only "one in, one out"
+    fits both laws.
+  - When a large marble hits a small one, the small one shoots off faster than the large
+    one arrived, because it takes less mass to carry the momentum. In reverse, the large
+    marble barely moves, and the small one may bounce back.
+  - Your marbles come out slightly slower. The click you hear is energy leaving as sound,
+    and a little more turns into heat.
+connections:
+  - Rockets work by momentum. Gas thrown one way sends the rocket the other way.
+  - Investigators use skid marks and momentum to work out how fast cars were going before
+    a crash.
+  - At particle colliders, missing momentum is a sign that an unseen particle flew away.
+history:
+  - "In the 1600s and 1700s, scientists argued about whether mv or mv² was the true
+    measure of motion. Christiaan Huygens had found the correct laws of elastic collisions
+    by 1656. Émilie du Châtelet looked at experiments in which balls were dropped into
+    clay: the size of the dent depended on the square of the speed."
+  - "Both sides had found something real: momentum and energy. Du Châtelet also translated
+    Newton's Principia into French. Hers is still the standard French translation."
+vocabulary:
+  - term: Momentum
+    meaning: mass times velocity.
+  - term: Kinetic energy
+    meaning: the energy of motion, 1/2 mv².
+  - term: Conserved
+    meaning: staying the same in total.
+  - term: Elastic collision
+    meaning: one in which no kinetic energy is lost.
+  - term: Velocity
+    meaning: speed in a certain direction.
+pictures:
+  - file: companion-compare.tex
+    alt: A table of bars. One marble at full speed has momentum 1 and energy 1. Two marbles at
+      half speed have momentum 1 but energy one half.
+    caption: Both choices conserve momentum. Only the first conserves energy.
+  - file: companion-chatelet.jpg
+    alt: A painting of Émilie du Châtelet at a desk with a book and a compass.
+    caption: A portrait believed to show Émilie du Châtelet (1706-1749).
+    credit: Maurice Quentin de La Tour, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Emilie_Chatelet_portrait_by_Latour.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Newton's_cradle
+  - https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet
+  - https://en.wikipedia.org/wiki/Christiaan_Huygens
+  - https://en.wikipedia.org/wiki/Momentum

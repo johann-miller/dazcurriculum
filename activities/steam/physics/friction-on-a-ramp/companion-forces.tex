@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[thick] (0,0)--(5,0) (0,0)--(25:5.2); \draw (1,0) arc (0:25:1); \node at (10:1.75) {angle};
+\begin{scope}[rotate=25,shift={(3,0)}] \draw[fill=gray!20] (-0.5,0) rectangle (0.5,0.7); \draw[->,thick] (0,0.7)--(0,2) node[above] {normal force}; \draw[->,thick] (0.5,0.15)--(1.8,0.15) node[above=2pt,pos=1.1] {friction}; \coordinate (c) at (0,0.35); \end{scope}
+\draw[->,thick] (c)--++(0,-1.9) node[below] {gravity, mg};
+\end{tikzpicture}

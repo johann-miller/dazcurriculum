@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Around every magnet is a space where it can pull. We cannot see it. It is called a
+    magnetic field. When a paper clip is inside that space, the magnet pulls it.
+  - Magnets pull on iron, and on steel, which is made from iron. They do not pull on wood,
+    plastic or paper. They do not pull on most other metals either. That is why the penny
+    does not stick.
+  - The pull goes right through paper. But it gets weak very quickly as you move away.
+    Each plate you add moves the magnet farther from the clip. With enough plates, the
+    clip will not move at all.
+connections:
+  - Refrigerator doors have a long magnet inside that keeps them shut.
+  - Big magnets at recycling centers pull steel cans out of the trash.
+  - A compass needle is a tiny magnet. It points north and helps people find their way.
+history:
+  - More than 400 years ago in England, a doctor named William Gilbert tested magnets in
+    many ways. He made a magnet shaped like a ball and moved a little compass around it.
+    The needle acted just as it does on Earth. So he said that Earth itself is a giant
+    magnet! He wrote a book about it in 1600, and he was right.
+vocabulary:
+  - term: Magnet
+    meaning: something that pulls on iron and steel.
+  - term: Magnetic field
+    meaning: the space around a magnet where it can pull.
+  - term: Iron
+    meaning: a strong metal that magnets pull.
+  - term: Compass
+    meaning: a tool with a needle that points north.
+pictures:
+  - file: companion-field.tex
+    alt: A bar magnet with curved lines going from one end to the other.
+    caption: We cannot see a magnetic field, but we can draw it with lines. The pull is
+      strongest near the ends.
+  - file: companion-gilbert.jpg
+    alt: An old picture of William Gilbert in a tall hat and a wide ruffled collar.
+    caption: William Gilbert, a doctor who studied magnets.
+    credit: Unknown artist
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:William_Gilbert_45626i.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Magnet
+  - https://en.wikipedia.org/wiki/William_Gilbert_(physicist)
+  - https://en.wikipedia.org/wiki/De_Magnete

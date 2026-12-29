@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw (0,0)--(0,-4.1);
+\foreach \d/\t in {0/0.0,5/0.1,20/0.2,44/0.3,78/0.4,123/0.5} {\fill (0.7,-\d/30) circle (0.1); \draw (-0.1,-\d/30)--(0.1,-\d/30);}
+\foreach \d/\t/\s in {0/0.0/0.1,5/0.1/-0.1,20/0.2/0,44/0.3/0,78/0.4/0,123/0.5/0} {\node[left] at (-0.1,-\d/30+\s) {\d\ cm}; \node[right] at (0.9,-\d/30+\s) {\t\ s};}
+\end{tikzpicture}

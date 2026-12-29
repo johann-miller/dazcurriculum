@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Everything has a balance point. If you hold something up right under its balance
+    point, it will not tip over. A ruler balances in the middle because both sides weigh
+    the same.
+  - A plain paper bird has its balance point in the middle of its body, not at the beak.
+    So it falls off your finger. The pennies are heavy. When you tape them to the tips of
+    the wings, which reach out in front of the beak, the balance point moves forward until
+    it is at the beak. Now your finger is in the right place.
+  - When you put the pennies near the tail, the balance point moves back, and the bird
+    falls.
+connections:
+  - When you walk on a narrow beam, you hold out your arms. That helps you keep your
+    weight over your feet.
+  - Mobiles that hang above a baby's bed are full of balance points.
+  - A tall stack of dishes tips over easily. Carry it close to you and hold it straight.
+history:
+  - In 1859, a Frenchman named Charles Blondin walked across the Niagara Gorge on a rope.
+    It was longer than three football fields and very high above the river. He went back
+    and did it again blindfolded, on stilts, and with a man on his back! Once he even
+    stopped in the middle to cook and eat.
+vocabulary:
+  - term: Balance
+    meaning: to stay steady without tipping over.
+  - term: Balance point
+    meaning: the place where you can hold something up so that it does not tip.
+  - term: Weight
+    meaning: how heavy something is.
+  - term: Beak
+    meaning: the hard mouth of a bird.
+pictures:
+  - file: companion-balance.tex
+    alt: Two rulers on a point. One has even ends and balances in the middle. The other has a
+      penny on one end, and its balance point is closer to the penny.
+    caption: A ruler balances in the middle. Add a penny, and the balance point moves toward
+      the penny.
+  - file: companion-blondin.jpg
+    alt: An old photograph of Charles Blondin.
+    caption: Charles Blondin, the tightrope walker.
+    credit: Unknown photographer
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Undated_Blondin_Portrait.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Charles_Blondin
+  - https://en.wikipedia.org/wiki/Center_of_mass

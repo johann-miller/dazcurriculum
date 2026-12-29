@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When a plane flies, air rushes over and under its wings. The air holds the wings up.
+    This push up is called lift. Gravity pulls the plane down. Your throw pushes it
+    forward, and the air slows it down.
+  - A plane needs to be a little heavy in the front. A paper clip on the nose helps it fly
+    straight, like the tip of a dart. If you put on too much weight, it dives.
+  - When you fold up the back edges, the air pushes down on the tail. That tips the nose
+    up. The plane may climb. If the nose goes up too far, the plane slows down and drops.
+    Pilots call that a stall.
+connections:
+  - Birds tilt and bend their wings and tail to turn, climb and land.
+  - Real airplanes have flaps on the wings and tail that move, just like the edges you
+    folded.
+  - Engineers still test small models of planes in tunnels with fans before they build the
+    big ones.
+history:
+  - Orville and Wilbur Wright were brothers from Dayton, Ohio, who fixed and sold
+    bicycles. They built a box with a fan and tested dozens of little wings in it to see
+    which were best.
+  - On December 17, 1903, their airplane flew for the first time. It stayed up for 12
+    seconds and went 120 feet. That is shorter than some airplanes are long!
+vocabulary:
+  - term: Lift
+    meaning: the push of air that holds a wing up.
+  - term: Drag
+    meaning: the push of air that slows things down.
+  - term: Gravity
+    meaning: the pull that brings things down.
+  - term: Test
+    meaning: to try something and see what happens.
+pictures:
+  - file: companion-forces.tex
+    alt: "A paper plane from the side with four arrows: lift up, gravity down, push forward
+      and drag back."
+    caption: Four things act on your plane. Drag is the air slowing it down.
+  - file: companion-first-flight.jpg
+    alt: A black and white photograph of an early airplane just above the sand, with a man
+      standing beside it.
+    caption: The first flight, on December 17, 1903. Orville is flying, and Wilbur is beside
+      the wing.
+    credit: John T. Daniels
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Wright_brothers
+  - https://en.wikipedia.org/wiki/Paper_plane
+  - https://en.wikipedia.org/wiki/Lift_(force)
