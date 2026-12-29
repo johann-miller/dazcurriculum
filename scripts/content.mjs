@@ -1,4 +1,4 @@
-// Reads and checks materials.yaml, subjects.yaml, every activity and the schedule.
+// Reads and checks materials.yaml, subjects.yaml, every activity, its companion and the schedule.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parseDocument } from 'yaml';
@@ -13,8 +13,12 @@ const REQUIRED = ['id', 'title', 'bands', 'minutes', 'objective', 'steps'];
 /** A dummy only holds a place: no PDF, and the website says it's in progress. */
 const DUMMY_REQUIRED = ['id', 'title', 'bands'];
 const OPTIONAL = [
-	'dummy', 'materials', 'allergens', 'bonus', 'figure', 'results', 'questions', 'notes', 'prepare', 'answers'
+	'dummy', 'context', 'materials', 'allergens', 'bonus', 'figure', 'results', 'questions', 'notes', 'prepare', 'answers'
 ];
+const COMPANION = ['background', 'connections', 'history', 'vocabulary', 'pictures', 'sources'];
+const PICTURE = ['file', 'alt', 'caption', 'credit', 'license', 'source'];
+/** Licenses that let anyone publish a picture, if the credit is given. */
+const LICENSE = /^(Public domain|CC0|CC BY(-SA)? [1-4]\.\d( [a-z]{2})?)$/;
 /** What an activity may contain, if it says so. Peanuts, tree nuts, eggs and the like aren't used at all. */
 const ALLERGENS = ['milk', 'soy', 'wheat'];
 
@@ -114,7 +118,7 @@ export function load(root) {
 				const odd = unsupported(value);
 				if (odd.length) bad(`${name} has characters the PDF can't print: ${odd.join(' ')}`);
 			};
-			for (const key of ['title', 'objective', 'bonus', 'figure', 'notes', 'prepare', 'answers'])
+			for (const key of ['title', 'context', 'objective', 'bonus', 'figure', 'notes', 'prepare', 'answers'])
 				text(a[key], key);
 			const list = (key) => {
 				if (a[key] == null) return [];
@@ -205,7 +209,8 @@ export function load(root) {
 			if (!a.figure && pictures.length)
 				bad(`describe ${pictures[0]} for people who can't see it, in "figure"`);
 
-			activities.push({ ...a, slug, subject, topic, dir, bands, questions, allergens, materials: kit, picture: pictures[0] });
+			const companion = readCompanion(root, read, dir, errors);
+			activities.push({ ...a, slug, subject, topic, dir, bands, questions, allergens, materials: kit, picture: pictures[0], companion });
 		}
 	}
 
@@ -227,6 +232,64 @@ export function load(root) {
 	const { schedule, scheduled } = readSchedule(root, read, subjects, bySlug, errors);
 	const unscheduled = activities.filter((a) => !scheduled.has(a.slug)).map((a) => a.slug);
 	return { subjects, materials, activities, schedule, unscheduled, errors };
+}
+
+/** companion.yaml, beside activity.yaml: the background reading. Undefined if there is none. */
+function readCompanion(root, read, dir, errors) {
+	const path = join(dir, 'companion.yaml');
+	if (!existsSync(path)) return undefined;
+	const bad = (message) => errors.push(`${relative(root, path)}: ${message}`);
+	const c = read(path);
+	if (!c) return undefined;
+	const text = (value, name) => {
+		if (!isText(value)) return bad(`${name} must be text (put it in "quotes" if it has a colon)`);
+		const odd = unsupported(value);
+		if (odd.length) bad(`${name} has characters the PDF can't print: ${odd.join(' ')}`);
+	};
+	/** Every entry of a list, with only the fields it may have. */
+	const entries = (key, fields) =>
+		(c[key] ?? []).filter((e, i) => {
+			if (!isObject(e)) {
+				bad(`${key} ${i + 1} must have ${fields.join(' and ')}`);
+				return false;
+			}
+			for (const f of Object.keys(e)) if (!fields.includes(f)) bad(`${key} ${i + 1}: "${f}" isn't a known field`);
+			return true;
+		});
+	for (const key of Object.keys(c)) if (!COMPANION.includes(key)) bad(`"${key}" isn't a known field`);
+	for (const key of COMPANION) {
+		if (Array.isArray(c[key]) && c[key].length) continue;
+		bad(c[key] == null ? `"${key}" is missing` : `${key} must be a list, one "- " line each`);
+		c[key] = [];
+	}
+	for (const key of ['background', 'connections', 'history'])
+		c[key].forEach((t, i) => text(t, `${key} ${i + 1}`));
+	const vocabulary = entries('vocabulary', ['term', 'meaning']);
+	vocabulary.forEach((v, i) => {
+		text(v.term, `vocabulary ${i + 1}: term`);
+		text(v.meaning, `vocabulary ${i + 1}: meaning`);
+	});
+	const pictures = entries('pictures', PICTURE);
+	pictures.forEach((p, i) => {
+		const name = `picture ${i + 1}`;
+		text(p.alt, `${name}: alt`);
+		text(p.caption, `${name}: caption`);
+		if (!isText(p.file) || !/^companion-[a-z0-9-]+\.(tex|jpg|png)$/.test(p.file))
+			return bad(`${name}: file must look like companion-portrait.jpg, .png or .tex`);
+		if (!existsSync(join(dir, p.file))) bad(`${name}: ${p.file} is missing`);
+		// A .tex picture is drawn for its activity. Anything else came from somewhere.
+		if (p.file.endsWith('.tex')) return;
+		text(p.credit, `${name}: credit`);
+		if (!LICENSE.test(p.license ?? ''))
+			bad(`${name}: license must be Public domain, CC0, CC BY 4.0, CC BY-SA 4.0 or similar`);
+		if (!/^https:\/\/\S+$/.test(p.source ?? '')) bad(`${name}: source must be a link starting with https://`);
+	});
+	const listed = pictures.map((p) => p.file);
+	for (const f of readdirSync(dir))
+		if (/^companion-/.test(f) && !listed.includes(f)) bad(`${f} isn't listed under pictures`);
+	for (const s of c.sources)
+		if (!isText(s) || !/^https:\/\/\S+$/.test(s)) bad(`"${s}" in sources must be a link starting with https://`);
+	return { ...c, vocabulary, pictures };
 }
 
 /** schedule/<subject>.yaml: program, week, level, activity. Activities don't know their weeks. */

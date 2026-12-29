@@ -1,0 +1,61 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - An ellipse has two special points inside it, called foci (one is a focus). In this
+    activity the pins are the foci. The string never changes length, so for every point on
+    the curve the distance to one pin plus the distance to the other is the same. That
+    rule is what makes the shape an ellipse and not just any oval.
+  - Orbits follow the same rule. The Sun sits at one focus of each planet's orbit, not at
+    the center. The other focus is just an empty point in space. So a planet is a little
+    closer to the Sun at one end of its orbit (perihelion) and a little farther at the
+    other (aphelion).
+  - Eccentricity, e, says how stretched the ellipse is. At e = 0 the two foci are in the
+    same place and the shape is a circle. As e gets closer to 1 the ellipse becomes long
+    and thin. Most planets have small values. Earth's orbit, at 0.017, is even rounder
+    than your 2 cm drawing. It looks like a perfect circle to the eye.
+  - A planet does not move at a steady speed. Gravity pulls it faster as it falls toward
+    the Sun, and it slows down as it climbs away again.
+connections:
+  - The International Space Station, weather satellites and the Moon all travel around
+    Earth in ellipses, with the center of Earth at one focus.
+  - Halley's Comet has e = 0.97, a very long, thin ellipse. It spends most of its 75 or so
+    years far away, out past Neptune, then rushes past the Sun in a few months.
+  - Engineers change a spacecraft's orbit by firing its engine at one end of the ellipse,
+    which moves the opposite end in or out.
+history:
+  - "In 1600 Johannes Kepler went to work with Tycho Brahe, who had the most exact planet
+    measurements of the time. Kepler spent years trying to match the path of Mars. After
+    about 40 failed tries, one of them egg-shaped, he tried an ellipse in 1604, and it
+    fit. He published the answer in 1609: planets move in ellipses with the Sun at one
+    focus."
+  - Kepler could describe the motion but not explain it. In 1687 Isaac Newton showed that
+    a force of gravity that weakens with the square of the distance produces exactly these
+    orbits.
+vocabulary:
+  - term: Ellipse
+    meaning: a closed curve where the distances to two inside points always add up to the same
+      number.
+  - term: Focus (plural foci)
+    meaning: one of those two points. The Sun is at one focus of each planet's orbit.
+  - term: Eccentricity
+    meaning: a number that says how stretched an ellipse is, from 0 (a circle) up to almost 1.
+  - term: Orbit
+    meaning: the path of one object around another in space.
+  - term: Perihelion and aphelion
+    meaning: the points of an orbit nearest to the Sun and farthest from it.
+pictures:
+  - file: companion-orbit.tex
+    alt: An ellipse with the Sun at one focus, an empty second focus, and a planet close to
+      the Sun at one end and far from it at the other.
+    caption: An orbit with e = 0.6, like your most stretched drawing. Real planet orbits are
+      much rounder.
+  - file: companion-portrait.jpg
+    alt: A painting of Johannes Kepler, a man with a dark beard and a wide white ruffled
+      collar.
+    caption: Johannes Kepler (1571-1630). This picture was painted in 1910, long after he died.
+    credit: August Köhler, 1910, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:JKepler.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Johannes_Kepler
+  - https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion
+  - https://en.wikipedia.org/wiki/Halley's_Comet

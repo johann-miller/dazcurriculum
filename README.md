@@ -34,14 +34,15 @@ the `dummy` line and fill in the fields below.
 |---|---|
 | `id` | A short code, printed on the sheet: E, M or H (elementary, middle, high school) and the next unused number, such as `E51`. It never changes, even if the title or level does, and is not reused |
 | `title`, `objective` | |
+| `context` | Optional. Two or three sentences at the top of the sheet: why this matters, or where it fits |
 | `bands` | Any of `elementary`, `middle`, `high` |
 | `minutes` | How long it takes: at most 30 |
 | `steps` | One `- ` line each |
 | `materials` | Optional. What's in one kit (below) |
 | `results` | Optional. A table to fill in (below) |
-| `bonus`, `questions`, `notes` | Optional. `notes` are for instructors |
+| `bonus`, `questions`, `notes` | Optional. `notes` are for instructors, and are printed on the sheet and in the companion |
 | `prepare` | Optional. Work to do before the session. Only on the website; the sheet says it is there |
-| `answers` | Optional. Answers and expected results. Only on the website, never on the sheet |
+| `answers` | Optional. Answers and expected results. Only on the website, never on the sheet. The companion may explain them |
 | `allergens` | Any of `milk`, `soy`, `wheat`, if a material contains it. Printed on the sheet |
 | `figure` | Optional. Describes the picture for people who can't see it |
 
@@ -81,7 +82,27 @@ related. Add `figure.tex` (one TikZ picture), `figure.pdf` (vector, already the 
 to print, at most 2.5 in wide), `figure.png` or `figure.jpg` to the folder. Use
 black lines on white, with no background or large dark areas, to save toner. Only
 use pictures we have the right to publish, and list where they are from in
-[`pictures.md`](pictures.md).
+[`pictures.md`](pictures.md). (A companion's pictures are listed in its own file.)
+
+**Companion document.** Background reading for students and instructors, in
+`companion.yaml` beside `activity.yaml`. It becomes its own PDF, of at most two
+pages, and part of the activity's web page. Use plain language, at the level of the
+activity. Every field is a list, and all are required:
+
+| Field | |
+|---|---|
+| `background` | Paragraphs: what is going on, and the science behind it. It may give answers |
+| `connections` | Where this shows up in real life |
+| `history` | Paragraphs. Check every date and claim against a source |
+| `vocabulary` | `term` and `meaning` |
+| `pictures` | At least one: `file`, `alt` (for people who can't see it) and `caption` |
+| `sources` | Links to where the facts were checked |
+
+A picture's file is named `companion-` and what it shows: `.tex` for a TikZ drawing,
+or `.jpg` or `.png`. One that came from somewhere else also needs `credit`, `license`
+and `source` (its web page). Wikimedia Commons is a good place to look, but **not
+everything on Wikipedia is free to use**: check the license on the picture's own page.
+Only public domain, CC0, CC BY and CC BY-SA are accepted.
 
 **Topic icon.** The icon before the title comes from the topic's folder. The icons
 are in `template/stemactivity.sty`; a new topic prints none until one is added there.

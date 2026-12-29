@@ -3,6 +3,9 @@ title: Kepler Ellipses
 bands: [high]
 minutes: 30
 
+context: Every planet, moon and satellite follows an orbit shaped like an ellipse, a
+  stretched circle. Two pins and a loop of string draw exactly that shape. Here, one pin
+  stands for the Sun.
 objective: Draw orbits and find how eccentricity describes their shape.
 
 materials:

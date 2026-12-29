@@ -56,6 +56,14 @@
  \vspace{4pt}\hrule height 0.8pt\vspace{12pt}%
  \noindent{\small Name\enspace\hrulefill\quad Date\enspace\rule{1.4in}{0.4pt}}\par}
 
+% The same for the companion, which says so and has no place for a name.
+% \companionheader{ID}{Title}{Subject and topic}{Levels}{topic}
+\newcommand{\companionheader}[5]{\setlength{\columnsep}{0.3in}\twocolumn[%
+ {\noindent\raggedright\Large\bfseries\topicicon{#5}#2\par}%
+ \vspace{3pt}%
+ {\noindent\small Companion document \textperiodcentered\ #3 \textperiodcentered\ #4 \textperiodcentered\ #1\par}%
+ \vspace{4pt}\hrule height 0.8pt\vspace{12pt}]}
+
 % ---------- sections ----------
 \newcommand{\worksection}[1]{\vspace{8pt}\noindent{\bfseries #1}\par\vspace{2pt}}
 
@@ -66,6 +74,7 @@
 \newlist{qlist}{enumerate}{1}
 \setlist[qlist]{label=\textbf{Q\arabic*.},leftmargin=2.2em,itemsep=2pt,topsep=0pt,parsep=0pt}
 
+\newcommand{\activitycontext}[1]{\vspace{8pt}\noindent\textit{#1}\par}
 \newenvironment{objective}{\worksection{Objective}}{}
 \setlength{\multicolsep}{0pt}
 \newenvironment{materials}{\worksection{Materials}\begin{multicols}{3}\raggedright\interlinepenalty=10000 }{\end{multicols}}
@@ -78,6 +87,26 @@
  \tabularx{\textwidth}{|p{0.28\textwidth}|*{#1}{>{\centering\arraybackslash}X|}}\hline}{\endtabularx\par}
 \newenvironment{questions}{\worksection{Questions}}{}
 \newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{9pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
+
+% ---------- the companion ----------
+% Two columns. The pictures are always at the top of the right one: they are a float,
+% and floats may not go at the top of the left one.
+\newenvironment{companionbody}{\raggedright\small\setlength{\parskip}{4pt}\suppressfloats[t]%
+ \clubpenalty=10000 \widowpenalty=10000 }{}
+% The vocabulary starts under the pictures, unless the text before it already reached that column.
+\newcommand{\vocabularycolumn}{\par\if@firstcolumn\newpage\fi}
+\newenvironment{companionpictures}{\begin{figure}[t]}{\end{figure}}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\setlength{\textfloatsep}{6pt}
+\newcommand{\companionsection}[1]{\par\vspace{5pt}\noindent{\normalsize\bfseries #1}\par\nopagebreak}
+\newcommand{\companionpicture}[3]{\par\noindent\begin{minipage}{\linewidth}\centering #1\par\vspace{3pt}%
+ \raggedright\footnotesize\textit{#2}#3\par\end{minipage}\par\vspace{6pt}}
+\newcommand{\companioncredit}[1]{ {\scriptsize #1}}
+\newlist{companionlist}{itemize}{1}
+\setlist[companionlist]{label=\textbullet,leftmargin=1.1em,itemsep=3pt,topsep=0pt,parsep=0pt}
+\newlist{vocabulary}{description}{1}
+\setlist[vocabulary]{leftmargin=1.1em,itemsep=2pt,topsep=0pt,parsep=0pt,font=\bfseries}
 
 \newenvironment{teachernotes}{\par\vspace{10pt}\vfill\raggedright\small\textbf{Instructor notes:} \ignorespaces}{\par}
 % Printed when an activity has a "prepare" section, which is only on the website.

@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you lift the marble up high, you store energy in it. As it falls, it goes faster
+    and faster. When it hits, all that energy has to go somewhere. It pushes the sand out
+    of the way and throws some of it into the air. That leaves a hole with a raised edge,
+    called a rim.
+  - A higher drop gives the marble more time to speed up. It hits harder, so it moves more
+    sand and makes a wider crater.
+  - Real space rocks hit much faster than your marble. They move so fast that the rock
+    usually breaks apart or turns to gas. That is why there is almost never a big rock
+    sitting in the middle of a real crater.
+connections:
+  - Earth gets hit too, but wind, rain and plants slowly wear craters away. The Moon has
+    no wind or rain, so its craters last for billions of years.
+  - You can see some of the Moon's big craters with ordinary binoculars.
+  - Scientists count craters to work out how old a place is. More craters means the ground
+    has been there longer.
+history:
+  - Meteor Crater in Arizona was made about 50,000 years ago. It is more than 1 kilometer
+    wide. In 1891 a scientist studied it and decided that a volcano had made it.
+  - Daniel Barringer thought a giant space rock had made it. He spent 27 years digging for
+    the rock and never found it. He was right about the crater, though! Most of the rock
+    had turned to gas when it hit.
+vocabulary:
+  - term: Crater
+    meaning: a bowl-shaped hole made when something hits the ground.
+  - term: Rim
+    meaning: the raised edge around a crater.
+  - term: Impact
+    meaning: the moment when one thing hits another.
+  - term: Meteorite
+    meaning: a rock from space that lands on the ground.
+  - term: Energy
+    meaning: what makes things move or change.
+pictures:
+  - file: companion-parts.tex
+    alt: A crater from the side. The hole is in the middle, a raised rim is on each side, and
+      thrown-out sand lies beyond the rim.
+    caption: A crater from the side. Can you find these parts in your sand?
+  - file: companion-meteor-crater.jpg
+    alt: Meteor Crater seen from above, a round hole in flat desert.
+    caption: Meteor Crater in Arizona, seen from above.
+    credit: U.S. Geological Survey National Map, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Meteor_Crater
+  - https://en.wikipedia.org/wiki/Impact_crater

@@ -70,6 +70,7 @@ export function document(a, subjectName) {
 				: `\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics[width=\\linewidth,height=3in,keepaspectratio]{${a.picture}}}`;
 	const parts = [
 		`\\activityheader{${a.id}}{${escape(a.title)}}{${escape(subjectName)} \\textperiodcentered\\ ${escape(topicName(a.topic))}}{${bands}}{${a.minutes}}{${a.topic}}`,
+		a.context && `\\activitycontext{${escape(a.context)}}`,
 		environment('objective', escape(a.objective)),
 		a.materials.length &&
 			environment('materials', environment('matlist', items(a.materials.map((m) => escape(m.label))))),
@@ -105,12 +106,51 @@ ${parts.filter(Boolean).join('\n')}
 `;
 }
 
+/** The background reading: one or two pages. The instructor's notes are the ones in activity.yaml. */
+export function companion(a, subjectName) {
+	const c = a.companion;
+	const bands = a.bands.map((b) => (b === 'middle' ? 'Middle school' : BANDS[b])).join('/');
+	const paragraphs = (list) => list.map((t) => `${escape(t)}\\par`).join('\n');
+	const section = (name, body) => `\\companionsection{${name}}\n${body}\n`;
+	const picture = (p) => {
+		const image = p.file.endsWith('.tex')
+			? `\\input{${p.file}}`
+			: `\\includegraphics[width=\\linewidth,height=2.2in,keepaspectratio]{${p.file}}`;
+		const credit = p.file.endsWith('.tex') ? '' : `\\companioncredit{${escape(p.credit)}. ${escape(p.license)}.}`;
+		return `\\companionpicture{${image}}{${escape(p.caption)}}{${credit}}`;
+	};
+	const notes = [a.prepare && `\\preparenote{${a.slug}}`, a.notes && escape(a.notes)].filter(Boolean).join('\n');
+	return `\\documentclass[11pt]{article}
+\\usepackage{stemactivity}
+\\begin{document}
+\\companionheader{${a.id}}{${escape(a.title)}}{${escape(subjectName)} \\textperiodcentered\\ ${escape(topicName(a.topic))}}{${bands}}{${a.topic}}
+${environment(
+	'companionbody',
+	[
+		environment('companionpictures', c.pictures.map(picture).join('\n')),
+		section('Background', paragraphs(c.background)),
+		section('In real life', environment('companionlist', items(c.connections.map(escape)))),
+		section('History', paragraphs(c.history)),
+		'\\vocabularycolumn',
+		section(
+			'Vocabulary',
+			environment('vocabulary', c.vocabulary.map((v) => `\\item[${escape(v.term)}] ${escape(v.meaning)}`).join('\n'))
+		),
+		notes && section("Instructor's notes", `${notes}\\par`)
+	]
+		.filter(Boolean)
+		.join('\n')
+)}
+\\end{document}
+`;
+}
+
 /** The picture alone, to turn into an SVG for the website. */
-export const FIGURE = `\\documentclass[11pt,border=2pt]{standalone}
+export const figureDocument = (file) => `\\documentclass[11pt,border=2pt]{standalone}
 \\usepackage[T1]{fontenc}
 \\usepackage{amssymb,tikz}
 \\usetikzlibrary{arrows.meta,calc}
 \\begin{document}
-\\input{figure.tex}
+\\input{${file}}
 \\end{document}
 `;

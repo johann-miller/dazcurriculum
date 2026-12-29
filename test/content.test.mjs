@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { label, load } from '../scripts/content.mjs';
-import { document, escape, unsupported } from '../scripts/latex.mjs';
+import { companion, document, escape, unsupported } from '../scripts/latex.mjs';
 
 const root = join(import.meta.dirname, '..');
 const fixture = join(import.meta.dirname, 'fixture');
@@ -96,6 +96,45 @@ test('every activity has a picture, and every topic an icon', () => {
 	assert.deepEqual(activities.filter((a) => !a.dummy && !a.picture).map((a) => a.slug), []);
 	const template = readFileSync(join(root, 'template/stemactivity.sty'), 'utf8');
 	for (const topic of subjects.steam.topics) assert.ok(template.includes(`\\topicdraw{${topic}}`), topic);
+});
+
+const COMPANION = `background: [The wings push on the air.]
+connections: [Maple seeds spin as they fall.]
+history: [Someone tested this.]
+vocabulary: [{ term: Drag, meaning: the push of air against motion. }]
+pictures: [{ file: companion-seed.jpg, alt: A seed, caption: A seed., credit: Someone, license: CC BY-SA 4.0, source: "https://x.test/a" }]
+sources: ["https://x.test"]
+`;
+const withCompanion = (from = '', to = '', change = () => {}) => (dir) => {
+	assert.ok(COMPANION.includes(from));
+	writeFileSync(join(dir, HELICOPTER, 'companion.yaml'), COMPANION.replace(from, to));
+	writeFileSync(join(dir, HELICOPTER, 'companion-seed.jpg'), '');
+	change(dir);
+};
+
+test('companions', () => {
+	const after = (from, to) => errorsAfter(withCompanion(from, to));
+	assert.equal(after('', ''), '');
+	assert.match(after('history: [Someone tested this.]\n', ''), /"history" is missing/);
+	assert.match(after('history:', 'histroy:'), /"histroy" isn't a known field/);
+	assert.match(after('[Someone tested this.]', 'Someone tested this.'), /history must be a list/);
+	assert.match(after('meaning: the', 'means: the'), /"means" isn't a known field/);
+	assert.match(after('CC BY-SA 4.0', 'Fair use'), /license must be/);
+	assert.match(after('credit: Someone, ', ''), /credit must be text/);
+	assert.match(after('source: "https://x.test/a"', 'source: a book'), /source must be a link/);
+	assert.match(after('companion-seed.jpg', 'seed.jpg'), /file must look like/);
+	const extra = (dir) => writeFileSync(join(dir, HELICOPTER, 'companion-other.png'), '');
+	assert.match(errorsAfter(withCompanion('', '', extra)), /companion-other.png isn't listed/);
+});
+
+test('a companion has every section, the credit, and the notes of its activity', () => {
+	const a = load(root).activities.find((x) => x.slug === 'kepler-ellipses');
+	const pdf = companion(a, 'STEAM');
+	for (const name of ['Background', 'In real life', 'History', 'Vocabulary', "Instructor's notes"])
+		assert.ok(pdf.includes(`\\companionsection{${name}}`), name);
+	assert.ok(pdf.includes(escape(a.notes)));
+	assert.match(pdf, /\\companioncredit\{.*Public domain/);
+	assert.ok(document(a, 'STEAM').includes(escape(a.context)));
 });
 
 test('labels', () => {
