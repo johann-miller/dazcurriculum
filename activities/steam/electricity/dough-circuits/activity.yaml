@@ -3,7 +3,7 @@ title: Dough Circuits
 bands: [elementary]
 minutes: 30
 
-objective: Build a circuit from modeling dough and light an LED.
+objective: Light a small light with dough and a battery.
 
 materials:
   - { item: dough-salt, qty: 60 }
@@ -15,31 +15,32 @@ materials:
 
 steps:
   - Make two balls of dough. Keep them apart.
-  - Push one battery wire into each ball.
-  - Push the long leg of the LED into the ball with the red wire. Push the short leg into the other ball.
-  - Push the balls together. What happens?
-  - Pull them apart. Put a wall of clay between them and push together. Add the second LED.
+  - An adult pushes one battery wire into each ball.
+  - Push the long leg of the light (LED) into the ball with the red wire and the short leg into the other ball. It lights.
+  - Push the balls together. What happened?
+  - Pull the balls apart, put a wall of clay between them and push together again.
+bonus: Add the second LED beside the first, with the long leg on the same side.
 
 figure: Two balls of dough with a gap between them. The red battery wire and the long leg of the LED go into one ball, and the black wire and the short leg go into the other.
 
 results:
-  label: LED
+  label: Light
   columns: ["On or off?"]
   rows: [Dough apart, Dough touching, Clay between]
 
 questions:
-  - Why did the light go out when the dough touched?
+  - What happened to the light when the dough touched?
   - Which one lets electricity through, dough or clay?
-  - What happens if you turn the LED around?
+  - What happens if you turn the light around?
 
 notes: >-
-  Never touch the LED legs to the battery wires; the LED burns out and can crack.
+  Only an adult handles the battery wires. Never touch the LED legs to them; the LED burns out and can crack.
   Nothing is eaten. Wipe the wires afterward, since salt corrodes them.
 prepare: >-
   Test the dough with one LED. It must contain salt to carry electricity, and most brands contain wheat, so read the label.
   The clay must be oil-based modeling clay, which does not carry electricity.
 answers: >-
   On, off, on.
-  Question 1: electricity took the easier path through the dough and went around the LED. This is a short circuit.
+  Question 1: it went out. Electricity took the easier path through the dough and skipped the light.
   Question 2: the dough, because it contains salt and water.
   Question 3: it does not light. Electricity passes through an LED in only one direction.

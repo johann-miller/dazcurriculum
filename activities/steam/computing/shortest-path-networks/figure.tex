@@ -1,0 +1,4 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \coordinate (A) at (0,2.5); \coordinate (B) at (2.4,4.4); \coordinate (C) at (2.6,0.6); \coordinate (D) at (5.4,4.5); \coordinate (E) at (5.6,0.4); \coordinate (F) at (8,2.5);
+ \draw (A)--(B) (A)--(C) (B)--(C) (B)--(D) (C)--(E) (D)--(E) (D)--(F) (E)--(F); \foreach \p in {A,B,C,D,E,F} {\draw[fill=white] (\p) circle (0.42); \node at (\p) {\p};}
+\end{tikzpicture}

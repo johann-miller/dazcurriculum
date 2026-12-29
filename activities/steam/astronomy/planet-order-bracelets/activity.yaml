@@ -7,24 +7,27 @@ objective: Learn the order of the planets by making a bracelet.
 
 materials:
   - { item: elastic-cord, qty: 25 }
-  - { item: scissors, qty: 1 }
+  - { item: scissors, qty: 1, shared: true }
   - { item: pony-beads-set-of-9-planet-colors, qty: 1 }
 
 steps:
-  - "Lay the beads in order: Sun yellow, Mercury gray, Venus white, Earth blue, Mars red."
-  - Then Jupiter orange, Saturn tan, Uranus light blue, Neptune dark blue.
-  - String the beads in that order.
-  - Tie a knot.
-  - Hide the bracelet and say the planets to a partner.
+  - "Lay the first beads in a row: Sun yellow, Mercury gray, Venus white, Earth blue, Mars red."
+  - "Add the rest: Jupiter orange, Saturn tan, Uranus light blue, Neptune dark blue."
+  - Check your row. String the beads in that order.
+  - Ask an adult to tie the knot.
+  - Touch each bead and say its name. Then hide the bracelet and try from memory.
+
+figure: "The Sun and the eight planets in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
 
 questions:
   - Which planet is closest to the Sun?
   - Which planets are next to Earth?
-  - Make a sentence to help you remember the order.
+  - What silly sentence could help you remember the order?
 
-notes: Beads and bracelets are a choking hazard for younger siblings.
+notes: Beads are a choking hazard for young children and younger siblings. Write the list of planets and colors on the board, and call out the beads one at a time.
 prepare: >-
-  Sort the beads into sets of 9: yellow, gray, white, blue, red, orange, tan, light blue and dark blue. Cut the cord.
+  Sort the beads into sets of 9: yellow, gray, white, blue, red, orange, tan, light blue and dark blue. Cut the cord. Tie a loose knot at one end so that the beads do not slide off.
 answers: >-
   Question 1: Mercury.
   Question 2: Venus and Mars.
+  Question 3: the first letters are M, V, E, M, J, S, U, N.

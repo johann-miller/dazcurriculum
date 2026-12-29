@@ -3,7 +3,7 @@ title: Moon Phases With a Lamp
 bands: [elementary]
 minutes: 30
 
-objective: Show why the Moon seems to change shape.
+objective: See why the Moon seems to change shape.
 
 materials:
   - { item: foam-ball-5-cm, qty: 1 }
@@ -11,15 +11,17 @@ materials:
   - { item: lamp-led, qty: 1, shared: true }
 
 steps:
-  - Push the pencil into the ball. The ball is the Moon and your head is Earth.
-  - Face the lamp, which is the Sun. Hold the Moon out in front of you, a little above your head.
-  - Turn slowly to your left. Watch the bright part of the Moon.
-  - Stop at each quarter turn and write which part is bright.
-  - Find the new Moon and the full Moon.
+  - The ball is the Moon, the lamp is the Sun and your head is Earth.
+  - Face the lamp. Hold the Moon out in front of you, a little above your head.
+  - Turn slowly to the left. Watch the bright part of the Moon.
+  - Stop at each quarter turn. How much of the Moon looks bright?
+  - Find the new Moon (all dark) and the full Moon (all bright).
+
+figure: A child faces a lamp and holds a ball on a pencil out in front, a little above the head.
 
 results:
   label: Moon
-  columns: [Which part is bright?]
+  columns: ["None, half or all bright?"]
   rows: [Facing the lamp, Quarter turn, Back to the lamp, Three-quarter turn]
 
 questions:
@@ -27,7 +29,10 @@ questions:
   - When was it all bright?
   - Does the Moon make its own light?
 
-notes: Requires a dark room. Children must not touch or stare at the bulb.
+notes: Requires a dark room. Children must not touch or stare at the bulb. Space children an arm's length apart. Do one full turn yourself first, and call out each stop.
+prepare: Push a pencil into each ball as a handle.
 answers: >-
-  None (new Moon), right half, all (full Moon), left half.
+  None (new Moon), half, all (full Moon), half.
+  Question 1: when it was between us and the lamp.
+  Question 2: when our backs were to the lamp.
   Question 3: no. It reflects light from the Sun.

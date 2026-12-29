@@ -30,6 +30,9 @@ questions:
   - Why is it hard to un-mix a color, or to find the secret number?
 
 notes: "Keep the volumes equal. To find a remainder, divide by 23, subtract the whole number, and multiply what is left by 23."
+
+figure: Two cups, each with the same public yellow. One partner adds secret red and the other adds secret blue. They exchange cups.
+
 answers: >-
   Example: secrets 3 and 6 send 10 and 8, and both reach 6.
   Question 1: both mixtures have the same ingredients, in a different order.

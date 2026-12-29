@@ -3,7 +3,7 @@ title: Pinwheel Wind Meters
 bands: [elementary]
 minutes: 30
 
-objective: Build a pinwheel and use it to compare wind.
+objective: Make a pinwheel and use it to find windy places.
 
 materials:
   - { item: cardstock, qty: 1 }
@@ -11,20 +11,20 @@ materials:
   - { item: pencil, qty: 1 }
   - { item: marker, qty: 1 }
   - { item: scissors, qty: 1 }
-  - { item: timer, qty: 1 }
 
 steps:
-  - Fold the square corner to corner both ways. Cut on the 4 solid lines, halfway to the middle.
-  - Bend the 4 dotted corners to the middle. Push the pin through all of them.
-  - Push the pin into the eraser. Color one blade.
-  - Go outside. Count the colored blade for 10 seconds.
+  - Color one corner of the square. Cut on the 4 solid lines. Stop before the middle.
+  - Bend the 4 dotted corners to the middle. Do not crease them.
+  - Ask an adult to push the pin through all 4 corners and the middle, then into the side of the pencil's eraser.
+  - Go outside. Hold up the pinwheel. Is it still, slow or fast?
   - Try 3 different places.
+bonus: Count how many times the colored blade goes around while a partner counts to 10.
 
 figure: A square with a solid cut line from each corner halfway to the middle, and a dot in the left side of each corner to bend to the middle.
 
 results:
-  label: Turns in 10 seconds
-  columns: [Turns]
+  label: Pinwheel
+  columns: ["Still, slow or fast?"]
   rows: [Place 1, Place 2, Place 3]
 
 questions:
@@ -33,7 +33,9 @@ questions:
   - Who needs to know how hard the wind blows?
 
 notes: >-
-  Leave slight slack at the pin so that it turns. Use a fan indoors. Staff insert pins for grades 1 and 2.
+  Only an adult handles the pin. Leave slight slack so that the pinwheel turns, and check that the point does not stick out. Use a fan indoors.
+prepare: >-
+  Cut each card into a square, 20 cm wide. Draw the 4 cut lines and the 4 dots from the picture. Make one to show.
 answers: >-
   Question 1: usually an open place.
   Question 2: buildings, trees and fences.

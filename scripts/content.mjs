@@ -197,7 +197,7 @@ export function load(root) {
 				];
 			});
 
-			const pictures = ['figure.tex', 'figure.png', 'figure.jpg'].filter((f) =>
+			const pictures = ['figure.tex', 'figure.pdf', 'figure.png', 'figure.jpg'].filter((f) =>
 				existsSync(join(dir, f))
 			);
 			if (pictures.length > 1) bad(`keep only one of ${pictures.join(', ')}`);

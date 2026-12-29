@@ -7,12 +7,13 @@ import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { imageSize } from 'image-size';
 import { BANDS, load } from './content.mjs';
-import { document, FIGURE } from './latex.mjs';
+import { document, FIGURE, topicName } from './latex.mjs';
 
 const run = promisify(execFile);
 const root = join(import.meta.dirname, '..');
 const dist = join(root, 'dist');
-const WIDTH = 270; // of a picture on the website
+const WIDTH = 270; // of a picture on the website, at most
+const HEIGHT = 300;
 
 const { subjects, materials, activities, schedule, unscheduled, errors } = load(root);
 if (errors.length) {
@@ -24,9 +25,6 @@ console.log(`✓ ${activities.length} activities checked (${dummies} dummy)`);
 if (unscheduled.length)
 	console.log(`  ${unscheduled.length} not on the schedule: ${unscheduled.join(', ')}`);
 if (process.argv.includes('--check')) process.exit();
-
-/** "earth-science" is Earth science. */
-const topicName = (id) => (id[0].toUpperCase() + id.slice(1)).replaceAll('-', ' ');
 
 /** What went wrong, without the pages of log around it. */
 function reason(log) {
@@ -76,13 +74,17 @@ async function build(a) {
 			if (file === 'figure.tex') {
 				writeFileSync(join(dir, 'figure-.tex'), FIGURE);
 				await latex(dir, 'figure-');
+				file = 'figure-.pdf';
+			}
+			if (file.endsWith('.pdf')) {
+				await run('pdftocairo', ['-svg', file, 'figure.svg'], { cwd: dir });
 				file = 'figure.svg';
-				await run('pdftocairo', ['-svg', 'figure-.pdf', file], { cwd: dir });
 			}
 			const { width, height } = imageSize(readFileSync(join(dir, file)));
 			const src = `${a.slug}${file.slice(file.lastIndexOf('.'))}`;
 			copyFileSync(join(dir, file), join(dist, src));
-			figure = { src, alt: a.figure, width: WIDTH, height: Math.round((WIDTH * height) / width) };
+			const scale = Math.min(WIDTH / width, HEIGHT / height);
+			figure = { src, alt: a.figure, width: Math.round(width * scale), height: Math.round(height * scale) };
 		}
 		return {
 			...about,

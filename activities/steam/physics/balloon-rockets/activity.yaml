@@ -7,17 +7,20 @@ objective: Find out how the amount of air changes how far a rocket goes.
 
 materials:
   - { item: balloon, qty: 2 }
+  - { item: balloon-pump, qty: 1, shared: true }
   - { item: straw, qty: 1 }
   - { item: string, qty: 400 }
   - { item: masking-tape, qty: 20 }
   - { item: tape-measure, qty: 1 }
 
 steps:
-  - Thread the string through the straw. Tie the string tight between two chairs.
-  - Blow up the balloon a little. Hold it closed. Do not tie it.
-  - Tape it to the straw and let go.
+  - Pump a little air into the balloon. Hold it closed. Do not tie it.
+  - Tape the balloon to the straw at one end of the string. A partner can help.
+  - Count down from 5 and let go.
   - Measure how far it went.
-  - Try again with a medium and a big balloon.
+  - Do the same with a medium and a big balloon.
+
+figure: A balloon taped under a straw on a string between two chairs. Air goes out the back and the balloon moves forward.
 
 results:
   label: Distance (cm)
@@ -29,7 +32,9 @@ questions:
   - Which way did the air go? Which way did the balloon go?
   - How is this like a real rocket?
 
-notes: Each child blows up only their own balloon. Keep the string below face height.
+notes: >-
+  Help hold and tape the balloon. Keep the string below face height. Use the pump; many young children cannot blow up a balloon. Empty or broken balloons are a choking hazard for children under 8; collect every piece.
+prepare: Thread each string through a straw and tie it tight between two chairs.
 answers: >-
   Question 1: usually the big one.
   Question 2: the air went back and the balloon went forward.

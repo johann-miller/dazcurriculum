@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (3,0.8) .. controls (0.2,2) and (0.8,5) .. (3,6.6) .. controls (5.2,5) and (5.8,2) .. (3,0.8); \draw[line width=1pt] (3,-0.4)--(3,6.2);
+ \foreach \y in {1.6,2.5,3.4,4.3} {\draw (3,\y) .. controls (3.7,\y+0.2) .. (4.4-0.1*\y+0.25,\y+0.9); \draw (3,\y) .. controls (2.3,\y+0.2) .. (1.6+0.1*\y-0.25,\y+0.9);}
+ \draw[line width=0.3pt] (3.1,-0.1)--(5.4,-0.1) (4.0,2.0)--(5.4,1.4) (4.4,5)--(5.4,5.3); \node[anchor=west] at (5.4,-0.1) {stem}; \node[anchor=west] at (5.4,1.4) {vein}; \node[anchor=west] at (5.4,5.3) {edge};
+\end{tikzpicture}

@@ -1,0 +1,4 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \foreach \y/\t in {0/washer,0.7/damp disc,1.4/penny,2.4/washer,3.1/damp disc,3.8/penny} {\draw[fill=white] (0,\y) -- (0,\y+0.45) arc (180:0:1.8 and 0.4) -- (3.6,\y) arc (0:-180:1.8 and 0.4); \draw (0,\y+0.45) arc (-180:0:1.8 and 0.4); \draw[line width=0.3pt] (3.7,\y+0.2)--(4.3,\y+0.2); \node[anchor=west] at (4.3,\y+0.2) {\t};}
+ \draw (6.6,-0.1)--(6.8,-0.1)--(6.8,2)--(6.6,2) (6.6,2.3)--(6.8,2.3)--(6.8,4.4)--(6.6,4.4); \node[anchor=west] at (6.8,0.95) {cell 1}; \node[anchor=west] at (6.8,3.35) {cell 2};
+\end{tikzpicture}

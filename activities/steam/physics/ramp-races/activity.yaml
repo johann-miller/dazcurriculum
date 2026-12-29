@@ -14,22 +14,24 @@ materials:
 
 steps:
   - Put one end of the cardboard on 1 book to make a ramp. Tape the low end to the floor.
-  - Hold the car at the top and let it go. Do not push it.
-  - Measure how far it rolls past the end of the ramp.
-  - Do it 2 more times.
-  - Try again with 2 books, then with 3 books.
+  - Hold the car at the top and let it go. Do not push.
+  - Measure how far it rolls past the end of the ramp. Do it again.
+  - Guess what will happen with a higher ramp.
+  - Try with 2 books, then with 3 books.
+
+figure: A toy car at the top of a cardboard ramp that rests on books. An arrow shows the distance it rolls past the ramp.
 
 results:
   label: Distance (cm)
-  columns: [Roll 1, Roll 2, Roll 3]
+  columns: [Roll 1, Roll 2]
   rows: [1 book, 2 books, 3 books]
 
 questions:
   - Which ramp sent the car farthest?
-  - Why is it fair to let go and not push?
+  - Why do we let go and not push?
   - What might happen on carpet?
 
-notes: Use books of similar thickness and a smooth floor with 3 m of space.
+notes: Use books of similar thickness and a smooth floor with 3 m of space. Children who cannot read a tape measure can mark each stop with tape and compare.
 answers: >-
   Question 1: usually the highest ramp, because the car starts higher and is moving faster at the bottom.
   Question 2: a push would be different each time, so the height would not be the only change.

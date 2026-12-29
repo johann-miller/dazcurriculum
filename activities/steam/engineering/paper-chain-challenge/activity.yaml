@@ -9,14 +9,16 @@ materials:
   - { item: construction-paper, qty: 2 }
   - { item: scissors, qty: 1 }
   - { item: masking-tape, qty: 60 }
-  - { item: ruler, qty: 1 }
+  - { item: tape-measure, qty: 1 }
 
 steps:
-  - "Plan first: will you cut wide or thin strips?"
-  - Cut the sheet into strips.
-  - Tape the strips into linked loops.
-  - Stop after 10 minutes and measure the chain.
+  - Tape a strip of paper into a loop. Link a second loop through it.
+  - Make a plan. Will you cut wide or thin strips?
+  - Cut one sheet into strips and make a chain. Stop after 10 minutes.
+  - Lay the chain on the floor. Count the loops and measure it.
   - Try a new plan with the second sheet.
+
+figure: Two chain links joined together.
 
 results:
   label: Chain
@@ -28,6 +30,7 @@ questions:
   - What slowed you down?
   - What would you do with one more minute?
 
-notes: The second attempt may be done by a pair working together.
+notes: Show how to link the first two loops. The second attempt may be done by a pair working together. Tear short pieces of tape and stick them to the edge of the table.
 answers: >-
   Question 1: thin strips make more loops, so the chain is longer, but they take more time and tear more easily.
+  Question 2: usually cutting, or handling the tape.

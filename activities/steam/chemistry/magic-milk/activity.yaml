@@ -3,7 +3,7 @@ title: Magic Milk
 bands: [elementary]
 minutes: 30
 
-objective: See how soap pushes on the fat in milk.
+objective: See how soap makes colors race across milk.
 
 materials:
   - { item: whole-milk, qty: 120 }
@@ -14,11 +14,13 @@ materials:
 allergens: [milk]
 
 steps:
-  - Pour milk to cover the bottom of the plate.
-  - Put one drop of each color near the middle.
-  - Touch the milk with a dry swab. Watch.
-  - Dip a new swab in soap and touch the middle.
-  - Try the second plate with water in place of milk.
+  - Pour milk to cover the bottom of the first plate, and water to cover the second.
+  - Put one drop of each color near the middle of both plates.
+  - Touch the milk with a dry swab. Watch the colors.
+  - Dip a new swab in soap. Touch the middle of the milk.
+  - Do the same with the plate of water. What is different?
+
+figure: A carton of milk.
 
 results:
   label: What moved?
@@ -31,7 +33,7 @@ questions:
   - Why do we use soap on greasy dishes?
 
 notes: >-
-  Nothing is tasted. Children with a milk allergy use the water plate. Pour the milk down the sink with water. Whole milk works best.
+  Nothing is tasted. Children with a milk allergy use only the water plate. Pour the milk down the sink with water. Whole milk works best.
 answers: >-
   Question 1: it pushed the colors away and made them swirl.
   Question 2: no; the colors in water spread without the swirling.

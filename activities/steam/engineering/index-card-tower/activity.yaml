@@ -3,19 +3,22 @@ title: Index Card Tower
 bands: [elementary]
 minutes: 30
 
-objective: Build the tallest tower that stands for 10 seconds and find which shapes hold best.
+objective: Build a tall tower and find which folded shapes hold best.
 
 materials:
   - { item: index-card, qty: 30 }
+  - { item: masking-tape, qty: 30 }
   - { item: ruler, qty: 1 }
-  - { item: timer, qty: 1 }
 
 steps:
-  - "Fold a few cards in different ways: a triangle, a square and a tube."
-  - Press gently on each shape. Note which one holds best.
-  - Build a tower with your cards. Use no tape.
-  - Measure the height when it stands for 10 seconds.
+  - Fold one card into a triangle, one into a square and one into a tube.
+  - Press gently on each shape. Which one holds best?
+  - Build a tower with the cards and a little tape.
+  - Count to 10. If the tower still stands, measure its height.
   - Change one thing and build again.
+bonus: Build a tower with no tape.
+
+figure: "A card tower: three folded cards stand in a row like tents, with two on top and one at the peak."
 
 results:
   label: Tower
@@ -27,8 +30,7 @@ questions:
   - What made a tower fall?
   - What did you change to make it taller?
 
-notes: >-
-  Tape may be allowed for grades 1 and 2: 30 cm per kit.
+notes: Show how to fold each shape. Tear the tape into short pieces and hand them out. Praise a tower that falls; finding out why is the point.
 answers: >-
   Question 1: usually the tube or the triangle, because no part can fold flat.
   Question 2: weak joints, a narrow base or leaning.

@@ -3,26 +3,27 @@ title: Cardboard Marble Run
 bands: [elementary]
 minutes: 30
 
-objective: Build a track that keeps a marble rolling as long as possible.
+objective: Build a track that makes a marble take as long as possible to reach the bottom.
 
 materials:
   - { item: cardboard-large, qty: 1, reusable: false }
   - { item: paper-tube, qty: 4 }
   - { item: masking-tape, qty: 100 }
   - { item: marble, qty: 1 }
-  - { item: scissors, qty: 1 }
-  - { item: timer, qty: 1 }
+  - { item: scissors, qty: 1, shared: true }
 
 steps:
   - Lean the cardboard against a wall or chair.
-  - Cut the tubes in half the long way to make tracks.
-  - Tape the tracks in a zigzag down the cardboard.
-  - Drop the marble at the top and time it.
-  - Move the tracks to make the trip slower.
+  - Tape the half tubes in a zigzag down the cardboard. A partner can hold them in place.
+  - Let the marble go at the top. Count aloud until it reaches the bottom.
+  - Fix any place where the marble falls off.
+  - Move the tracks to make the trip slower. Count again.
+
+figure: Cardboard leans up with half tubes taped in a zigzag. A marble rolls down them.
 
 results:
   label: Marble run
-  columns: [Time (seconds)]
+  columns: [How high did we count?]
   rows: [Run 1, Run 2, Run 3]
 
 questions:
@@ -30,8 +31,9 @@ questions:
   - What happened when a track was too steep?
   - Where did the marble fall off, and how did you fix it?
 
-notes: Marbles are a choking hazard for children under 3. Count them back in.
-prepare: Collect paper tubes in advance, or use strips of folded card.
+notes: Count at a steady speed, such as "one Mississippi, two Mississippi". Marbles are a choking hazard for young children. Count them back in.
+prepare: >-
+  Collect paper tubes, or use strips of folded card. Cut each tube in half the long way; this is too hard for most young children.
 answers: >-
   Question 1: gentle slopes, more turns and rough surfaces.
   Question 2: the marble sped up and often jumped off.

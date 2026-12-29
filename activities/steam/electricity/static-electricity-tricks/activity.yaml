@@ -3,10 +3,11 @@ title: Static Electricity Tricks
 bands: [elementary]
 minutes: 30
 
-objective: Use rubbing to make objects pull and push without touching.
+objective: Rub a balloon to make things move without touching them.
 
 materials:
   - { item: balloon, qty: 2 }
+  - { item: balloon-pump, qty: 1, shared: true }
   - { item: cloth-wool, qty: 1 }
   - { item: tissue-paper, qty: 1 }
   - { item: aluminum-can, qty: 1 }
@@ -14,11 +15,13 @@ materials:
   - { item: string, qty: 60 }
 
 steps:
-  - Blow up both balloons and tie them. Tear the tissue paper into small bits.
+  - Tear the tissue paper into small bits.
   - Rub a balloon on the cloth 20 times. Hold it over the bits of paper.
-  - Rub it again. Hold it near the can, lying on its side. Make the can roll.
-  - Rub it again. Hold it over the cereal.
-  - Tie a string to each balloon. Rub both balloons. Hold them up by the strings, side by side.
+  - Lay the can on its side. Rub the balloon again and hold it near the can. The can rolls toward it.
+  - Rub it again and hold it over the cereal.
+  - Rub both balloons. Hold them up by the strings, side by side.
+
+figure: Two balloons hang side by side from strings.
 
 results:
   label: What happened?
@@ -30,8 +33,9 @@ questions:
   - Which object moved the most?
   - Why did the balloons push apart?
 
-notes: Works poorly on humid days; a plastic comb is a substitute for the balloon. The cereal is not eaten. Pick up any broken balloon pieces at once.
+notes: Works poorly on humid days; a plastic comb is a substitute for the balloon. The cereal is not eaten. Broken balloons are a choking hazard for children under 8; pick up every piece at once.
+prepare: Pump up and tie the balloons. Tie a string to each one.
 answers: >-
   The paper, can and cereal are pulled; the two balloons push apart.
-  Question 1: it moved tiny charges (electrons) between the cloth and the balloon, so the balloon became charged.
-  Question 3: both balloons have the same kind of charge, and like charges push apart.
+  Question 1: it gave the balloon an electric charge, called static electricity.
+  Question 3: both balloons have the same kind of charge, and charges that are the same push apart.

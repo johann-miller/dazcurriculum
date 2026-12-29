@@ -19,6 +19,8 @@ steps:
   - Add turns to make 20, then 40. Test each 3 times.
 bonus: Turn the battery around and test again. Does it still lift the clips?
 
+figure: Wire is wound around a nail in even turns. The bare ends go to a battery, and the nail tip lifts paper clips.
+
 results:
   label: Clips lifted
   columns: [Trial 1, Trial 2, Trial 3, Average]

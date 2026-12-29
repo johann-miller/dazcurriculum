@@ -3,34 +3,42 @@ title: Binary Bracelets
 bands: [elementary]
 minutes: 30
 
-objective: Write a letter the way a computer does, with only two colors.
+objective: Write a letter in secret code with only two colors, the way a computer does.
 
 materials:
   - { item: pony-bead-any-other-color, qty: 2 }
   - { item: elastic-cord, qty: 25 }
-  - { item: scissors, qty: 1 }
+  - { item: scissors, qty: 1, shared: true }
   - { item: pony-bead-black, qty: 8 }
   - { item: pony-bead-white, qty: 8 }
 
 steps:
-  - "Count your letter's place in the alphabet: A is 1, B is 2, C is 3."
-  - Look at the numbers at the top of the table. Pick the ones that add up to your letter's number.
-  - Write 1 under each number you use and 0 under the others.
-  - "String 5 beads in the same order: black for 1, white for 0."
-  - Add a color bead and do a second letter.
+  - "Look at the code on the board. Each letter is 5 beads: 1 is a black bead and 0 is a white bead."
+  - Find the code for K. Read it as colors.
+  - Find the first letter of your name. Lay out its 5 beads in order.
+  - Check the row. String a color bead to show the start, then the 5 beads.
+  - Add another color bead and a second letter. Ask an adult to tie the knot.
+bonus: >-
+  Work out the code. A is 1, B is 2, C is 3. The 5 places are worth 16, 8, 4, 2 and 1; use black for the ones that add up to the letter's number.
+
+figure: "The beads for the letter K on a cord: a color bead, then white, black, white, black, black. The code is 0 1 0 1 1."
 
 results:
   label: Letter
-  columns: ["16", "8", "4", "2", "1"]
-  rows: [Letter 1, Letter 2]
+  columns: [Bead 1, Bead 2, Bead 3, Bead 4, Bead 5]
+  rows: [[K, white, black, white, black, black], First letter, Second letter]
 
 questions:
-  - What number is your letter?
-  - Which letters use only one black bead?
-  - What is the biggest number 5 beads can make?
+  - How many colors did we need to write every letter?
+  - Can you find a letter with only one black bead?
+  - Why does the order of the beads matter?
 
-notes: Beads are a choking hazard for younger siblings.
+notes: Beads are a choking hazard for young children and younger siblings. Do the letter K together first.
+prepare: >-
+  Cut the cord and tie a loose knot at one end. Write this code on the board.
+  A 00001, B 00010, C 00011, D 00100, E 00101, F 00110, G 00111, H 01000, I 01001, J 01010, K 01011, L 01100, M 01101,
+  N 01110, O 01111, P 10000, Q 10001, R 10010, S 10011, T 10100, U 10101, V 10110, W 10111, X 11000, Y 11001, Z 11010.
 answers: >-
-  Example: K is 11, or 8 + 2 + 1, so 0 1 0 1 1: white, black, white, black, black.
+  Question 1: two.
   Question 2: A, B, D, H and P.
-  Question 3: 31.
+  Question 3: the same beads in a different order make a different letter.

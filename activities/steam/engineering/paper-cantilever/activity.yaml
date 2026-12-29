@@ -30,6 +30,9 @@ questions:
   - The torque at the base is force times distance. How did this limit your reach?
 
 notes: Provide no extra paper; the constraint drives the design.
+
+figure: A paper beam taped to a table reaches out past the edge. A paper loop with pennies hangs from its tip.
+
 answers: >-
   Question 1: usually the lower members buckle in compression, or the tape at the base fails in tension.
   Question 2: material farther from the middle resists bending more.

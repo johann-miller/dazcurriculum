@@ -15,9 +15,11 @@ materials:
 steps:
   - Crumple the paper. Open it part way so that it makes mountains.
   - Color the high edges blue.
-  - Color a farm brown, a road black and a town red.
-  - Set it on the tray. Guess where the water will go.
-  - Spray it like rain. Watch the colors.
+  - Color a brown farm, a black road and a red town.
+  - Set it on the tray. Point to where you think the water will go.
+  - Spray it like rain and watch the colors.
+
+figure: Mountains with a river running down to a lake.
 
 results:
   label: Water
@@ -29,7 +31,7 @@ questions:
   - What colors ended up in the lakes?
   - Why does it matter what we drop on the ground?
 
-notes: Only washable markers run. Spray lightly.
+notes: Only washable markers run. Spray lightly. Explain that a lake is a low place where water collects.
 answers: >-
   Question 1: in the low places.
   Question 2: a mix of all the colors uphill of the lake.

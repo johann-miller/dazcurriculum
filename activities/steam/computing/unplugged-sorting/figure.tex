@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \foreach \x in {0,1.9,3.8,5.7,7.6} \draw[rounded corners=1.5pt] (\x,0) rectangle (\x+1.6,2.3);
+ \foreach \x in {0,5.7,7.6} \draw[line width=0.3pt] (\x+0.25,0.25) rectangle (\x+1.35,2.05) (\x+0.25,0.25)--(\x+1.35,2.05) (\x+0.25,2.05)--(\x+1.35,0.25);
+ \node at (2.7,1.15) {\Large\textbf{4}}; \node at (4.6,1.15) {\Large\textbf{2}}; \draw[<->] (2.7,2.5) .. controls (3,3.2) and (4.3,3.2) .. (4.6,2.5); \node[anchor=south] at (3.65,3.0) {swap?};
+\end{tikzpicture}

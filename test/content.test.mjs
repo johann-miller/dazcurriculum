@@ -91,6 +91,13 @@ test('the schedule is separate from the activities', () => {
 	assert.equal(load(fixture).schedule.steam.academic[14].Middle, 'paper-helicopter-drop');
 });
 
+test('every activity has a picture, and every topic an icon', () => {
+	const { activities, subjects } = load(root);
+	assert.deepEqual(activities.filter((a) => !a.dummy && !a.picture).map((a) => a.slug), []);
+	const template = readFileSync(join(root, 'template/stemactivity.sty'), 'utf8');
+	for (const topic of subjects.steam.topics) assert.ok(template.includes(`\\topicdraw{${topic}}`), topic);
+});
+
 test('labels', () => {
 	const paper = { name: 'Paper', unit: ['sheet', 'sheets'] };
 	assert.equal(label(paper, 1), 'Paper (1 sheet)');
@@ -126,7 +133,7 @@ test('the sheet has filled-in boxes and allergens, and points to the website for
 		'STEAM'
 	);
 	assert.match(sheet, /Dubhe & 123 & {2}\\\\/);
-	assert.match(sheet, /\\activityheader\{M\d\d\}\{Paper Helicopter Drop\}/);
+	assert.match(sheet, /\\activityheader\{M\d\d\}\{Paper Helicopter Drop\}\{STEAM \\textperiodcentered\\ Physics\}.*\{physics\}/);
 	assert.match(sheet, /\\contains\{milk\}/);
 	assert.match(sheet, /\\preparenote\{paper-helicopter-drop\}/);
 	assert.doesNotMatch(sheet, /Boil the water|The long wings\./);

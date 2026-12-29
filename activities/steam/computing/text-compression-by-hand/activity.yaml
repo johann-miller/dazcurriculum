@@ -28,6 +28,9 @@ questions:
   - When would this method save almost nothing?
 
 notes: Do the first join together as an example.
+
+figure: An open book.
+
 answers: >-
   Counts: A 6, N 4, B 2, D 1, space 1. Bits: 112, 42 and 28. The codes may differ, but the total is always 28.
   Question 1: A.

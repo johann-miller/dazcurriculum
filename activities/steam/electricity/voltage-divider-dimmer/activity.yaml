@@ -34,6 +34,9 @@ questions:
   - Name a device that uses this kind of sensor.
 
 notes: Measure the real battery voltage first.
+
+figure: "A circuit diagram: a battery in series with resistors R1 and R2. A voltmeter is connected across R2."
+
 answers: >-
   With exactly 9 V: 4.5, 6.2 and 8.2 V.
   Question 1: the same current passes through both, and the battery supplies the total.

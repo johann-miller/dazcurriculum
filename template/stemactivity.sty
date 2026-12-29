@@ -11,8 +11,7 @@
 \RequirePackage{graphicx}
 \RequirePackage[T1]{fontenc}
 \RequirePackage{amssymb,xstring,enumitem,tikz,multicol,tabularx}
-\RequirePackage[most]{tcolorbox}
-\usetikzlibrary{arrows.meta}
+\usetikzlibrary{arrows.meta,calc}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 
@@ -21,13 +20,39 @@
  \def\@oddfoot{\hfil{\small\brand\ \textperiodcentered\ \href{https://\brandsite}{\brandsite}}\hfil}\let\@evenfoot\@oddfoot}
 \pagestyle{brand}
 
+% ---------- topic icons: printed before the title ----------
+% One for each topic in subjects.yaml, named after it; a topic without one prints none.
+% All are outlines on a 24 x 24 grid with the same line, so they look like one set.
+\newcommand{\topicicon}[1]{\ifcsname icon@#1\endcsname
+ \raisebox{-0.22em}{\begin{tikzpicture}[x=0.05em,y=0.05em,line width=0.085em,line cap=round,line join=round]
+  \useasboundingbox (0,0) rectangle (24,24);\csname icon@#1\endcsname\end{tikzpicture}}\hspace{0.4em}\fi}
+\newcommand{\topicdraw}[2]{\expandafter\def\csname icon@#1\endcsname{#2}}
+\topicdraw{physics}{% an atom
+ \foreach \a in {0,60,120} \draw[rotate around={\a:(12,12)}] (12,12) ellipse (11 and 4.2); \draw (12,12) circle (1.3);}
+\topicdraw{astronomy}{% a planet with a ring
+ \draw (12,12) circle (6.5); \draw[rotate around={20:(12,12)}] (5.7,13.6) .. controls (-3,10.5) and (3,8.2) .. (12,9.4) .. controls (21,10.6) and (27,14.6) .. (18.3,13.9);}
+\topicdraw{biology}{% a leaf
+ \draw (4,5) .. controls (1,15) and (9,22) .. (22,22) .. controls (22,9) and (14,1) .. (4,5) (1.5,1.5)--(15,15) (8.5,8.5)--(8.5,14) (8.5,8.5)--(14,8.5);}
+\topicdraw{chemistry}{% a molecule
+ \draw (12,11) circle (4) (3.8,4.2) circle (2.8) (20.2,4.2) circle (2.8) (12,20.8) circle (2.4) (8.9,8.4)--(6,6) (15.1,8.4)--(18,6) (12,15)--(12,18.4);}
+\topicdraw{engineering}{% a gear
+ \draw (12,12) circle (3.6); \draw (19.5,10.0)--(22.8,10.2)--(22.8,13.8)--(19.5,14.0)--(18.8,15.9)--(21.0,18.4)--(18.4,21.0)--(15.9,18.8)--(14.0,19.5)--(13.8,22.8)--(10.2,22.8)--(10.0,19.5)--(8.1,18.8)--(5.6,21.0)--(3.0,18.4)--(5.2,15.9)--(4.5,14.0)--(1.2,13.8)--(1.2,10.2)--(4.5,10.0)--(5.2,8.1)--(3.0,5.6)--(5.6,3.0)--(8.1,5.2)--(10.0,4.5)--(10.2,1.2)--(13.8,1.2)--(14.0,4.5)--(15.9,5.2)--(18.4,3.0)--(21.0,5.6)--(18.8,8.1)--cycle;}
+\topicdraw{electricity}{% a lightning bolt
+ \draw (14,23)--(4.5,10.5)--(11,10.5)--(9,1)--(19.5,14)--(12.8,14)--cycle;}
+\topicdraw{earth-science}{% mountains and the Sun
+ \draw (1,3)--(9,17)--(13.2,9.7) (10.5,3)--(16.5,13.5)--(23,3)--cycle (1,3)--(10.5,3) (6.3,12.3)--(8.3,10.8)--(9.8,12.3)--(11.7,12.3) (18.5,19.5) circle (2.6);}
+\topicdraw{computing}{% a screen
+ \draw (1.5,6.5) rectangle (22.5,21.5) (12,6.5)--(12,2.5) (7,2.5)--(17,2.5) (6,17)--(9.5,14)--(6,11) (12,11)--(17,11);}
+\topicdraw{art-and-math}{% a circle, a square and a triangle
+ \draw (12,22.5)--(6.5,13)--(17.5,13)--cycle (1.5,1.5) rectangle (10.5,10) (18,5.8) circle (4.5);}
+
 % ---------- header ----------
-% \activityheader{ID}{Title}{Subject}{Levels}{Minutes}
-% One line; if the title is too long for that, the details move to the next, at the right.
-\newcommand{\activityheader}[5]{%
- {\noindent{\Large\bfseries #2}\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil
-  \hbox{\small #3 \textperiodcentered\ #4 \textperiodcentered\ #5 min \textperiodcentered\ #1}%
-  \parfillskip=0pt\hyphenpenalty=10000\emergencystretch=3em\par}%
+% \activityheader{ID}{Title}{Subject and topic}{Levels}{Minutes}{topic}
+% The title, then the details on the line below it, both at the left.
+\newcommand{\activityheader}[6]{%
+ {\noindent\raggedright\Large\bfseries\topicicon{#6}#2\par}%
+ \vspace{3pt}%
+ {\noindent\small #3 \textperiodcentered\ #4 \textperiodcentered\ #5 min \textperiodcentered\ #1\par}%
  \vspace{4pt}\hrule height 0.8pt\vspace{12pt}%
  \noindent{\small Name\enspace\hrulefill\quad Date\enspace\rule{1.4in}{0.4pt}}\par}
 
@@ -54,13 +79,10 @@
 \newenvironment{questions}{\worksection{Questions}}{}
 \newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{9pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
 
-\newtcolorbox{teachernotes}{colback=white,colframe=black,colbacktitle=white,coltitle=black,
- boxrule=0.5pt,arc=0pt,sharp corners,title={\bfseries Instructor notes},fonttitle=\small,
- before upper={\small},left=5pt,right=5pt,top=3pt,bottom=3pt,toptitle=1pt,bottomtitle=1pt,
- before skip=0pt,after skip=0pt}
+\newenvironment{teachernotes}{\par\vspace{10pt}\vfill\raggedright\small\textbf{Instructor notes:} \ignorespaces}{\par}
 % Printed when an activity has a "prepare" section, which is only on the website.
-\newcommand{\preparenote}[1]{{\raggedright\textbf{Advance preparation required.} See
- \mbox{\href{https://\brandsite/activities/#1}{\brandsite/activities/#1}}\par}\vspace{3pt}}
+\newcommand{\preparenote}[1]{Advance preparation required: see
+ \mbox{\href{https://\brandsite/activities/#1}{\brandsite/activities/#1}}. }
 % Only for links, which look like the text around them. Without implicit=false,
 % it also changes lists, which adds a gap above the steps.
 \RequirePackage[implicit=false,hidelinks]{hyperref}

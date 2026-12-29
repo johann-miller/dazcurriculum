@@ -3,7 +3,7 @@ title: Magnet Maze
 bands: [elementary]
 minutes: 30
 
-objective: Move an object with a magnet through a maze you design.
+objective: Move a paper clip with a magnet through a maze you draw.
 
 materials:
   - { item: marker, qty: 1 }
@@ -14,11 +14,13 @@ materials:
   - { item: penny, qty: 1 }
 
 steps:
-  - Test which objects stick to the magnet.
-  - Draw a maze on the plate.
+  - Test which objects stick to the magnet. Sort them into two piles.
+  - Draw a maze with wide paths on a plate.
   - Put the paper clip at the start.
   - Hold the magnet under the plate and drag the clip to the end.
-  - Try it through 2 plates and then 3.
+  - Try it through 2 plates, then 3.
+
+figure: A maze drawn on a paper plate with a paper clip on top. A magnet held under the plate moves the clip.
 
 results:
   label: Does the magnet pull it?
@@ -28,13 +30,13 @@ results:
 questions:
   - What kinds of things stick to a magnet?
   - Did the magnet work through the plate?
-  - How many plates stopped it?
+  - Did more plates make it harder?
 
 notes: >-
-  Use ceramic magnets only. Small neodymium magnets are dangerous if swallowed and are not used at this level.
+  Use ceramic magnets only. Small neodymium magnets are dangerous if swallowed and are not used at this level. Count the magnets and clips back in.
 prepare: Use the same sets of 8 small objects as Sink or Float (E22).
 answers: >-
   The paper clip is pulled; the penny and plastic are not. Most keys are brass and are not pulled.
-  Question 1: things made of iron or steel.
+  Question 1: things made of iron or steel. Not all metals stick.
   Question 2: yes; magnets work through paper.
-  Question 3: this depends on the magnet.
+  Question 3: usually, because the magnet is farther from the clip.

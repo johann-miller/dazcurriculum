@@ -10,19 +10,23 @@ materials:
   - { item: pencil, qty: 1 }
 
 steps:
-  - Draw a box 8 squares wide and 8 squares tall. Color some squares to make a simple picture.
-  - "For each row, count the squares: white first, then black, then white."
-  - Write the numbers. If a row starts with black, write 0 first.
-  - Give only the numbers to a partner.
-  - Your partner draws the picture. Compare.
+  - Draw a box 5 squares wide and 5 squares tall. Color some squares to make a simple picture.
+  - Turn each row into numbers. A white square is 0 and a colored square is 1.
+  - Write the 5 numbers beside each row.
+  - Read only the numbers to a partner, one row at a time. Do not show the picture.
+  - Your partner colors the squares marked 1. Compare the pictures.
+bonus: >-
+  Use an 8 by 8 box and count runs of squares instead, white first. A row of 2 white, 3 colored and 3 white is 2, 3, 3.
+
+figure: A heart drawn on a 5 by 5 grid, with the numbers for each row beside it. The top row is 0 1 0 1 0.
 
 questions:
   - Was the picture the same?
-  - What happened if one number was wrong?
-  - Why is a row of all white easy to send?
+  - What happens if one number is wrong?
+  - What would we need to send a picture with more colors?
 
 notes: >-
-  Example row: 2 white, 3 black, 3 white is written 2, 3, 3. Each row must add up to 8, which is the check.
+  Hearts, letters and smiling faces fit in 5 by 5. Do one row on the board first. For example, 0 1 1 1 0 has 3 colored squares in the middle.
 answers: >-
-  Question 2: part of that row was wrong.
-  Question 3: it is only one number, 8.
+  Question 2: one square is the wrong color.
+  Question 3: more numbers, such as 2 for red. Computers and phones store pictures this way.

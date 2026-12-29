@@ -3,26 +3,28 @@ title: Fingerprint Patterns
 bands: [elementary]
 minutes: 30
 
-objective: Find the three main fingerprint patterns on your own hand.
+objective: Find the patterns in your own fingerprints.
 
 materials:
   - { item: pencil, qty: 1 }
-  - { item: paper, qty: 1 }
+  - { item: paper, qty: 2 }
   - { item: clear-tape, qty: 30 }
   - { item: magnifying-glass, qty: 1 }
   - { item: wet-wipe, qty: 2 }
 
 steps:
-  - Rub a pencil on the paper to make a dark patch.
-  - Press a finger on the patch.
-  - Put clear tape on the finger. Peel it off.
-  - Stick the tape on the back of this page. Write which finger it is.
-  - "Look at it: is it a loop, a whorl or an arch?"
+  - "Look at the 3 patterns in the picture: loop, whorl and arch."
+  - Rub a pencil on one sheet to make a dark patch. Press a finger on it.
+  - Put clear tape on the finger, peel it off and stick it on the clean sheet.
+  - Do the same with the other fingers of that hand. Write or draw which finger it is.
+  - Look with the magnifying glass. Match each print to a pattern.
+
+figure: Three fingerprint patterns. In a loop, lines go in and out on the same side. A whorl is made of circles. An arch is made of hills.
 
 results:
   label: Pattern
-  columns: ["Loop, whorl or arch?"]
-  rows: [Thumb, Pointer, Middle, Ring, Little]
+  columns: [Thumb, Pointer, Middle, Ring, Little]
+  rows: [Loop, Whorl, Arch]
 
 questions:
   - Which pattern do you have the most?
@@ -30,8 +32,8 @@ questions:
   - Why are fingerprints useful?
 
 notes: >-
-  Children keep their own sheets. Do not collect, photograph or post fingerprints. Draw the three patterns on a board.
+  Children take their own sheets home. Do not collect, photograph or post fingerprints. Do the chart as a show of hands, without names. Tear the tape into 6 cm pieces.
 answers: >-
-  A loop enters and leaves on the same side, a whorl is a circle or spiral, and an arch is a hill. Loops are the most common.
+  A loop goes in and out on the same side, a whorl is a circle or spiral, and an arch is a hill. Loops are the most common.
   Question 2: often not.
   Question 3: no two people have the same prints.

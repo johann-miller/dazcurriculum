@@ -1,0 +1,4 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \foreach \x/\a in {2/0,5/0} {\draw (\x,3) .. controls (\x+1.5,3) and (\x+1.2,0) .. (\x,0) .. controls (\x-1.2,0) and (\x-1.5,3) .. (\x,3); \draw (\x,3)--(\x-0.15,3.25)--(\x+0.15,3.25)--cycle; \draw (\x,3.25)--(\x,6);}
+ \draw (1.2,6)--(5.8,6); \node[anchor=west] at (5.1,4.7) {string};
+\end{tikzpicture}

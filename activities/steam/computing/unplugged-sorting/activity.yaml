@@ -3,19 +3,21 @@ title: Unplugged Sorting
 bands: [elementary]
 minutes: 30
 
-objective: Find a fast way to put numbers in order when you can look at only two at a time.
+objective: Put numbers in order by looking at only two at a time.
 
 materials:
   - { item: index-card, qty: 8 }
   - { item: marker, qty: 1 }
-  - { item: timer, qty: 1 }
 
 steps:
-  - Write 8 different numbers on the cards. Mix them face down in a row.
-  - "Rule: you may turn over only 2 cards at a time."
-  - Swap them if they are in the wrong order. Turn them back over.
-  - Keep going until all are in order. Count your looks.
-  - Make a plan and try to use fewer looks.
+  - Write the numbers 1 to 5 on 5 cards, one on each. Mix the cards and lay them face down in a row.
+  - Turn over 2 cards. You may never look at more than 2 at a time.
+  - If the 2 cards are in the wrong order, swap them. Then turn them back over.
+  - Keep going until you think all the cards are in order. Make one tally mark for each look.
+  - Turn over all the cards to check. Then mix them and try to use fewer looks.
+bonus: Sort 8 cards.
+
+figure: Five cards in a row. Two are turned over and show 4 and 2. The other three are face down.
 
 results:
   label: Sorting
@@ -25,9 +27,10 @@ results:
 questions:
   - What was your plan?
   - How did you know you were done?
-  - Would your plan work with 100 cards?
+  - Would it be harder with 10 cards?
 
 notes: Let the group find its own method before suggesting one.
 answers: >-
-  One method: compare neighbors from left to right, and repeat. This takes at most 28 looks for 8 cards.
-  Question 3: it would work but take far more looks, up to 4,950.
+  Question 1: one method is to compare neighbors from left to right, and repeat. This takes at most 10 looks for 5 cards and 28 for 8.
+  Question 2: a pass from left to right with no swaps means that all are in order.
+  Question 3: yes. It takes many more looks, up to 45.

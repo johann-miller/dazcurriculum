@@ -53,6 +53,9 @@ const table = ({ label = '', columns, rows }) => {
 	);
 };
 
+/** "earth-science" is Earth science. */
+export const topicName = (id) => (id[0].toUpperCase() + id.slice(1)).replaceAll('-', ' ');
+
 export function document(a, subjectName) {
 	const bands = a.bands.map((b) => (b === 'middle' ? 'Middle school' : BANDS[b])).join('/');
 	const steps =
@@ -62,9 +65,11 @@ export function document(a, subjectName) {
 	const picture =
 		a.picture === 'figure.tex'
 			? '\\input{figure.tex}'
-			: `\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics[width=\\linewidth,height=3in,keepaspectratio]{${a.picture}}}`;
+			: a.picture === 'figure.pdf' // already the size to print
+				? '\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics{figure.pdf}}'
+				: `\\raisebox{\\dimexpr\\ht\\strutbox-\\height}{\\includegraphics[width=\\linewidth,height=3in,keepaspectratio]{${a.picture}}}`;
 	const parts = [
-		`\\activityheader{${a.id}}{${escape(a.title)}}{${escape(subjectName)}}{${bands}}{${a.minutes}}`,
+		`\\activityheader{${a.id}}{${escape(a.title)}}{${escape(subjectName)} \\textperiodcentered\\ ${escape(topicName(a.topic))}}{${bands}}{${a.minutes}}{${a.topic}}`,
 		environment('objective', escape(a.objective)),
 		a.materials.length &&
 			environment('materials', environment('matlist', items(a.materials.map((m) => escape(m.label))))),
@@ -87,7 +92,7 @@ export function document(a, subjectName) {
 				)
 			),
 		(a.notes || a.prepare) &&
-			`\\vfill\n${environment(
+			`${environment(
 				'teachernotes',
 				[a.prepare && `\\preparenote{${a.slug}}`, a.notes && escape(a.notes)].filter(Boolean).join('\n')
 			)}`
@@ -104,7 +109,7 @@ ${parts.filter(Boolean).join('\n')}
 export const FIGURE = `\\documentclass[11pt,border=2pt]{standalone}
 \\usepackage[T1]{fontenc}
 \\usepackage{amssymb,tikz}
-\\usetikzlibrary{arrows.meta}
+\\usetikzlibrary{arrows.meta,calc}
 \\begin{document}
 \\input{figure.tex}
 \\end{document}

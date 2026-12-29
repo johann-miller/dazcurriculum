@@ -26,6 +26,9 @@ questions:
   - "Which regular shapes tessellate alone: triangle, square, pentagon, hexagon?"
 
 notes: Slide the pieces; do not flip or turn them.
+
+figure: A square with a shape cut from its left side and moved straight across to the right side, and four copies of the finished tile fitting together.
+
 answers: >-
   Question 1: each bump fits the gap it was cut from.
   Question 2: no.

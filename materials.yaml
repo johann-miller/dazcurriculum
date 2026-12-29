@@ -26,6 +26,9 @@ aluminum-foil:
   name: Aluminum foil, 30 cm piece
 balloon:
   name: Balloon, 30 cm, non-latex
+balloon-pump:
+  name: Hand balloon pump
+  reusable: true
 bottle-cap-pop-up:
   name: Pop-up bottle cap
   reusable: true

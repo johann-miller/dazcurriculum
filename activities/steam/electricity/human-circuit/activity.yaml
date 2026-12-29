@@ -3,7 +3,7 @@ title: Human Circuit
 bands: [elementary]
 minutes: 30
 
-objective: Use your bodies to complete a circuit.
+objective: Hold hands to make a path for electricity.
 
 materials:
   - { item: energy-stick, qty: 1, shared: true }
@@ -11,10 +11,12 @@ materials:
 
 steps:
   - Hold one end of the stick in each hand. What happens?
-  - Hold hands with a partner. Each of you holds one end.
+  - Hold hands with a partner. Each of you holds one end of the stick with the other hand.
   - Make a big circle with the whole group.
   - One pair lets go. Watch the stick.
-  - Join the circle again with an object between two people.
+  - Join the circle again with an object between two people. Try several objects.
+
+figure: Six children holding hands in a circle.
 
 results:
   label: Does it light?
@@ -23,7 +25,7 @@ results:
 
 questions:
   - Why did it stop when two people let go?
-  - What was the switch in our circuit?
+  - How is letting go like turning off a light switch?
   - Which objects worked between two people?
 
 notes: >-
@@ -31,6 +33,6 @@ notes: >-
 prepare: Test the device. It is sold as a science toy that lights when both ends are touched.
 answers: >-
   On for one person, two people and the whole group; off when a pair lets go.
-  Question 1: the loop was broken.
-  Question 2: the hands that let go.
+  Question 1: the path was broken.
+  Question 2: a switch also makes a gap in the path.
   Question 3: metal objects.

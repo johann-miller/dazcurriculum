@@ -28,5 +28,8 @@ questions:
   - What feature makes the right-hand rule fail?
 
 notes: Draw mazes along the grid lines, with paths one square wide.
+
+figure: A maze.
+
 answers: >-
   Question 3: a start or goal inside walls that are not connected to the outside wall.

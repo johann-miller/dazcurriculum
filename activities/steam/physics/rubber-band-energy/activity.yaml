@@ -33,6 +33,9 @@ questions:
   - Rubber does not follow Hooke's law exactly. Where does your graph show this?
 
 notes: Goggles are required. Check the band for cracks. Someone sits on the chair to hold it still. Keep the slide path clear.
+
+figure: "From above: a rubber band around two chair legs is pushed back by a box. The stretch is measured from the start line."
+
 answers: >-
   Question 1: usually the graph against stretch squared, since the stored energy is about 1/2 k x squared.
   Question 2: friction is nearly constant, so the work it does, force times distance, equals the energy released.

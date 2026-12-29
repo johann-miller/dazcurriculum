@@ -3,7 +3,7 @@ title: Straw Bridge
 bands: [elementary]
 minutes: 30
 
-objective: Build a bridge that crosses a 25 cm gap and holds pennies.
+objective: Build a bridge that crosses a gap and holds pennies.
 
 materials:
   - { item: straw, qty: 12 }
@@ -15,11 +15,13 @@ materials:
   - { item: textbook, qty: 4 }
 
 steps:
-  - Make two stacks of books 25 cm apart.
-  - Tape straws together to make a bridge across the gap.
+  - Set two stacks of books 25 cm apart (a little less than a ruler).
+  - Tape straws together to make a bridge. Lay it across the gap.
   - Set the cup on the middle of the bridge.
-  - Add pennies one at a time until the bridge bends or falls.
+  - Add pennies one at a time. Count aloud until the bridge bends or falls.
   - Make the bridge stronger and test again.
+
+figure: A straw bridge lies across the gap between two stacks of books. A cup of pennies stands in the middle.
 
 results:
   label: Bridge
@@ -31,7 +33,7 @@ questions:
   - What made the second bridge stronger?
   - What shapes do you see in real bridges?
 
-notes: The bridge rests on the supports; it is not taped to them.
+notes: The bridge rests on the books; it is not taped to them. If children are stuck, suggest taping several straws side by side. Count the pennies back in.
 answers: >-
   Question 1: usually in the middle.
   Question 2: bundles of straws and triangles resist bending.

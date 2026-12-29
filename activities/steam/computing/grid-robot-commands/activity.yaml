@@ -3,7 +3,7 @@ title: Grid Robot Commands
 bands: [elementary]
 minutes: 30
 
-objective: Write exact commands to move a robot through a maze.
+objective: Give a robot exact steps to get through a maze.
 
 materials:
   - { item: index-card, qty: 15 }
@@ -12,11 +12,14 @@ materials:
   - { item: masking-tape, qty: 1200 }
 
 steps:
-  - "Make a grid on the floor: 4 squares by 4 squares, 30 cm each. Put cups in some squares."
-  - "Make command cards: FORWARD, LEFT, RIGHT."
-  - Pick a start and an end. Put cards in order to get there.
-  - A partner is the robot. Read the cards one at a time.
+  - Put cups in some squares of the grid. Pick a start and an end.
+  - "Draw arrows on cards: straight means one step forward, and curved means turn left or turn right on the spot."
+  - Try a short example with 3 cards.
+  - Lay cards in order to reach the end.
+  - One person is the robot. Read the cards one at a time. The robot does only what the card says.
   - Fix the mistake and run it again.
+
+figure: A robot.
 
 results:
   label: Program
@@ -28,7 +31,7 @@ questions:
   - How did you find the mistake?
   - Can you use fewer cards?
 
-notes: LEFT and RIGHT mean turning in place. Finding mistakes is the main skill; it is called debugging.
-prepare: Tape the floor grids in advance to save 5 minutes, or use tiled floors.
+notes: Start with a path of 4 or 5 cards. Write L and R on the turn cards, or put a sticker on the robot's right hand. Finding and fixing mistakes is the main skill; it is called debugging.
+prepare: "Tape a grid on the floor for each kit: 4 squares by 4 squares, 30 cm each. Tiled floors need no tape."
 answers: >-
   Question 2: running one card at a time shows the step where the robot goes the wrong way.

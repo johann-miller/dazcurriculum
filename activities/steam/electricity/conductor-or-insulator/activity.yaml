@@ -3,7 +3,7 @@ title: Conductor or Insulator
 bands: [elementary]
 minutes: 30
 
-objective: Test which materials let electricity through.
+objective: Find out which things let electricity through.
 
 materials:
   - { item: battery-aa, qty: 2 }
@@ -14,11 +14,13 @@ materials:
   - { item: foil-15, qty: 1 }
 
 steps:
-  - Connect the batteries, bulb and wires in a loop. Check that the bulb lights.
-  - Unclip one wire from another wire. You now have two loose clips.
-  - Guess if each object will light the bulb.
-  - Touch both clips to an object. Keep the clips apart. Does the bulb light?
-  - Test all the objects. Put them in two piles.
+  - Touch the two loose clips together. The bulb lights.
+  - Pick an object. Guess if it will light the bulb.
+  - Touch both clips to the object. The clips must not touch each other.
+  - Test all the objects and put them in two piles.
+  - Name the piles. Conductors let electricity through, and insulators do not.
+
+figure: "The tester: a battery and a bulb joined by wires, with two loose clips that touch the object being tested."
 
 results:
   label: Does the bulb light?
@@ -28,14 +30,14 @@ results:
 questions:
   - What are the conductors made of?
   - Why is wire covered in plastic?
-  - What does "a closed loop" mean?
+  - Why does the bulb go out when the clips touch nothing?
 
-notes: Never use wall outlets. Do not clip a wire straight from one end of the battery holder to the other; it becomes hot.
+notes: Tell children never to do this with a wall outlet. Do not clip a wire straight from one end of the battery holder to the other; it becomes hot.
 prepare: >-
-  Make one set of 8 small objects per kit: coin, cork, metal paper clip, plastic lid, crayon, eraser, small wood block and key.
-  The same sets are used in Sink or Float (E22). Test the bulbs and batteries.
+  Build one tester per kit. Connect the batteries, bulb and wires in a loop and check that the bulb lights. Then unclip one wire from another wire, so that there are two loose clips.
+  Make one set of 8 small objects per kit: coin, cork, metal paper clip, plastic lid, crayon, eraser, small wood block and key. The same sets are used in Sink or Float (E22).
 answers: >-
   The coin, foil and paper clip light the bulb, and so does the key unless it is painted. The eraser, plastic and wood do not.
   Question 1: metal.
   Question 2: plastic is an insulator, so it keeps the electricity in the wire and away from people.
-  Question 3: a path with no gaps, from one end of the battery to the other.
+  Question 3: the path has a gap, and electricity needs a path with no gaps.

@@ -29,6 +29,9 @@ questions:
   - Where is energy lost in these collisions?
 
 notes: The groove must be level, and the marbles in the row must touch. Count the marbles back in.
+
+figure: A row of five marbles touching in the groove of a ruler. One marble rolls toward them.
+
 answers: >-
   Usually the number of marbles out matches the number in, slightly slower.
   Question 1: two marbles at half the speed would conserve momentum, but would have only half the kinetic energy.

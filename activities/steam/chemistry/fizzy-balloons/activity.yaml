@@ -3,23 +3,25 @@ title: Fizzy Balloons
 bands: [elementary]
 minutes: 30
 
-objective: Use a gas from a chemical reaction to blow up a balloon.
+objective: Use fizz to blow up a balloon.
 
 materials:
   - { item: plastic-bottle-500-ml, qty: 1 }
   - { item: balloon, qty: 1 }
   - { item: vinegar, qty: 100 }
   - { item: baking-soda, qty: 10 }
-  - { item: funnel, qty: 1 }
-  - { item: measuring-spoons, qty: 1 }
+  - { item: funnel, qty: 1, shared: true }
+  - { item: measuring-spoons, qty: 1, shared: true }
   - { item: string, qty: 60 }
 
 steps:
-  - Pour the vinegar into the bottle.
-  - Use the funnel to put 2 teaspoons of baking soda in the balloon.
-  - Stretch the balloon over the bottle. Do not let the powder fall yet.
-  - Lift the balloon so the powder drops in.
-  - Wrap string around the balloon and measure it.
+  - Pour the vinegar into the bottle. Look at it and at the empty balloon.
+  - An adult stretches the filled balloon over the bottle. Do not let the powder fall yet.
+  - Guess what will happen when the powder drops in.
+  - Lift the balloon so that the powder falls. An adult holds the balloon on the bottle.
+  - Wrap string around the balloon. Pinch the string where it meets and hold it up to see how big the balloon is.
+
+figure: A balloon stretched over the neck of a bottle. Powder falls from the balloon into the vinegar.
 
 results:
   label: What I saw
@@ -31,8 +33,10 @@ questions:
   - Where did the gas come from?
   - What might happen with more baking soda?
 
-notes: Hold the balloon on the neck of the bottle. Keep faces back.
+notes: >-
+  Only an adult attaches and holds the balloon. Keep faces back, since vinegar stings eyes. Empty or broken balloons are a choking hazard for children under 8; collect every piece.
+prepare: Use the funnel to put 2 teaspoons of baking soda in each balloon.
 answers: >-
   Question 1: bubbles, a fizzing sound and a growing balloon.
-  Question 2: the vinegar and baking soda reacted and made carbon dioxide gas.
+  Question 2: the vinegar and baking soda mixed and made a new gas, carbon dioxide.
   Question 3: a bigger balloon, until the vinegar is used up.

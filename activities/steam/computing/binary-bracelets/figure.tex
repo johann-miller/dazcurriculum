@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (-0.6,2)--(9,2); \draw[fill=white] (0.2,1.5) rectangle (1.2,2.5); \draw (0.2,1.5)--(1.2,2.5) (0.2,2.5)--(1.2,1.5);
+ \foreach \x/\c/\n in {2/white/0,3.4/black/1,4.8/white/0,6.2/black/1,7.6/black/1} {\draw[fill=\c] (\x+0.1,2) circle (0.48); \node at (\x+0.1,0.9) {\textbf{\n}};}
+ \node at (0.7,0.9) {start}; \node at (4.9,3.2) {\normalsize\textbf{K}};
+\end{tikzpicture}

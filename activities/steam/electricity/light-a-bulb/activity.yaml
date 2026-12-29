@@ -3,33 +3,36 @@ title: Light a Bulb
 bands: [elementary]
 minutes: 30
 
-objective: Find every way to light a bulb with one battery and one wire.
+objective: Find a way to light a bulb with one battery and one wire.
 
 materials:
   - { item: battery-d, qty: 1 }
   - { item: bulb-1-5v, qty: 1 }
   - { item: wire-20cm, qty: 1 }
+  - { item: paper, qty: 1 }
   - { item: pencil, qty: 1 }
 
 steps:
   - Look closely at the bulb. Find the metal tip and the metal side.
-  - Try to light the bulb with only the battery and one wire.
-  - On the back of this page, draw a way that works.
-  - Draw a way that does not work.
-  - Find another way that works, and draw it.
-bonus: There are 4 ways that work. Find all of them.
+  - Try to light the bulb with only the battery and one wire. Try many ways.
+  - Are you stuck? Stand the tip of the bulb on one end of the battery.
+  - Still stuck? Touch the wire to the other end of the battery and to the side of the bulb.
+  - Draw a way that works and a way that does not.
+bonus: There are 4 ways that work. Find them all.
+
+figure: A light bulb.
 
 questions:
-  - What two parts of the bulb must be touched?
-  - What two parts of the battery must be touched?
-  - Why does the path have to be a loop?
+  - Which two parts of the bulb must be touched?
+  - Which two parts of the battery must be touched?
+  - Trace the path with your finger. What shape does it make?
 
-notes: If the wire feels warm and the bulb is dark, let go at once; the path is missing the bulb. Allow several minutes before giving hints.
+notes: Allow several minutes to explore before the hints in steps 3 and 4. If the wire feels warm and the bulb is dark, let go at once; the path is missing the bulb. Working in pairs helps, since it takes about three hands. Tell children never to do this with a wall outlet.
 prepare: >-
   Strip 2 cm of plastic from both ends of each wire, or use alligator clip leads.
   Check that each bulb lights with one D battery.
 answers: >-
   Question 1: the metal tip at the bottom and the metal side.
   Question 2: the two ends.
-  Question 3: electricity must flow out of one end of the battery, through the bulb and back to the other end.
-  The 4 ways: the tip of the bulb on the + end or the - end of the battery, with the wire from the side of the bulb to the other end; and the same two with the tip and side exchanged.
+  Question 3: a loop. Electricity goes out of one end of the battery, through the bulb and back to the other end.
+  For the bonus, turn the battery around, and exchange the tip and the side of the bulb.

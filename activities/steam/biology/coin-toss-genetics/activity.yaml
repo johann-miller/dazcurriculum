@@ -29,6 +29,9 @@ questions:
   - Two parents carry a recessive allele and have 3 children without the trait. What is the chance for the fourth?
 
 notes: Use generic traits, not family medical histories.
+
+figure: A DNA double helix.
+
 answers: >-
   Predicted: 10, 20 and 10.
   Question 2: usually yes, because chance has less effect in a larger sample.

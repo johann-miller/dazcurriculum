@@ -10,21 +10,22 @@ materials:
   - { item: vegetable-shortening, qty: 250 }
   - { item: ice, qty: 20 }
   - { item: tub, qty: 1 }
-  - { item: timer, qty: 1 }
   - { item: paper-towel, qty: 3 }
 allergens: [soy]
 
 steps:
-  - Put ice and water in the tub.
-  - Put your hand in an empty bag and hold it in the water. Stop when it feels too cold.
-  - Now use the blubber glove. Hold it in the water.
-  - Time both. Never go past 60 seconds.
-  - Compare with a partner.
+  - Put ice and water in the tub. Touch it quickly with one finger.
+  - Put one hand in the plain glove and the other in the blubber glove.
+  - Hold both gloves in the water and count to 20. Take your hands out sooner if they feel too cold.
+  - Which hand feels colder?
+  - Dry your hands. Let the next person try.
+
+figure: A whale.
 
 results:
-  label: Time in ice water
-  columns: [Seconds]
-  rows: [Plain bag, Blubber glove]
+  label: How did it feel?
+  columns: ["Warm, cool or very cold?"]
+  rows: [Plain glove, Blubber glove]
 
 questions:
   - Which hand felt colder?
@@ -32,7 +33,7 @@ questions:
   - Which animals have blubber?
 
 notes: >-
-  60 seconds is the maximum. The shortening stays sealed in the bags and is reused. This is not a contest; anyone may stop at any time.
+  Keep the tops of the gloves above the water. 20 seconds is the maximum, and anyone may stop at any time or skip it; this is not a contest. The shortening stays sealed in the bags and is reused.
 prepare: >-
   Put shortening in one bag, turn a second bag inside out inside it, and zip the edges together. Make the plain glove from the other two bags. The gloves are reusable for several groups.
 answers: >-

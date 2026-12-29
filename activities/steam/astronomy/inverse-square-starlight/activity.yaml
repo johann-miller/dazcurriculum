@@ -32,6 +32,9 @@ questions:
 
 notes: >-
   Dark room. A single bare LED is needed; a phone with 2 LEDs gives a double image unless one is covered.
+
+figure: Light passes through a square hole in a card 10 cm away and spreads over a larger square on graph paper farther away.
+
 answers: >-
   Squares lit: about 1, 4, 9 and 16.
   Question 1: the area grows as the square of the distance.

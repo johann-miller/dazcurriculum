@@ -15,9 +15,11 @@ materials:
 steps:
   - Fold a paper in half and open it.
   - Put drops of paint on one side only.
-  - Fold it and rub gently. Open it.
-  - Stand a mirror on the fold. Does it match?
-  - Fold a new paper twice and try again.
+  - Fold it, rub gently and open it.
+  - Stand a mirror on the fold. Does the picture in the mirror match the other side?
+  - Fold a new paper twice and open it. Paint one of the 4 parts and fold it again.
+
+figure: A butterfly with matching wings.
 
 results:
   label: Lines of symmetry
@@ -29,7 +31,7 @@ questions:
   - Which letters of the alphabet have symmetry?
   - What animals have symmetry?
 
-notes: Allow space for drying.
+notes: Allow space for drying. Cover the tables and roll up sleeves. Write names on the back first.
 answers: >-
   One fold gives 1 line; two folds give 2.
   Question 1: the line of symmetry.

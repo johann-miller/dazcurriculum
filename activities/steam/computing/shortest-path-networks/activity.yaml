@@ -31,6 +31,9 @@ questions:
   - What would a map application add to the lengths besides distance?
 
 notes: Allow 2 cm extra on each string for knots. Limit the network to 8 roads to stay within the time.
+
+figure: "An example network: six towns, A to F, joined by eight roads."
+
 answers: >-
   The two methods should agree.
   Question 2: the shortest route becomes tight first and holds the towns at that distance.

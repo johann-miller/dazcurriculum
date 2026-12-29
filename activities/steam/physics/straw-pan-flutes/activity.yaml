@@ -3,20 +3,22 @@ title: Straw Pan Flutes
 bands: [elementary]
 minutes: 30
 
-objective: Find out how the length of a tube changes its sound.
+objective: Find out how the length of a straw changes its sound.
 
 materials:
   - { item: straw-jumbo, qty: 5 }
   - { item: masking-tape, qty: 20 }
-  - { item: scissors, qty: 1 }
-  - { item: ruler, qty: 1 }
+  - { item: scissors, qty: 1, shared: true }
+  - { item: ruler, qty: 1, shared: true }
 
 steps:
-  - "Cut 5 straws to these lengths: 18, 15, 12, 9 and 6 cm."
-  - Cover the bottom of the longest straw with a finger. Blow across the top until it makes a sound.
-  - Do the same with the shortest straw.
-  - Line up the straws from long to short, with the tops even. Tape them together.
+  - Lay your 5 straws in order from long to short.
+  - Cover the bottom of the longest straw with a finger. Rest the top on your lower lip and blow across it.
+  - Try the longest straw, then the shortest. Which sound is higher?
+  - Tape the straws together in order, with the tops even.
   - Play a pattern for a partner to copy.
+
+figure: A pan flute with pipes from short to long.
 
 results:
   label: Sound
@@ -25,11 +27,13 @@ results:
 
 questions:
   - Which straw made the lowest sound?
-  - What moves to make the sound?
-  - How is this like a flute or an organ?
+  - What is moving inside the straw to make the sound?
+  - What other instruments do you blow into?
 
-notes: One flute per child; do not share. Blow across the top, not into it. Stop if anyone feels dizzy.
+notes: Show how to blow across a straw. Getting a sound takes practice, so allow several minutes. One flute per child; do not share. Blow across the top, not into it. Stop if anyone feels dizzy.
+prepare: "Cut each set of 5 straws to these lengths: 18, 15, 12, 9 and 6 cm. Practice making a sound."
 answers: >-
+  Low for 18 cm, middle for 12 cm and high for 6 cm.
   Question 1: the longest one.
-  Question 2: the air inside the straw vibrates.
-  Question 3: they also make different notes with columns of air of different lengths.
+  Question 2: air.
+  Question 3: examples are a flute, a recorder and a trumpet.

@@ -18,6 +18,8 @@ steps:
   - Stack 8 pennies on the table. Slide another penny fast into the bottom one.
 bonus: Balance a penny on your raised elbow. Drop your arm and catch the penny with the same hand.
 
+figure: A penny on a card on top of a cup. An arrow shows the card being flicked sideways.
+
 results:
   label: What happened?
   columns: [Fast, Slow]

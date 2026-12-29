@@ -8,21 +8,22 @@ objective: Show what causes day and night.
 materials:
   - { item: foam-ball-5-cm, qty: 1 }
   - { item: pencil, qty: 1 }
-  - { item: pushpin, qty: 1 }
   - { item: flashlight, qty: 1 }
   - { item: marker, qty: 1 }
 
 steps:
-  - Push the pencil through the ball to make a globe that spins.
-  - Draw a dot for Ohio. Put a pin on the other side of the globe.
-  - Shine the flashlight at the ball.
-  - "Turn the globe slowly so that Ohio moves from left to right. Say \"sunrise\", \"noon\", \"sunset\" and \"midnight\" for Ohio."
-  - Find out what time it is at the pin when Ohio has noon.
+  - The ball is Earth. Draw a dot for Ohio and an X on the opposite side.
+  - Make the room dark. One person holds the flashlight still. It is the Sun.
+  - Turn the globe slowly so that Ohio moves from left to right.
+  - Say "morning", "noon", "evening" and "midnight" as Ohio goes around.
+  - Stop when Ohio has noon. Is it day or night at the X?
+
+figure: A flashlight shines on a ball with a pencil through it. A dot marks Ohio on the lit side, and an X is on the opposite side.
 
 results:
-  label: Ohio and the pin
+  label: When Ohio has noon
   columns: [Day or night?]
-  rows: [Ohio at noon, Pin at that time]
+  rows: [Ohio, The X]
 
 questions:
   - What makes day turn into night?
@@ -30,9 +31,10 @@ questions:
   - How long does one full turn take?
 
 notes: >-
-  Common error: the Sun does not travel around Earth; Earth turns. Darken the room.
+  Common error: the Sun does not travel around Earth; Earth turns. Do not shine flashlights in eyes.
+prepare: Push a pencil through the middle of each ball so that it spins.
 answers: >-
-  Day at noon in Ohio; night at the pin.
+  Day in Ohio; night at the X.
   Question 1: Earth turns.
   Question 2: no; half of Earth has day while the other half has night.
-  Question 3: 24 hours.
+  Question 3: 24 hours, which is one day.

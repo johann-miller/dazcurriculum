@@ -3,7 +3,7 @@ title: Cotton Ball Launcher
 bands: [elementary]
 minutes: 30
 
-objective: Build a launcher and find how far back to pull it for the longest shot.
+objective: Find out how far back to pull a launcher for the longest shot.
 
 materials:
   - { item: craft-stick, qty: 7 }
@@ -13,25 +13,27 @@ materials:
   - { item: tape-measure, qty: 1 }
 
 steps:
-  - Stack 5 sticks. Put a rubber band on each end.
-  - Put a rubber band on one end of the other 2 sticks.
-  - Slide the stack between the 2 sticks, as in the picture. Hold it with a rubber band.
+  - Slide the stack of 5 sticks between the 2 long sticks, as in the picture.
+  - Put a rubber band where the sticks cross.
   - Fasten the spoon to the top stick with a rubber band.
-  - Hold the base. Launch a cotton ball with a small, medium and big pull.
+  - Hold the base with one hand. Launch a cotton ball with a small, a medium and a big pull.
+  - Measure how far each shot goes.
 
 figure: A side view of the launcher. A stack of sticks lies between two long sticks that are banded together at one end. A spoon is fastened to the raised upper stick.
 
 results:
   label: Distance (cm)
-  columns: [Shot 1, Shot 2, Shot 3]
+  columns: [Shot 1, Shot 2]
   rows: [Small pull, Medium pull, Big pull]
 
 questions:
   - Which pull sent it farthest?
-  - Were the 3 shots the same?
+  - Did the 2 shots go the same distance?
   - How could you make it go higher instead of farther?
 
-notes: Launch cotton balls only, and never toward a person.
+notes: Help with the rubber bands. Launch cotton balls only, and never toward a person. All launches go in one direction. Children who cannot read a tape measure can mark the landing place and compare.
+prepare: >-
+  For each launcher, stack 5 sticks and put a rubber band on each end. Put another rubber band on one end of the other 2 sticks. Make one finished launcher to show.
 answers: >-
   Question 1: usually the big pull, because the bent stick stores more energy.
   Question 2: no; small differences in the pull and the air change each shot.

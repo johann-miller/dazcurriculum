@@ -26,6 +26,9 @@ questions:
   - Where do computers need to detect errors?
 
 notes: Playing cards face up or down work equally well.
+
+figure: A magician holding playing cards.
+
 answers: >-
   Question 1: every row and column started with an even number, so one flip makes one row and one column odd.
   Question 2: the error is noticed, but the exact cards cannot be found.

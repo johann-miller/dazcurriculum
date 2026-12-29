@@ -27,6 +27,8 @@ To review: write notes in `notes.md`, or send them with the lesson ID, such as `
 
 Raw eggs, flour and wheat-based dough were removed although they were not eaten.
 
+7. **Elementary activities are led by an instructor**, and every step is written to the student, for a 2nd grader's abilities. See "Elementary activities must be easy" in the main README.
+
 ## Changes to the planned titles
 
 | Level | Planned | Proposed | Reason |

@@ -53,6 +53,18 @@ back afterward, such as scissors, are marked `reusable: true` in that file and
 listed apart from what has to be bought. For something the whole room uses once,
 such as a fan, add `shared: true`: it isn't multiplied by the number of kits.
 
+**Elementary activities must be easy.** An instructor leads them, and every step
+must work for a 2nd grader, although some children will be in 5th grade.
+
+- Write the steps to the person doing the activity, as at every level: "Cut out
+  the circles", not "Children cut out the circles". Advice for the instructor goes
+  in `notes`.
+- An adult does anything sharp, hot or fiddly: pushpins, nails, knots, blowing up
+  balloons, cutting tubes or thick card. Say so in the step ("Ask an adult to tie
+  the knot"), or put it in `prepare` if it takes long.
+- In `results`, prefer words ("small, medium or large?") or counting aloud to
+  fine measuring.
+
 **Rules for materials.** No peanuts, tree nuts, eggs, fish, shellfish or sesame.
 Food that is eaten may contain milk but no other common allergen. No activity
 that leaves waste needing special disposal or a large cleanup.
@@ -64,8 +76,15 @@ boxes in advance, write the row as a list: `- [Dubhe, 123]`.
 **Question lines.** For more than one line to write on, use
 `- { ask: "Why?", lines: 3 }`.
 
-**Picture.** Add `figure.png`, `figure.jpg` or `figure.tex` (one TikZ picture)
-to the folder. Only use pictures we have the right to publish.
+**Picture.** Every activity has one: of the setup if that helps, or just something
+related. Add `figure.tex` (one TikZ picture), `figure.pdf` (vector, already the size
+to print, at most 2.5 in wide), `figure.png` or `figure.jpg` to the folder. Use
+black lines on white, with no background or large dark areas, to save toner. Only
+use pictures we have the right to publish, and list where they are from in
+[`pictures.md`](pictures.md).
+
+**Topic icon.** The icon before the title comes from the topic's folder. The icons
+are in `template/stemactivity.sty`; a new topic prints none until one is added there.
 
 ## Change the schedule
 

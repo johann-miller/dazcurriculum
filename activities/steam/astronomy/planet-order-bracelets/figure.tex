@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (0,2.2) arc (-60:60:1.6); \node[anchor=east,rotate=90] at (0.1,2.2) {Sun};
+ \foreach \x/\r/\n in {1.6/0.13/Mercury,2.35/0.2/Venus,3.1/0.22/Earth,3.85/0.16/Mars,5.0/0.65/Jupiter,6.8/0.5/Saturn,8.1/0.33/Uranus,9.0/0.32/Neptune} {\draw (\x,3.6) circle (\r); \node[anchor=east,rotate=90] at (\x,2.75) {\n};}
+ \draw (6.3,3.6) .. controls (5.5,3.15) and (8.1,3.55) .. (7.28,3.75);
+\end{tikzpicture}

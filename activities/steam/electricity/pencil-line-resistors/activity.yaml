@@ -30,6 +30,9 @@ questions:
   - How could a pencil line be used as a dimmer for a light?
 
 notes: Go over each bar several times; ordinary No. 2 pencils give weak readings. Press the probes with the same force each time.
+
+figure: A dark pencil bar 10 cm long. One meter probe stays at the end and the other touches the bar at 2, 4, 6, 8 or 10 cm.
+
 answers: >-
   Question 1: close to a straight line, so resistance is proportional to length. It may not pass through zero because of resistance where the probes touch.
   Question 2: it is roughly halved, because the current has twice the width to flow through. Uneven shading causes large differences.

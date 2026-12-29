@@ -3,7 +3,7 @@ title: Leaf Rubbings
 bands: [elementary]
 minutes: 30
 
-objective: Find the parts of a leaf and compare two kinds.
+objective: Find the parts of a leaf and compare different leaves.
 
 materials:
   - { item: leaf-fresh, qty: 3 }
@@ -13,14 +13,16 @@ materials:
 
 steps:
   - Collect 3 different leaves.
-  - Look at the back with the magnifying glass. Find the veins.
-  - Put the leaf vein side up under the paper.
-  - Rub with the side of a crayon.
-  - Label the stem, the veins and the edge.
+  - Look at the back with the magnifying glass. Find the veins, which look like thin lines.
+  - Put a leaf under the paper with the vein side up. Hold the paper still.
+  - Rub with the side of a crayon until the leaf appears.
+  - Find the stem, the veins and the edge. Label them.
+
+figure: "A leaf with three parts named: the edge, the veins and the stem."
 
 results:
   label: Leaf
-  columns: [Smooth or jagged edge?, Vein pattern]
+  columns: [Smooth or pointy edge?, What do the veins look like?]
   rows: [Leaf 1, Leaf 2, Leaf 3]
 
 questions:
@@ -29,6 +31,6 @@ questions:
   - What do the veins carry?
 
 notes: >-
-  Avoid poison ivy: three leaflets, the middle one on a longer stem. Collect fallen leaves, or bring grocery greens in winter.
+  Check the area first for poison ivy, which has three leaflets, the middle one on a longer stem. Collect fallen leaves, or bring grocery greens in winter. Peel the wrapper off the crayons. Children who do not write yet can point to the parts.
 answers: >-
   Question 3: water from the roots, and food made in the leaf.

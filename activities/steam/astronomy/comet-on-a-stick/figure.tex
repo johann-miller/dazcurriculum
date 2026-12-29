@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (1.2,3) circle (1.1); \foreach \a in {20,110,200,290} \draw[rotate around={\a:(1.2,3)}] (1.2,3) .. controls (1.5,3.6) and (2.0,3.5) .. (2.15,3) .. controls (1.9,2.8) .. (1.2,3); \draw (1.2,1.9)--(1.2,0.6) (0.5,0.6)--(1.9,0.6); \node at (1.2,0.2) {fan}; \foreach \y in {2.6,3,3.4} \draw[->] (2.6,\y)--(3.5,\y);
+ \draw (4.6,3)--(4.4,3.5)--(4.9,3.65)--(5.3,3.4)--(5.4,2.9)--(5.0,2.5)--(4.6,2.6)--cycle; \draw (4.9,2.5)--(4.9,0.4) (5.05,2.5)--(5.05,0.4); \foreach \d in {-0.8,-0.4,0,0.4,0.8} \draw (5.35,3.05+0.25*\d) .. controls (6.4,3.4+0.7*\d) and (7.4,2.7+1.1*\d) .. (9,3.05+1.4*\d);
+ \node[anchor=south] at (4.9,3.8) {nucleus}; \node at (7.9,1.4) {tail};
+\end{tikzpicture}

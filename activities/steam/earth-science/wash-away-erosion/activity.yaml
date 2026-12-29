@@ -12,15 +12,17 @@ materials:
   - { item: gravel, qty: 200 }
   - { item: leaves, qty: 1 }
   - { item: cup-paper, qty: 1 }
-  - { item: pushpin, qty: 1 }
+  - { item: pushpin, qty: 1, shared: true }
   - { item: bucket, qty: 1, shared: true }
 
 steps:
   - Raise one end of each tray on a block. Pat 2 cups of soil onto the high end of each.
-  - Leave tray 1 bare. Cover the soil in tray 2 with gravel. Cover the soil in tray 3 with leaves.
-  - Poke 10 small holes in the bottom of the paper cup.
-  - Fill the cup and let it rain on tray 1. Do the same for trays 2 and 3.
+  - Leave tray 1 bare. Cover the soil in tray 2 with gravel and the soil in tray 3 with leaves.
+  - Guess which soil will wash away the most.
+  - Fill the cup with holes and let it rain on tray 1. Do the same for trays 2 and 3.
   - Look at the water at the low end of each tray.
+
+figure: A tray raised at one end on a block. A cup with holes rains on soil at the high end, and water runs to the low end.
 
 results:
   label: Water at the low end
@@ -33,6 +35,7 @@ questions:
   - Where have you seen soil wash away near your home?
 
 notes: Work outdoors if possible. Hold the cup at the same height each time. Save the soil for reuse; none goes in a sink. Wash hands.
+prepare: Poke 10 small holes in the bottom of each paper cup.
 answers: >-
   Question 1: the bare soil. Its water is usually the muddiest.
   Question 2: they slow the falling water and hold the soil in place. Roots also hold soil from below.

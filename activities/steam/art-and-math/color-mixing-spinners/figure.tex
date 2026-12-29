@@ -1,0 +1,5 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (2,2) circle (1.9) (2,0.1)--(2,3.9); \node at (1.05,2) {red}; \node at (3,2) {yellow}; \fill (2,2) circle (0.08);
+ \draw (6.8,2) circle (1.9); \foreach \a in {0,60,...,300} \draw (6.8,2)--++(\a:1.9); \foreach \a/\t in {90/red,30/orange,330/yellow,270/green,210/blue,150/purple} \node at ($(6.8,2)+(\a:1.12)$) {\t};
+ \node at (2,-0.4) {circle 1}; \node at (6.8,-0.4) {circle 2};
+\end{tikzpicture}

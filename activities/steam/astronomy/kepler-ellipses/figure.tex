@@ -1,0 +1,4 @@
+\begin{tikzpicture}[baseline=(current bounding box.north),x=0.25in,y=0.25in,line cap=round,line join=round,font=\scriptsize,line width=0.6pt]
+ \draw (4,2.5) ellipse (3.6 and 2.4); \coordinate (P) at ($(4,2.5)+({3.6*cos(60)},{2.4*sin(60)})$); \draw[dashed] (1.32,2.5)--(P)--(6.68,2.5)--cycle; \fill (1.32,2.5) circle (0.1) (6.68,2.5) circle (0.1); \draw (P)--++(0.25,0.35)--++(0.8,1.1)--++(0.28,-0.2)--++(-0.8,-1.1)--cycle;
+ \node[anchor=north] at (1.4,2.4) {pin}; \node[anchor=north] at (6.6,2.4) {pin}; \draw[<->] (0.4,-0.4)--(7.6,-0.4); \node[fill=white,inner sep=1pt] at (4,-0.4) {longest width}; \node[anchor=south east] at (3.7,3.3) {string};
+\end{tikzpicture}

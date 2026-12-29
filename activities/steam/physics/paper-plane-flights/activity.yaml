@@ -11,11 +11,13 @@ materials:
   - { item: tape-measure, qty: 1 }
 
 steps:
-  - Fold a paper plane.
-  - Throw it 3 times and measure.
-  - "Change one thing: add a paper clip to the nose."
-  - Throw it 3 more times.
-  - Now try folding the back edges up a little.
+  - Fold a paper plane, one fold at a time.
+  - Throw the plane 3 times. Measure each flight.
+  - Add a paper clip to the nose. Throw 3 more times.
+  - Take the clip off. Fold the back edges of the wings up a little and throw again.
+  - Compare the flights.
+
+figure: A folded paper plane.
 
 results:
   label: Distance (cm)
@@ -24,10 +26,11 @@ results:
 
 questions:
   - Which plane went farthest?
-  - Why should you change only one thing?
+  - Why did we change only one thing each time?
   - What did the folded edges do?
 
-notes: Use a hallway or gym. All throws go in one direction.
+notes: Fold a plane along with the children, one fold at a time. Use a hallway or gym. All throws go in one direction, and no one walks in front. Children who cannot read a tape measure can mark each landing with an object and compare.
+prepare: Practice one simple plane so that you can fold it from memory.
 answers: >-
   Question 2: to know which change made the difference.
   Question 3: they push the tail down and the nose up, so the plane may climb or stall.

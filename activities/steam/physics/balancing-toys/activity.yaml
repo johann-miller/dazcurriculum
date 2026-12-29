@@ -3,7 +3,7 @@ title: Balancing Toys
 bands: [elementary]
 minutes: 30
 
-objective: Balance a paper bird on a fingertip by changing where its weight is.
+objective: Balance a paper bird on a fingertip by moving its weight.
 
 materials:
   - { item: cardstock, qty: 1 }
@@ -14,12 +14,12 @@ materials:
   - { item: crayons, qty: 1 }
 
 steps:
-  - Fold the card in half. Draw half of the bird along the fold. The wing must reach in front of the beak.
-  - Cut it out and open it.
-  - Try to balance the beak on your finger.
+  - Cut out the bird on the folded card. Open it.
+  - Try to balance the beak on a finger. It falls.
   - Tape one penny under the tip of each wing. Try again.
-  - Move the pennies near the tail. See what changes.
-bonus: Color the bird. Balance it on the end of a pencil.
+  - Move the pennies near the tail. What changes?
+  - Put the pennies back on the wings and color the bird.
+bonus: Balance the bird on the end of a pencil.
 
 figure: An open paper bird seen from above. The wings curve forward so that their tips are in front of the beak, with a penny taped under each tip.
 
@@ -31,10 +31,13 @@ results:
 questions:
   - Where did the pennies work best?
   - Why did they help?
-  - How does a person on a tightrope balance?
+  - Why do people hold out their arms when they walk on a narrow beam?
 
-notes: The wing tips must reach in front of the beak; this is the usual cause of failure. Count the pennies back in.
+notes: Cut the bird out for children who find the card hard to cut. Count the pennies back in.
+prepare: >-
+  Fold each card in half and draw half of the bird along the fold, as in the picture. The wing tips must reach in front of the beak; this is the usual cause of failure. Make and test one bird first.
 answers: >-
+  Yes with pennies at the wing tips; no without them or near the tail.
   Question 1: at the wing tips.
-  Question 2: they move the balance point (center of mass) forward to the beak.
-  Question 3: a long pole or outstretched arms help keep the center of mass over the rope.
+  Question 2: they moved the balance point forward to the beak.
+  Question 3: it helps keep their weight over the beam.

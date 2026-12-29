@@ -3,7 +3,7 @@ title: Color-Changing Cabbage Juice
 bands: [elementary]
 minutes: 30
 
-objective: Use a natural indicator to sort liquids into acids and bases.
+objective: Use purple cabbage juice to sort liquids into two groups by color.
 
 materials:
   - { item: red-cabbage, qty: 75 }
@@ -16,11 +16,13 @@ materials:
   - { item: plastic-spoon, qty: 1 }
 
 steps:
-  - Pour cabbage juice into 5 cups. Keep one cup plain.
-  - Guess what color each will turn.
+  - Pour cabbage juice into 5 cups. Set one aside to compare.
+  - Guess what color each cup will turn.
   - Add lemon juice, vinegar, baking soda and soap to the other cups, one in each.
-  - Stir and look at the colors.
-  - Mix the vinegar cup and the baking soda cup slowly.
+  - Stir and say the colors. Rinse the spoon between cups.
+  - Use the dropper to move vinegar cup liquid into the baking soda cup, a little at a time.
+
+figure: A head of cabbage.
 
 results:
   label: Color
@@ -28,13 +30,14 @@ results:
   rows: [Lemon juice, Vinegar, Baking soda, Soap]
 
 questions:
-  - Which ones turned pink? Those are acids.
-  - Which ones turned blue or green? Those are bases.
-  - What happened when you mixed two cups?
+  - Which cups turned pink? These are called acids.
+  - Which cups turned blue or green? These are called bases.
+  - What happened when we mixed two cups?
 
-notes: Nothing is tasted. The juice stains clothing.
+notes: Nothing is tasted. The juice stains clothing. Lemon juice and vinegar sting eyes. The words acid and base are extra; sorting by color is enough.
 prepare: >-
   Soak chopped red cabbage in hot water for 15 minutes and strain. One cabbage makes about 2 L. Keeps 3 days in a refrigerator.
 answers: >-
-  Lemon juice and vinegar turn pink or red. Baking soda turns blue or green. Dish soap may change only slightly, since many brands are nearly neutral.
+  Question 1: lemon juice and vinegar.
+  Question 2: baking soda. Dish soap may change only slightly, since many brands are nearly neutral.
   Question 3: it fizzed, and the color moved back toward purple.

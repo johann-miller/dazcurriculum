@@ -13,10 +13,12 @@ materials:
 
 steps:
   - Fill the tub with water about 8 cm deep.
-  - Fold one foil square into a boat.
-  - Float it and add pennies one at a time.
-  - Count the pennies when it sinks.
+  - Fold one foil square into a boat. Pinch the corners so that they do not leak.
+  - Float the boat. Add pennies one at a time and count aloud.
+  - Write down the count when the boat sinks.
   - Use the second square to make a better boat.
+
+figure: A foil boat with tall sides floats on water and carries pennies.
 
 results:
   label: Boat
@@ -26,9 +28,10 @@ results:
 questions:
   - Which boat held more?
   - Was it wide or narrow? Were the sides tall or short?
-  - Why does a flat boat hold more than a foil ball?
+  - Would a ball of foil hold pennies? Why not?
 
-notes: Dry spilled water at once.
+notes: Show how to pinch a corner. Dry spilled water at once. Dry the pennies and count them back in.
 answers: >-
   Question 1: usually the wide boat with tall sides.
-  Question 3: a wide boat pushes aside more water, and the water pushes back up on it.
+  Question 2: a wide, flat bottom and sides with no gaps work best.
+  Question 3: no. A wide boat pushes aside more water, and the water pushes back up on it.

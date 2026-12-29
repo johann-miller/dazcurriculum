@@ -9,16 +9,18 @@ materials:
   - { item: plastic-comb, qty: 1 }
   - { item: cloth-wool, qty: 1 }
   - { item: cup-paper, qty: 1 }
-  - { item: pushpin, qty: 1 }
+  - { item: pushpin, qty: 1, shared: true }
   - { item: tub, qty: 1 }
   - { item: paper-towel, qty: 2 }
 
 steps:
-  - Poke a small hole near the bottom of the cup.
-  - Hold a finger on the hole and fill the cup.
-  - Let the water run into the tub in a thin stream.
-  - Rub the comb on the cloth 20 times. Hold it near the stream. Do not touch the water.
-  - Try a thicker stream and fewer rubs.
+  - Cover the hole with a finger and fill the cup. Hold it over the tub.
+  - Let the water run in a thin stream. Hold the comb near it without rubbing it first.
+  - Rub the comb on the cloth 5 times. Hold it near the stream, without touching the water.
+  - Do the same with 20 rubs. Count aloud.
+  - Refill the cup and let the next person try.
+
+figure: A water faucet.
 
 results:
   label: How much did it bend?
@@ -30,8 +32,10 @@ questions:
   - What did more rubbing change?
   - What happened if the comb got wet?
 
-notes: A sink faucet with a thin stream works better if one is available.
+notes: One person holds the cup and another holds the comb. A sink faucet with a thin stream works better if one is available. Dry the comb if it gets wet. Dry spilled water at once.
+prepare: Poke a small hole near the bottom of each cup with the pushpin. Try it once; it works poorly on humid days.
 answers: >-
+  None for no rubs, a little for 5 and more for 20.
   Question 1: it bent toward the comb.
-  Question 2: more rubbing gave more charge, so the water bent more.
-  Question 3: the charge was lost and the water stopped bending.
+  Question 2: the water bent more.
+  Question 3: the water stopped bending until the comb was dried and rubbed again.

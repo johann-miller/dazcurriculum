@@ -35,6 +35,9 @@ questions:
   - "Which metal is oxidized: copper or zinc?"
 
 notes: Hold the stack straight with dry fingers. Rinse and dry the coins and washers afterward. Pour the liquid down the sink.
+
+figure: "A stack of two cells. From the bottom: washer, damp disc, penny, washer, damp disc, penny."
+
 answers: >-
   Question 1: about 0.7 to 0.9 V. The LED should light with 3 or more cells.
   Question 2: it connects the cells to each other and makes a short circuit around them.

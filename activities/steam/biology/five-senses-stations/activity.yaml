@@ -13,11 +13,13 @@ materials:
   - { item: close-up-picture, qty: 3, shared: true }
 
 steps:
-  - "Touch: reach in each bag. Guess the object."
-  - "Hearing: shake each cup. Guess what is inside."
+  - "Touch: reach in each bag without looking. Guess the object."
+  - "Hearing: shake each closed cup. Guess what is inside."
   - "Smell: sniff each cotton ball cup. Guess the smell."
   - "Sight: look at each close-up picture. Guess the object."
-  - Check your guesses.
+  - Check the answers at each station. Count how many you got right.
+
+figure: An open hand.
 
 results:
   label: Station
@@ -30,7 +32,7 @@ questions:
   - What sense did we not use, and why?
 
 notes: >-
-  Taste is omitted for allergy reasons. Scents: vanilla, cinnamon, lemon, mint; exclude nut extracts.
+  Lead the group from station to station, or have one adult at each. Taste is omitted for allergy reasons. Scents: vanilla, cinnamon, lemon, mint; exclude nut extracts. Ask about scent allergies first.
 prepare: >-
   For the room: put one object in each of 3 bags. Put rice, coins, paper clips and a cork in 4 closed cups. Put a scented cotton ball in each of 4 more cups. Print 3 close-up pictures. About 15 minutes; the sets are reusable.
 answers: >-
