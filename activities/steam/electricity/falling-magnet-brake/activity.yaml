@@ -3,6 +3,9 @@ title: Falling Magnet Brake
 bands: [high]
 minutes: 30
 
+context: Drop a magnet down a copper pipe and it drifts down as if through honey, although
+  copper isn't magnetic. The same effect stops roller coasters without anything touching.
+  Today you will measure it.
 objective: Show that a moving magnet creates currents that oppose its motion.
 
 materials:

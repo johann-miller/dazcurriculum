@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A battery pushes charge around a circuit. The size of the push is the voltage, and the
+    amount of charge flowing each second is the current. A bulb resists the flow, and the
+    energy it takes from the charge comes out as light and heat.
+  - In a series circuit there is one path, so the same current goes through both bulbs.
+    They have to share the voltage, so each gets about half the push and is dimmer. If you
+    remove one bulb, the only path is broken and everything stops.
+  - "In a parallel circuit each bulb has its own path to the battery. Each one gets the
+    full voltage and is about as bright as a single bulb. If you remove one, the other
+    path is still complete. There is a cost: the battery supplies twice the current, so it
+    runs down faster."
+connections:
+  - Homes are wired in parallel. If too many things run at once, the total current gets
+    too high and a breaker shuts the circuit off.
+  - Two batteries in a flashlight are usually in series, so their voltages add up.
+  - A switch has to be in series with the thing it controls.
+history:
+  - Thomas Edison's company opened the Pearl Street Station in New York City on September
+    4, 1882. It burned coal to make electricity, and it started with 82 customers and 400
+    lamps. By 1884 it had more than 500 customers and 10,000 lamps. Each customer could
+    turn lamps on and off without affecting the others, because the lamps were in
+    parallel. The station burned down in 1890.
+vocabulary:
+  - term: Series circuit
+    meaning: a circuit with only one path.
+  - term: Parallel circuit
+    meaning: a circuit with more than one path.
+  - term: Voltage
+    meaning: how hard a battery pushes charge, in volts.
+  - term: Current
+    meaning: how much charge flows each second, in amps.
+  - term: Resistance
+    meaning: how much something holds back the current.
+pictures:
+  - file: companion-water.tex
+    alt: Two diagrams. In series, one path runs through both bulbs. In parallel, the path
+      splits in two, with one bulb on each branch.
+    caption: Follow the arrows. In series there is one path. In parallel there are two.
+  - file: companion-pearl.jpg
+    alt: A drawing of a brick building with tall chimneys and a horse-drawn carriage in front.
+    caption: The Pearl Street Station in New York City.
+    credit: Earl Morter
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:PearlStreetStation.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Series_and_parallel_circuits
+  - https://en.wikipedia.org/wiki/Pearl_Street_Station

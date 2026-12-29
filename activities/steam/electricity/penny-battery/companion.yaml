@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Each cell has two metals and an electrolyte. Zinc holds its electrons less tightly
+    than copper does. At the washer, zinc atoms are oxidized: Zn becomes Zn2+ and leaves
+    two electrons behind. The electrons can reach the penny only through the outside
+    circuit, and that flow is the current. At the copper surface, hydrogen ions from the
+    vinegar take the electrons and form hydrogen gas."
+  - The voltage depends on the metals and the liquid, not on the size of the coin. Bigger
+    discs supply more current at the same voltage. In a stack, each cell adds its push to
+    the one below, so the voltage grows in proportion to the number of cells.
+  - Measured voltages are usually a little lower than the sum. Every cell has internal
+    resistance, bubbles of hydrogen cover the copper, and liquid that runs down the side
+    connects the cells to each other. That is why the discs should be damp and not
+    dripping.
+connections:
+  - A 9 V battery is a stack too. Inside are six cells of 1.5 V.
+  - Fuel cells in some buses and spacecraft are stacks of flat cells in series.
+  - Steel bolts in aluminum boats corrode quickly in salt water, because two metals and an
+    electrolyte make an unwanted battery.
+history:
+  - Luigi Galvani had found that a frog's leg twitched when it touched two metals, and he
+    thought the electricity came from the animal. Alessandro Volta showed that the frog
+    was only a wet conductor. He replaced it with paper soaked in salt water, and stacked
+    many pairs of metal discs.
+  - He announced his "pile" in 1800. Within weeks, William Nicholson and Anthony Carlisle
+    used one to split water into hydrogen and oxygen. In 1807 the elements sodium and
+    potassium were isolated with the same tool.
+vocabulary:
+  - term: Cell
+    meaning: two electrodes and an electrolyte. A battery is several cells together.
+  - term: Electrolyte
+    meaning: a liquid with ions that can carry charge.
+  - term: Oxidation
+    meaning: the loss of electrons.
+  - term: Reduction
+    meaning: the gain of electrons.
+  - term: Internal resistance
+    meaning: the resistance inside the battery itself.
+pictures:
+  - file: companion-series.tex
+    alt: A graph of voltage against number of cells. The points rise along a straight line.
+    caption: Each cell adds about 0.8 V. A red LED needs about 1.8 V.
+  - file: companion-volta.jpg
+    alt: A portrait of Alessandro Volta in formal dress.
+    caption: Alessandro Volta (1745-1827). The volt is named after him.
+    credit: Unknown artist, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Alessandro_Volta.jpeg
+sources:
+  - https://en.wikipedia.org/wiki/Voltaic_pile
+  - https://en.wikipedia.org/wiki/Alessandro_Volta
+  - https://en.wikipedia.org/wiki/Luigi_Galvani
+  - https://en.wikipedia.org/wiki/Galvanic_cell

@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The path and the loop are two ends of one circuit with a gap between them. While the
+    loop hangs in the air, the circuit is open. When it touches the path, metal meets
+    metal, current flows, and the buzzer sounds. The game is really a switch that you are
+    trying not to close.
+  - The tape at the ends is an insulator, so the loop can rest there quietly. The handle
+    can be made of wood for the same reason.
+  - Why is it so hard? Your muscles are never perfectly still, and they shake about ten
+    times a second. Your brain also needs around a fifth of a second to see a mistake and
+    react. If you move slowly, you have time to correct it. A smaller loop leaves less
+    room for error.
+connections:
+  - Touch lamps, elevator buttons and phone screens also sense a touch with electricity,
+    but in a different way.
+  - Security systems use circuits that report when a contact opens or closes.
+  - Surgeons train on machines with sensors that count every slip.
+history:
+  - According to one account, the buzz wire game was invented in 1953 in Yorkshire,
+    England. John Waddington asked his friend Bob Scrimshaw for a game for his garden
+    party. It was such a hit that Waddington's company went on to sell it.
+vocabulary:
+  - term: Circuit
+    meaning: a complete path for electric current.
+  - term: Sensor
+    meaning: something that detects a change, such as a touch.
+  - term: Insulator
+    meaning: a material that does not let electricity through.
+  - term: Reaction time
+    meaning: the time between seeing something and responding to it.
+  - term: Buzzer
+    meaning: a part that turns electricity into sound.
+pictures:
+  - file: companion-game.tex
+    alt: A curved wire path with a loop around it. The battery and buzzer connect the path and
+      the loop.
+    caption: The circuit is complete only when the loop touches the path.
+  - file: companion-game-photo.jpg
+    alt: A man guides a small loop along a bent wire while two people watch.
+    caption: A wire loop game at a conference.
+    credit: visualpun.ch
+    license: CC BY-SA 2.0
+    source: https://commons.wikimedia.org/wiki/File:Wire_Loop_Game.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Wire_loop_game
+  - https://en.wikipedia.org/wiki/Reaction_time_(mental_chronometry)
+  - https://en.wikipedia.org/wiki/Switch

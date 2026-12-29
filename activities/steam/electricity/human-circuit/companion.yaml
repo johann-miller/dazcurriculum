@@ -1,0 +1,46 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Electricity needs a path that goes all the way around, with no gaps. Your body has a
+    lot of salty water in it, so a tiny bit of electricity can go through you. When you
+    hold both ends of the stick, you close the loop. The stick feels that tiny bit and
+    turns on its lights and sound.
+  - When everyone holds hands, the loop goes through the whole group. It even works with
+    many people! When one pair lets go, there is a gap. Electricity cannot cross it, so
+    the stick turns off.
+  - Letting go is just like turning off a light switch. A switch opens a gap in the path.
+  - The toy uses so little electricity that you cannot feel it. The electricity in a wall
+    outlet is much, much stronger. Never touch it!
+connections:
+  - Touch screens can feel your finger because your body carries electricity.
+  - Your heart and brain use tiny bits of electricity all the time.
+  - Some lamps turn on when you touch them.
+history:
+  - In 1746 in France, Jean-Antoine Nollet asked about 200 monks to stand in a huge
+    circle, holding pieces of iron wire between them. Then he sent electricity through the
+    wire and the monks. They all jumped at almost the same time! It showed him that
+    electricity moves very, very fast. It also hurt, so nobody should do that today. Your
+    toy does not hurt at all.
+vocabulary:
+  - term: Circuit
+    meaning: a path for electricity that goes all the way around.
+  - term: Closed
+    meaning: with no gaps.
+  - term: Open
+    meaning: with a gap.
+  - term: Switch
+    meaning: something that opens and closes a circuit.
+pictures:
+  - file: companion-circle.tex
+    alt: Dots for people joined in a ring with the stick at the top. One ring is closed. The
+      other has a gap.
+    caption: "Closed loop: it lights. A gap: it stops."
+  - file: companion-nollet.jpg
+    alt: A painting of a man in a white wig and a dark coat.
+    caption: Jean-Antoine Nollet, a teacher who loved electric tricks.
+    credit: Maurice Quentin de La Tour
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Maurice-Quentin_de_La_Tour_-_Abb%C3%A9_Nollet_-_HUW_5_-_Bavarian_State_Painting_Collections.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Jean-Antoine_Nollet
+  - https://en.wikipedia.org/wiki/Electrical_network
+  - https://en.wikipedia.org/wiki/Leyden_jar

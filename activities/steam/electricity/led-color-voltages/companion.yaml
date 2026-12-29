@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Light comes in packets called photons. A photon's energy depends only on its color: E
+    = hc / wavelength, or 1240 / wavelength if you use nanometers and electron volts. Blue
+    light has a short wavelength, so its photons carry more energy."
+  - In an LED, electrons drop across an energy gap, and each drop can release one photon.
+    The size of the gap depends on the material and sets the color. An electron pushed by
+    2 volts carries 2 electron volts of energy, so the voltage across a lit LED should be
+    close to the photon energy in eV.
+  - "Close, but not equal. Some voltage is lost to resistance in the LED, and heat
+    supplies a little of the energy. At a small current, red LEDs often measure slightly
+    below their photon energy and blue ones slightly above. Green is the odd one: many
+    green LEDs are made of the same type of material as blue ones and need nearly the same
+    voltage."
+connections:
+  - White LED lamps are blue LEDs with a yellow-glowing coating. The mixture looks white.
+  - "Solar cells are LEDs in reverse: photons go in, and voltage comes out."
+  - Ultraviolet photons carry enough energy to damage skin cells. Red photons do not,
+    however bright the light is.
+history:
+  - In 1905 Albert Einstein proposed that light comes in packets, to explain why light can
+    knock electrons out of metal only above a certain frequency. He received the 1921
+    Nobel Prize for it.
+  - Red LEDs were available in the 1960s, but a bright blue one took about 30 years more.
+    Shuji Nakamura, working at a small company in Japan, succeeded in 1993. He shared the
+    2014 Nobel Prize in Physics with Isamu Akasaki and Hiroshi Amano.
+vocabulary:
+  - term: Photon
+    meaning: a single packet of light.
+  - term: Wavelength
+    meaning: the length of one full wave. For light, it sets the color.
+  - term: Electron volt (eV)
+    meaning: the energy one electron gains from 1 volt.
+  - term: Band gap
+    meaning: the energy an electron must cross in a semiconductor.
+  - term: Semiconductor
+    meaning: a material that conducts better than an insulator but not as well as a metal.
+pictures:
+  - file: companion-gap.tex
+    alt: Two energy diagrams. An electron falls across a small gap and gives red light. An
+      electron falls across a large gap and gives blue light.
+    caption: A bigger energy gap makes photons with more energy.
+  - file: companion-nakamura.jpg
+    alt: A photograph of Shuji Nakamura.
+    caption: Shuji Nakamura, one of three winners of the 2014 Nobel Prize in Physics.
+    credit: MEXT (Japan), via Wikimedia Commons
+    license: CC BY 4.0
+    source: https://commons.wikimedia.org/wiki/File:Shuji_Nakamura_Nobel.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Light-emitting_diode
+  - https://en.wikipedia.org/wiki/Shuji_Nakamura
+  - https://en.wikipedia.org/wiki/Photoelectric_effect
+  - https://en.wikipedia.org/wiki/Photon

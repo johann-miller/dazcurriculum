@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Electricity needs a path that goes all the way around, from the battery to the bulb
+    and back. Your tester has a gap in the path. When you touch an object with both clips,
+    the object fills the gap. If electricity can go through it, the bulb lights.
+  - Metals let electricity through easily. We call them conductors. Metal has tiny charged
+    pieces that are free to move. In plastic, wood and rubber, those pieces are stuck in
+    place. We call these things insulators.
+  - Both kinds are useful. The metal in a wire carries the electricity. The plastic around
+    it keeps the electricity in, and keeps you safe.
+connections:
+  - The plug on a lamp has metal prongs to carry electricity and a plastic part for you to
+    hold.
+  - Birds can sit on a power line because the electricity has no path through them to the
+    ground. People must never go near one!
+  - Your body has salty water in it, so electricity can go through you. That is why wall
+    outlets are dangerous.
+history:
+  - About 300 years ago in England, Stephen Gray noticed that electricity could move from
+    one thing to another. He tried a stick of wood, an ivory ball and very long strings.
+    Then he made a discovery. Metal wire carried electricity very well, but silk thread
+    did not. So he hung his long strings from silk, to keep the electricity from leaking
+    away.
+vocabulary:
+  - term: Conductor
+    meaning: something that lets electricity through.
+  - term: Insulator
+    meaning: something that does not let electricity through.
+  - term: Metal
+    meaning: a hard, shiny material, such as iron or copper.
+  - term: Circuit
+    meaning: a path for electricity that goes all the way around.
+pictures:
+  - file: companion-wire.tex
+    alt: A wire cut open. The metal in the middle is labeled conductor, and the plastic around
+      it is labeled insulator.
+    caption: Inside a wire. The metal carries electricity, and the plastic keeps it in.
+sources:
+  - https://en.wikipedia.org/wiki/Stephen_Gray_(scientist)
+  - https://en.wikipedia.org/wiki/Electrical_conductor
+  - https://en.wikipedia.org/wiki/Insulator_(electricity)

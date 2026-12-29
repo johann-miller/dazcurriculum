@@ -3,6 +3,9 @@ title: Nail Electromagnet
 bands: [middle]
 minutes: 30
 
+context: A scrapyard crane picks up a whole car with a magnet, then lets it go with the
+  flip of a switch. You can't do that with a refrigerator magnet. Today you will build a
+  magnet that turns on and off.
 objective: Find how the number of turns changes the strength of an electromagnet.
 
 materials:

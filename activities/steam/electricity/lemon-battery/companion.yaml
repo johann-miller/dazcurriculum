@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A battery needs two different metals and a liquid that carries charge. Here the metals
+    are copper and the zinc coating on the nail. The liquid is lemon juice, which is an
+    acid.
+  - Zinc gives up electrons more easily than copper does. At the nail, zinc atoms leave
+    some electrons behind and dissolve into the juice. The electrons travel through the
+    wire to the copper. In the juice, charged particles called ions move and complete the
+    circuit.
+  - So the energy comes from the zinc, which is slowly used up. The lemon is only the path
+    between the metals. A potato or salt water works too.
+  - In series, the voltages add up, and four pieces reach more than 3 V. But a lemon can
+    supply only a tiny current, usually less than a thousandth of an amp. That is why the
+    LED is so dim. A flashlight battery can supply hundreds of times more.
+connections:
+  - Coating steel with zinc is called galvanizing, after Galvani. The zinc corrodes first
+    and protects the steel.
+  - Rechargeable batteries use an outside current to push the reaction backward.
+  - Used batteries still contain metals and chemicals, so they should be recycled and not
+    thrown in the trash.
+history:
+  - "In 1780 the Italian doctor Luigi Galvani found that the legs of a dead frog twitched
+    when a spark struck them. He came to believe that animals contained their own
+    electricity. Alessandro Volta checked the experiments and disagreed: the electricity
+    came from the two metals touching the frog. The two men argued respectfully."
+  - To prove his point, Volta left out the frog. In 1800 he described a stack of metal
+    discs and salty cloth, the first battery. Both men had found something, because nerves
+    really do use electricity.
+vocabulary:
+  - term: Battery
+    meaning: something that turns chemical energy into electricity.
+  - term: Electrode
+    meaning: one of the two metals in a battery.
+  - term: Electrolyte
+    meaning: a liquid that carries charge.
+  - term: Electron
+    meaning: a tiny particle with a negative charge.
+  - term: Ion
+    meaning: an atom or group of atoms with a charge.
+pictures:
+  - file: companion-cell.tex
+    alt: A piece of lemon with a zinc nail and a copper strip in it. Electrons move through
+      the wire from the nail to the copper.
+    caption: Electrons go through the wire from zinc to copper. Ions move through the juice.
+  - file: companion-galvani.jpg
+    alt: A painting of Luigi Galvani, a man with gray hair.
+    caption: Luigi Galvani (1737-1798), whose frogs led to the battery.
+    credit: Unidentified painter
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Luigi_Galvani,_oil-painting.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Lemon_battery
+  - https://en.wikipedia.org/wiki/Luigi_Galvani
+  - https://en.wikipedia.org/wiki/Alessandro_Volta

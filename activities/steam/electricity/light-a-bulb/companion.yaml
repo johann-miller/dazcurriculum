@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Electricity must travel in a loop. It leaves one end of the battery, goes through the
+    bulb and comes back to the other end. If there is a gap anywhere, nothing happens.
+  - "A bulb has two metal parts for the electricity: the tip at the bottom and the metal
+    side. Electricity goes in one and out the other. In between it goes through a very
+    thin wire called a filament. The filament gets so hot that it glows!"
+  - If you touch the wire to both ends of the battery and leave out the bulb, the
+    electricity takes that easy path. The wire gets hot, and the bulb stays dark. That is
+    called a short circuit. Let go right away if that happens.
+connections:
+  - Older light bulbs in homes work this way. They get very hot, so never touch one that
+    is on.
+  - A toaster has wires that glow red when electricity goes through them.
+  - Most new bulbs are LEDs. They have no hot wire, and they use much less electricity.
+history:
+  - Many people worked on light bulbs. Joseph Swan made one in England. Thomas Edison, who
+    was born in Milan, Ohio, made a very good one in 1879.
+  - Lewis Latimer found a better way to make the filament, the part that glows. His
+    parents had escaped from slavery before he was born. He taught himself to draw
+    machines, and he also drew the plans for the first telephone patent.
+vocabulary:
+  - term: Battery
+    meaning: something that stores energy and pushes electricity through a circuit.
+  - term: Circuit
+    meaning: a path for electricity that goes all the way around.
+  - term: Filament
+    meaning: the thin wire in a bulb that glows.
+  - term: Short circuit
+    meaning: a path that skips the bulb. It can get hot.
+pictures:
+  - file: companion-loop.tex
+    alt: A battery standing up with a bulb on top. A wire goes from the bottom of the battery
+      to the side of the bulb. Arrows show the loop.
+    caption: One way that works. Follow the arrows around the loop.
+  - file: companion-latimer.jpg
+    alt: An old photograph of Lewis Latimer, a man with glasses.
+    caption: Lewis Latimer (1848-1928) made better light bulbs.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Lewis_latimer.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Lewis_Howard_Latimer
+  - https://en.wikipedia.org/wiki/Incandescent_light_bulb
+  - https://en.wikipedia.org/wiki/Thomas_Edison

@@ -3,6 +3,9 @@ title: Build a Switch
 bands: [middle]
 minutes: 30
 
+context: Every light, game and doorbell needs a way to turn on and off. A switch is the
+  simplest invention that lets people control electricity. Today you will design one that
+  solves a problem.
 objective: Design a switch that solves a problem.
 
 materials:

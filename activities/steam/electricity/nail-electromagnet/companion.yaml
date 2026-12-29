@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Electricity and magnetism are two sides of the same thing. Whenever current flows
+    through a wire, there is a magnetic field around it. One straight wire makes a weak
+    field. When you wrap the wire into a coil, the fields of all the turns add up. That is
+    why more turns lift more paper clips.
+  - The nail makes it far stronger. Iron contains many tiny magnetic regions that normally
+    point in random directions and cancel out. The field of the coil lines them up, and
+    the whole nail becomes a magnet.
+  - When you disconnect the battery, most of the regions become jumbled again and the
+    clips fall. A few stay lined up, so the nail may stay slightly magnetic.
+connections:
+  - Speakers and headphones use an electromagnet to shake a thin cone, which makes sound.
+  - MRI machines in hospitals use very strong electromagnets to see inside the body.
+  - Some trains float above the track on electromagnets.
+history:
+  - William Sturgeon, an English scientist who had started as a shoemaker's apprentice,
+    showed the first electromagnet in 1825. It was a 200-gram piece of iron that could
+    lift 4 kg. His wire was bare, so he had to keep the turns apart.
+  - In Albany, New York, Joseph Henry covered his wire with insulation so that he could
+    wind it tightly. His magnets were much stronger. In 1831 he used one to ring a bell
+    from far away, an early kind of doorbell.
+vocabulary:
+  - term: Electromagnet
+    meaning: a magnet made by electric current.
+  - term: Current
+    meaning: the flow of electric charge.
+  - term: Coil
+    meaning: wire wound in loops.
+  - term: Core
+    meaning: the piece of iron inside the coil.
+  - term: Magnetic field
+    meaning: the space around a magnet where it can pull.
+pictures:
+  - file: companion-domains.tex
+    alt: Two nails with small arrows inside. When the current is off, the arrows point in
+      random directions. When it is on, they all point the same way.
+    caption: The tiny magnetic regions in the iron, with the current off and on.
+  - file: companion-henry.jpg
+    alt: An old photograph of Joseph Henry, an older man in a dark suit.
+    caption: Joseph Henry (1797-1878), who made electromagnets much stronger.
+    credit: Mathew Brady or Levin Handy
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Joseph_Henry_-_Brady-Handy.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Electromagnet
+  - https://en.wikipedia.org/wiki/William_Sturgeon
+  - https://en.wikipedia.org/wiki/Joseph_Henry

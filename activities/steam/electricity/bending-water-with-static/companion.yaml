@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you rub a comb on cloth, tiny charged pieces move from one to the other. Now the
+    comb has an electric charge. The more you rub, the more charge it gets, up to a point.
+  - Water is made of tiny bits called molecules. Each one has a plus side and a minus
+    side, a little like a magnet. When the charged comb comes near, it pulls on the water,
+    and the stream bends toward it.
+  - If the comb gets wet, the charge runs off into the water. Then it cannot pull anymore.
+    You have to dry it and rub it again.
+connections:
+  - A sock can stick to your shirt when it comes out of the dryer. That is the same kind
+    of pull.
+  - Some machines clean smoke by giving the dust a charge. Then the dust sticks to metal
+    plates.
+  - Lightning is a very big spark. Tall buildings have metal rods on top that lead it
+    safely to the ground.
+history:
+  - More than 250 years ago, Benjamin Franklin said that lightning is electricity. He had
+    an idea for testing it in a storm. In 1752 a scientist in France tried it with a tall
+    iron rod, and sparks came out of it! Franklin also worked on the lightning rod, which
+    protects buildings. Never try this yourself. It is very dangerous.
+vocabulary:
+  - term: Static electricity
+    meaning: electric charge that stays in one place.
+  - term: Charge
+    meaning: what makes things pull or push with electricity.
+  - term: Molecule
+    meaning: a very tiny bit of something, like water.
+  - term: Stream
+    meaning: water that flows in a line.
+pictures:
+  - file: companion-bend.tex
+    alt: A stream of water falls from a cup and bends toward a comb with minus signs.
+    caption: The charged comb pulls the water toward it.
+  - file: companion-franklin.jpg
+    alt: A painting of Benjamin Franklin, a man with long gray hair and a gray coat.
+    caption: Benjamin Franklin studied electricity and lightning.
+    credit: Joseph-Siffred Duplessis
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Static_electricity
+  - https://en.wikipedia.org/wiki/Benjamin_Franklin
+  - https://en.wikipedia.org/wiki/Lightning_rod

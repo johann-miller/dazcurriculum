@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "In a series circuit the same current flows through both resistors: I = V / (R1 + R2).
+    The voltage across R2 is I x R2, which gives V x R2 / (R1 + R2). In words, each
+    resistor gets a share of the voltage equal to its share of the total resistance."
+  - Check the extremes. If R2 is tiny, it gets almost none of the voltage. If R2 is huge,
+    it gets nearly all. Equal resistors split it in half.
+  - A photoresistor is made of a semiconductor. In the dark few electrons are free to
+    move, so its resistance is high. Light frees more of them, and the resistance drops.
+    As R2, it gets a larger share of the voltage in the dark. A transistor or a chip can
+    then switch on a lamp when the voltage passes a set value.
+  - Your measurements will differ slightly from the predictions. Resistors are usually
+    accurate to 5%, and the battery's voltage falls as it is used.
+connections:
+  - Phones dim their screens in dark rooms with a light sensor.
+  - Thermostats, car fuel gauges and digital scales use sensors whose resistance changes
+    with heat, position or force.
+  - A volume knob is a voltage divider you can turn.
+  - Voltage dividers waste energy as heat, so they are used for signals and not to power
+    things.
+history:
+  - Willoughby Smith worked on telegraph cables under the sea. For his tests he needed
+    something with a high resistance, and he chose rods of selenium. The readings kept
+    changing. He could have thrown the rods away. When he investigated, he found that they
+    conducted far better in bright light. He reported it in 1873, and light sensors grew
+    out of that strange result.
+vocabulary:
+  - term: Series
+    meaning: connected one after the other, so the same current flows through each part.
+  - term: Voltage divider
+    meaning: two resistors in series that split a voltage.
+  - term: Photoresistor
+    meaning: a resistor whose resistance drops in light.
+  - term: Semiconductor
+    meaning: a material whose ability to conduct can change a lot.
+  - term: Tolerance
+    meaning: how far a part may differ from its stated value.
+pictures:
+  - file: companion-share.tex
+    alt: Three bars show how 9 volts is shared between R1 and R2. Half and half for equal
+      resistors, about a third and two thirds for 2.2 kilohms, and a small and a large
+      part for 10 kilohms.
+    caption: How 9 V is shared when R1 is 1 kilohm. The dark part is R2.
+  - file: companion-smith.jpg
+    alt: A portrait of Willoughby Smith, a man with a beard.
+    caption: Willoughby Smith (1828-1891).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Willoughby_Smith.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Voltage_divider
+  - https://en.wikipedia.org/wiki/Willoughby_Smith
+  - https://en.wikipedia.org/wiki/Photoresistor

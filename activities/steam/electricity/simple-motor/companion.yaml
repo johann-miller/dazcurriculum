@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A wire that carries current in a magnetic field feels a force at right angles to both.
+    In your coil, current flows one way across the top and the other way across the
+    bottom, so the two sides are pushed in opposite directions. Together they make a
+    torque that turns the coil.
+  - You can also think of the coil as an electromagnet. Its poles are pulled toward the
+    opposite pole of the magnet. But once they line up, the coil would stop there, or
+    swing back.
+  - That is the reason for the half-sanded end. For half of each turn, bare wire touches
+    the pin and current flows. For the other half, the coating blocks the current, and the
+    coil coasts past the point where it would be pulled back. This simple on-off switch
+    does the job of a commutator. In most real DC motors, the commutator reverses the
+    current and does not just stop it, so the coil is pushed during the whole turn.
+connections:
+  - Electric cars run many motors backward when braking. The motor becomes a generator and
+    recharges the battery.
+  - The vibration in a phone comes from a tiny motor.
+  - "A generator in a power station is a motor in reverse: something turns the coil, and
+    current comes out."
+history:
+  - Michael Faraday had little schooling. At 14 he was apprenticed to a bookbinder, and he
+    read the books he bound. On September 3, 1821, in the basement of the Royal
+    Institution in London, he made a wire circle around a magnet in a pool of mercury. It
+    was the first motion of this kind produced by electricity.
+  - It could not do useful work, but it proved the idea. Practical motors followed over
+    the next decades. (Mercury is poisonous. Nobody should repeat the original.)
+vocabulary:
+  - term: Torque
+    meaning: a turning force.
+  - term: Commutator
+    meaning: a rotating switch that controls the current in a motor.
+  - term: Magnetic field
+    meaning: the region where a magnet or a current exerts a force.
+  - term: Electromagnet
+    meaning: a magnet made by electric current.
+  - term: Generator
+    meaning: a machine that turns motion into electricity.
+pictures:
+  - file: companion-torque.tex
+    alt: The coil seen from the end, above a magnet. The force pushes the top wire one way and
+      the bottom wire the other way.
+    caption: The coil seen from the side. Current flows into the page at the top (x) and out
+      at the bottom (dot).
+  - file: companion-faraday.jpg
+    alt: A photograph of Michael Faraday, an older man with white hair.
+    caption: Michael Faraday (1791-1867).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Electric_motor
+  - https://en.wikipedia.org/wiki/Michael_Faraday
+  - https://en.wikipedia.org/wiki/Commutator_(electric)

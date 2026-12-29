@@ -3,6 +3,9 @@ title: Voltage Divider Dimmer
 bands: [high]
 minutes: 30
 
+context: How does a street light know when it is dark? Two resistors share the voltage of
+  a battery, and one of them can sense light. Today you will predict that voltage and then
+  build the sensor.
 objective: Predict and measure how two resistors share a voltage, then build a light sensor.
 
 materials:

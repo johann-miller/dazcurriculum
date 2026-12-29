@@ -3,6 +3,7 @@ title: Penny Battery
 bands: [high]
 minutes: 30
 
+context: In 1800, a stack like this one gave the world its first steady electric current.
 objective: Build a battery from coins and washers, and relate its voltage to the number of cells.
 
 materials:

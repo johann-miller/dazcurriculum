@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Everything is made of tiny pieces, much too small to see. Some of them carry an
+    electric charge. When you rub a balloon on cloth, some tiny charged pieces move from
+    the cloth to the balloon. Now the balloon has extra charge.
+  - A charged balloon pulls on things that have no extra charge, like paper, cereal and a
+    can. The can moves the most easily because it is light and round, so it rolls.
+  - Two balloons rubbed on the same cloth have the same kind of charge. Things with the
+    same kind push each other away. Things with different kinds pull together.
+  - The charge stays still on the balloon for a while. "Static" means staying still. In
+    damp air the charge leaks away, so this works best on a dry day.
+connections:
+  - Clothes stick together when they come out of the dryer, because they rubbed on each
+    other.
+  - Lightning is a giant spark of static electricity from a cloud.
+  - Dust sticks to a TV screen because the screen has a little charge.
+history:
+  - More than 2,500 years ago, a Greek thinker named Thales knew that amber could pull on
+    light things. Amber is a hard, yellow stone made from very old tree sap. The Greek
+    word for amber is "elektron". That is where we got the word "electricity"!
+vocabulary:
+  - term: Static electricity
+    meaning: electric charge that stays in one place.
+  - term: Charge
+    meaning: what makes things pull or push with electricity.
+  - term: Attract
+    meaning: to pull closer.
+  - term: Repel
+    meaning: to push away.
+pictures:
+  - file: companion-charges.tex
+    alt: Two balloons with minus signs push apart. A balloon with minus signs and a cloth with
+      plus signs pull together.
+    caption: "Same charge: they push apart. Different charge: they pull together."
+  - file: companion-thales.jpg
+    alt: A stone head of a man with a beard.
+    caption: An old stone head that is said to show Thales.
+    credit: Sailko
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Arte_romana,_testa_di_talete_di_mileto,_II_sec..JPG
+sources:
+  - https://en.wikipedia.org/wiki/Static_electricity
+  - https://en.wikipedia.org/wiki/Thales_of_Miletus
+  - https://en.wikipedia.org/wiki/Amber

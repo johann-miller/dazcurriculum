@@ -3,6 +3,8 @@ title: Light a Bulb
 bands: [elementary]
 minutes: 30
 
+context: You flip a switch, and the light comes on. But how does a bulb really work? Today
+  you have one battery, one wire and one bulb. Can you make it light up?
 objective: Find a way to light a bulb with one battery and one wire.
 
 materials:

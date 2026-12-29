@@ -3,6 +3,9 @@ title: Simple Motor
 bands: [high]
 minutes: 30
 
+context: Electric motors spin fans, power tools, trains and the wheels of electric cars.
+  All of them work by the same principle as the one you will build today from wire, a
+  magnet and a battery.
 objective: Build a working motor and explain what makes it turn.
 
 materials:

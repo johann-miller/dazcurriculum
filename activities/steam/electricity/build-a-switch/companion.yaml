@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A switch is a gap that you can open and close. When it is closed, metal touches metal,
+    the path is complete, and current flows. When it is open, air fills the gap, and air
+    is a good insulator.
+  - "Where you put it matters. A switch must be in the loop, in line with the bulb. If you
+    connect it across the battery, closing it makes a short circuit: the current skips the
+    bulb, and the wires get hot."
+  - Think about what should close the gap. A pressure mat has two pieces of foil kept
+    apart by a sponge with holes, and a foot pushes them together. A door alarm can work
+    the other way around, by letting two contacts touch when something is pulled away.
+    Good designs also spring back by themselves.
+  - Testing five times shows whether a design is reliable. A switch that works once is a
+    demonstration. One that works every time is a product.
+connections:
+  - A refrigerator has a switch that the door presses, which turns off the light.
+  - Cars check with switches whether doors are closed and seat belts are fastened.
+  - A computer chip contains billions of tiny switches called transistors.
+history:
+  - In the 1840s, people began sending messages over long wires. Alfred Vail, who worked
+    with Samuel Morse, invented the first telegraph key, a switch pressed by hand to send
+    short and long signals. Morse himself had been a portrait painter before he turned to
+    the telegraph.
+  - In 1937 a student named Claude Shannon showed in his master's thesis that networks of
+    switches can do logic and arithmetic. Modern computers are built on that idea.
+vocabulary:
+  - term: Switch
+    meaning: a part that opens and closes a circuit.
+  - term: Open circuit
+    meaning: a circuit with a gap, so no current flows.
+  - term: Closed circuit
+    meaning: a complete circuit.
+  - term: Short circuit
+    meaning: a path with almost no resistance that skips the bulb.
+  - term: Prototype
+    meaning: a first version, made to be tested.
+pictures:
+  - file: companion-mat.tex
+    alt: Two pictures of a pressure mat. With no weight, a sponge keeps two sheets of foil
+      apart. With a foot on it, the foil touches through a hole.
+    caption: A pressure mat from the side. A step closes the gap.
+  - file: companion-key.jpg
+    alt: A metal lever with a round black knob on a small base.
+    caption: A telegraph key is a switch for sending messages.
+    credit: Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:J38TelegraphKey.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Switch
+  - https://en.wikipedia.org/wiki/Telegraph_key
+  - https://en.wikipedia.org/wiki/Samuel_Morse
+  - https://en.wikipedia.org/wiki/Claude_Shannon

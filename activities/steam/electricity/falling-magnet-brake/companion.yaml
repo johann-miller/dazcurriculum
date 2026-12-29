@@ -1,0 +1,55 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A changing magnetic field makes electric current flow in a nearby conductor. This is
+    electromagnetic induction. As the magnet falls, the field in each ring of the pipe
+    changes, and circular currents called eddy currents flow in the metal.
+  - "Those currents make magnetic fields of their own. Lenz's law gives their direction:
+    they always oppose the change that caused them. The pipe below the magnet pushes up on
+    it, and the pipe above pulls up on it."
+  - The faster the magnet moves, the stronger the currents and the force. The magnet
+    speeds up only until the force equals its weight. After that it falls at a steady
+    terminal speed. That is why a longer pipe takes proportionally longer.
+  - Energy is conserved. The magnet loses height without gaining speed, so its potential
+    energy becomes electrical energy and then heat. The pipe warms up, but far too little
+    to feel.
+  - The nut is not a magnet, so it makes no changing field, and plastic cannot carry
+    current. Both controls fall freely.
+connections:
+  - Many roller coasters stop with magnets and metal fins. The brakes work even if the
+    power fails.
+  - An eddy current brake gets weaker as things slow down, so it cannot hold anything
+    still. Trains need friction brakes as well.
+  - Induction stoves make eddy currents in the pan itself. The pan heats up, not the stove.
+  - Recycling plants use spinning magnets to throw aluminum cans out of the trash.
+history:
+  - Michael Faraday discovered induction in 1831. In the following years Emil Lenz, a
+    physicist born in what is now Estonia, worked out the rule for the direction of the
+    current. He also found, independently of James Joule, the law for the heat made by a
+    current.
+vocabulary:
+  - term: Induction
+    meaning: making a voltage with a changing magnetic field.
+  - term: Eddy current
+    meaning: a loop of current inside a piece of metal.
+  - term: Lenz's law
+    meaning: an induced current opposes the change that caused it.
+  - term: Terminal speed
+    meaning: the steady speed reached when the forces balance.
+  - term: Control
+    meaning: a test that shows what happens without the effect being studied.
+pictures:
+  - file: companion-rings.tex
+    alt: A magnet falling in a pipe. A ring of current below it pushes up and a ring above it
+      pulls up.
+    caption: Currents in the pipe, below and above the magnet, both hold it back.
+  - file: companion-lenz.jpg
+    alt: A portrait of Emil Lenz.
+    caption: Emil Lenz (1804-1865).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Heinrich_Friedrich_Emil_Lenz.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Eddy_current_brake
+  - https://en.wikipedia.org/wiki/Emil_Lenz
+  - https://en.wikipedia.org/wiki/Lenz's_law
+  - https://en.wikipedia.org/wiki/Michael_Faraday

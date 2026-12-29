@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The dough has salt and water in it. Together they let electricity through. The clay
+    has oil in it and no salty water, so it stops electricity.
+  - When the two balls of dough are apart, the only way across is through the light. So
+    the light is on. When the balls touch, the electricity has an easier path. It goes
+    straight through the dough and skips the light. The light goes out! A wall of clay
+    blocks that path, and the light comes back on.
+  - Your light is an LED. It is like a one-way street. Electricity can go in the long leg
+    and out the short leg, but not the other way.
+connections:
+  - LEDs are in traffic lights, flashlights, TVs and car lights.
+  - Salty sea water also lets electricity through. That is one reason to stay out of the
+    water in a thunderstorm.
+  - Doctors use small sticky pads with a salty gel to feel the electricity made by your
+    heart.
+history:
+  - In 1962, an American scientist named Nick Holonyak made one of the first LEDs that
+    people could see. It was red. His parents were immigrants, and his father worked in a
+    coal mine. It took about 30 more years for others to make a bright blue one. With
+    blue, LEDs could finally make white light!
+vocabulary:
+  - term: LED
+    meaning: a small light that uses very little electricity.
+  - term: Conductor
+    meaning: something that lets electricity through.
+  - term: Insulator
+    meaning: something that does not let electricity through.
+  - term: Salt
+    meaning: small white grains that also help water carry electricity.
+pictures:
+  - file: companion-paths.tex
+    alt: Two pictures. When the dough balls are apart, the path goes through the light. When
+      they touch, the path goes straight through the dough.
+    caption: "Apart: the path goes through the light. Touching: the path skips it."
+  - file: companion-leds.jpg
+    alt: Three small lights shining red, green and blue.
+    caption: Red, green and blue LEDs.
+    credit: PiccoloNamek
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:RBG-LED.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Light-emitting_diode
+  - https://en.wikipedia.org/wiki/Nick_Holonyak
+  - https://en.wikipedia.org/wiki/Electrolyte

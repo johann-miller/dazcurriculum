@@ -3,6 +3,9 @@ title: LED Color Voltages
 bands: [high]
 minutes: 30
 
+context: LEDs of different colors need different voltages, and the reason goes to the
+  heart of quantum physics. Today you will measure how much energy it takes to make one
+  particle of light.
 objective: Use LEDs to relate the color of light to its energy.
 
 materials:

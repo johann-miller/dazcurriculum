@@ -3,6 +3,9 @@ title: Pencil Line Resistors
 bands: [high]
 minutes: 30
 
+context: A pencil line conducts electricity. That makes it a resistor you can draw, in any
+  length and width you like. Today you will use it to find the rule that engineers use to
+  size every wire.
 objective: Find how the resistance of a conductor depends on its length and width.
 
 materials:

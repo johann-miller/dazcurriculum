@@ -3,6 +3,8 @@ title: Steady Hand Game
 bands: [middle]
 minutes: 30
 
+context: One tiny slip and the buzzer goes off! This game tests your nerves, but it also
+  shows how a circuit can sense a touch. Today you will build it and then try to beat it.
 objective: Build a game that detects a touch by closing a circuit.
 
 materials:

@@ -3,6 +3,9 @@ title: Paper Circuits
 bands: [middle]
 minutes: 30
 
+context: Inside every phone, game controller and calculator is a flat board with thin
+  copper lines in place of wires. Today you will make your own version with paper and
+  copper tape.
 objective: Make a card that lights up when a corner is pressed.
 
 materials:

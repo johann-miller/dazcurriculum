@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "The copper tape does the job of a wire. Current leaves the + side of the battery,
+    follows the tape to the long leg of the LED, goes through it, and returns along the
+    other piece of tape to the - side. The folded corner is a switch: pressing it closes
+    the last gap."
+  - An LED is a diode, a one-way valve for current. If it is turned around, no current
+    flows. Unlike a small bulb, it has no hot wire. It makes light directly as charge
+    crosses the boundary between two materials.
+  - Why bend the tape and not cut it? The glue under the tape conducts poorly, so each
+    joint between two pieces is a weak spot. Engineers call this a high-resistance
+    connection. One long strip is more reliable.
+connections:
+  - Circuit boards can have many layers, with copper lines crossing over each other
+    without touching.
+  - Flexible circuits, like your paper one, fold inside cameras, hearing aids and phones.
+  - Keyboards often have two plastic sheets with printed lines. Pressing a key pushes them
+    together, just like your corner.
+history:
+  - Early radios were wired by hand, one wire at a time. Paul Eisler, an engineer from
+    Vienna who had also worked for a printer, left Austria for England in 1936. He was
+    Jewish, and he could not get work as an engineer at home. In England he had the idea
+    of printing the connections in copper on a board.
+  - At first few companies were interested. That changed in the Second World War, when the
+    United States used printed circuits in fuzes for shells. After the war they spread to
+    almost everything electronic.
+vocabulary:
+  - term: Circuit board
+    meaning: a flat board with copper lines that connect electronic parts.
+  - term: LED
+    meaning: light-emitting diode, a part that lights when current passes through it.
+  - term: Diode
+    meaning: a part that lets current flow in only one direction.
+  - term: Switch
+    meaning: a part that opens and closes a circuit.
+  - term: Conduct
+    meaning: to let electricity flow.
+pictures:
+  - file: companion-board.jpg
+    alt: A green circuit board covered with small parts and thin lines.
+    caption: The circuit board of a DVD player.
+    credit: Raimond Spekking
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:SEG_DVD_430_-_Printed_circuit_board-4276.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Printed_circuit_board
+  - https://en.wikipedia.org/wiki/Paul_Eisler
+  - https://en.wikipedia.org/wiki/Light-emitting_diode

@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Resistance is how strongly something opposes current. Electrons drifting through
+    graphite keep scattering, and each centimeter adds the same amount of opposition. So
+    resistance is proportional to length, and your graph is a straight line.
+  - Width works the other way. A bar twice as wide is like two bars side by side. Each
+    carries its own current, so twice as much flows and the resistance is halved. In
+    general R = (resistivity x length) / (width x thickness). Resistivity is a property of
+    the material.
+  - Your line may miss the origin. Even at zero length, there is resistance where the
+    probe touches the paper. The slope of the line avoids that problem, because it depends
+    only on the graphite.
+  - The largest error is the thickness, which you cannot measure. A darker bar is thicker
+    and has less resistance. Two bars shaded differently cannot be compared fairly.
+connections:
+  - Power lines are thick to keep their resistance, and the energy lost as heat, low.
+  - A long, thin extension cord with a heater on it can overheat. That is why cords list a
+    maximum current.
+  - Volume knobs and sliders often move a contact along a strip of carbon, just like your
+    probe on the bar.
+  - Strain gauges measure the bending of bridges with thin strips whose resistance changes
+    as they stretch.
+history:
+  - Pencil "lead" has no lead in it. It is graphite, a form of carbon, mixed with clay.
+  - Georg Ohm was a German school teacher who built his own equipment. In 1827 he
+    published the relationship between voltage, current and resistance. His college did
+    not appreciate the work, and he resigned. Recognition came years later, and today both
+    the law and the unit of resistance carry his name.
+vocabulary:
+  - term: Resistance
+    meaning: how strongly something opposes current, in ohms.
+  - term: Resistivity
+    meaning: the resistance of a material, apart from its shape.
+  - term: Proportional
+    meaning: changing by the same factor. Its graph is a straight line through zero.
+  - term: Graphite
+    meaning: a form of carbon that conducts electricity.
+  - term: Contact resistance
+    meaning: resistance where two conductors touch.
+pictures:
+  - file: companion-bars.tex
+    alt: Two bars of the same length. The wide one has two current arrows and the narrow one
+      has one.
+    caption: Twice the width, twice the room for current, half the resistance.
+  - file: companion-ohm.jpg
+    alt: A portrait of Georg Ohm.
+    caption: Georg Simon Ohm (1789-1854).
+    credit: Unknown artist
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Georg_Simon_Ohm_(1789-1854).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance
+  - https://en.wikipedia.org/wiki/Georg_Ohm
+  - https://en.wikipedia.org/wiki/Pencil

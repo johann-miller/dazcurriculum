@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[->] (0,0)--(5,0) node[midway,below=10pt] {number of cells}; \draw[->] (0,0)--(0,3.2) node[midway,above=22pt,rotate=90] {volts};
+\foreach \n in {1,2,3,4,6} {\fill (\n*0.75,\n*0.48) circle (0.09); \node[below] at (\n*0.75,0) {\n};}
+\draw[densely dashed] (0,0)--(4.7,3.0); \draw[densely dotted] (0,1.08)--(4.8,1.08) node[pos=0.92,below] {red LED}; \foreach \v in {1,2,3,4,5} \draw (-0.08,\v*0.6)--(0.08,\v*0.6) node[left=5pt] {\v};
+\end{tikzpicture}
