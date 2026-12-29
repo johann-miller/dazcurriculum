@@ -1,0 +1,50 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Distances in space are so large that kilometers are awkward. Astronomers use the
+    astronomical unit, or AU. One AU is the distance from Earth to the Sun, about 150
+    million km. Pluto is about 40 AU from the Sun, so on 1 m of tape, Earth is only 2.5 cm
+    from the Sun.
+  - Look at where your planets ended up. Four of them are crowded into the first few
+    centimeters. After Mars there is a big jump, and the gaps between the outer planets
+    are huge. By chance, folding in half puts most planets close to their true places.
+  - Pictures in books usually show the planets evenly spaced, and much too large. There is
+    no way to fix that on one page. At the scale of your tape, the Sun would be about as
+    wide as a grain of fine sand, and Earth would be too small to see.
+connections:
+  - Sunlight takes about 8 minutes to reach Earth, but about 5 and a half hours to reach
+    Pluto.
+  - A radio message to a rover on Mars takes between 3 and 22 minutes, so no one can steer
+    it live.
+  - Voyager 1 is the farthest object people have ever made. It is more than 170 AU away.
+    On your scale, that is more than 4 meters from the Sun.
+history:
+  - New Horizons left Earth in January 2006 and was one of the fastest spacecraft ever
+    launched. It still took nine and a half years to reach Pluto. In July 2015 it flew
+    past and sent back the first close pictures.
+  - Voyager 1 was launched in 1977. In 2012 it became the first spacecraft to leave the
+    region filled by the Sun's wind and enter interstellar space.
+vocabulary:
+  - term: Astronomical unit (AU)
+    meaning: the distance from Earth to the Sun, about 150 million km.
+  - term: Scale model
+    meaning: a copy in which every distance is shrunk by the same amount.
+  - term: Asteroid belt
+    meaning: the region between Mars and Jupiter where most asteroids orbit.
+  - term: Dwarf planet
+    meaning: a round object that orbits the Sun but shares its path with others, such as Pluto.
+pictures:
+  - file: companion-scale.tex
+    alt: A line from the Sun to Pluto. Jupiter, Saturn, Uranus, Neptune and Pluto are spread
+      out, and Mercury to Mars are crowded at the left end.
+    caption: True distances from the Sun, in AU. The four inner planets all fit in the small box.
+  - file: companion-pluto.jpg
+    alt: Pluto against black space, with a large pale heart-shaped plain.
+    caption: Pluto, photographed by New Horizons in 2015.
+    credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research
+      Institute/Alex Parker
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png
+sources:
+  - https://en.wikipedia.org/wiki/Solar_System
+  - https://en.wikipedia.org/wiki/New_Horizons
+  - https://en.wikipedia.org/wiki/Voyager_1

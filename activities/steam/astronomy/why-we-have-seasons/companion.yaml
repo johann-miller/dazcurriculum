@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Earth's axis is tilted by about 23.4 degrees, and it keeps pointing the same way as
+    Earth goes around the Sun. In June the northern half leans toward the Sun, and in
+    December it leans away. That is why you kept the tilt the same when you lit your ball
+    from the other side.
+  - Tilt matters because of the angle of the light. When the Sun is high, a beam lands on
+    a small area and heats it strongly. When the Sun is low, the same beam is spread over
+    a larger area, so each square gets less. At 30 degrees your light covered about twice
+    as many squares, so each square got about half as much. That is what winter sunlight
+    is like in Ohio.
+  - Tilt also changes the length of the day. In Columbus, the Sun is up for about 15 hours
+    in late June but only about 9 hours in late December. Stronger light for longer adds
+    up to summer.
+  - When it is summer in Ohio, it is winter in Australia. If distance caused the seasons,
+    both halves of Earth would have summer at the same time.
+connections:
+  - Solar panels are tilted so that sunlight hits them as directly as possible.
+  - Near the equator the Sun is high all year, so the temperature changes little from
+    month to month.
+  - The hottest weeks usually come after the longest day in June, because land and water
+    take time to warm up.
+history:
+  - People have followed the Sun's yearly path for thousands of years. Serpent Mound in
+    southern Ohio is an earthwork 411 meters long, built by Native Americans before
+    Europeans arrived. Its head lines up with the sunset on the longest day of the year.
+    Researchers published that finding in 1987.
+vocabulary:
+  - term: Axis
+    meaning: the imaginary line that Earth spins around.
+  - term: Tilt
+    meaning: how far something leans.
+  - term: Solstice
+    meaning: the longest or the shortest day of the year.
+  - term: Hemisphere
+    meaning: half of Earth, such as the northern half.
+  - term: Equator
+    meaning: the imaginary line around the middle of Earth.
+pictures:
+  - file: companion-seasons.tex
+    alt: The Sun in the middle, with Earth on each side. The axis is tilted the same way both
+      times, so the northern half leans toward the Sun in June and away in December.
+    caption: The axis points the same way all year. N marks the northern half. (Not to scale.)
+  - file: companion-serpent-mound.jpg
+    alt: A long, winding, grass-covered earth mound in the shape of a snake, seen from above.
+    caption: Serpent Mound in Adams County, Ohio, seen from the air.
+    credit: Timothy A. Price and Nichole I., via Wikimedia Commons
+    license: CC BY 2.5
+    source: https://commons.wikimedia.org/wiki/File:Serpent_Mound_(aerial_view).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Season
+  - https://en.wikipedia.org/wiki/Serpent_Mound

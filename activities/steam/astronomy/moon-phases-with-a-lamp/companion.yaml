@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The Moon does not make its own light. The Sun shines on it, just like the lamp shines
+    on your ball. One half of the Moon is always lit, and the other half is always dark.
+  - The Moon travels around Earth. As it moves, we see its bright half from different
+    sides. When the Moon is between us and the Sun, the bright side faces away from us, so
+    the Moon looks dark. That is a new Moon. When we are between the Moon and the Sun, we
+    see the whole bright side. That is a full Moon.
+  - The shapes in between are called phases. It takes about 29 and a half days to go from
+    one full Moon to the next.
+connections:
+  - Some calendars follow the Moon. The word "month" comes from the word "moon".
+  - A bright Moon helps people and animals see at night.
+  - You can sometimes see the Moon in the daytime. Look for it in a clear blue sky!
+history:
+  - About 2,500 years ago, a Greek thinker named Anaxagoras worked out what causes
+    eclipses. An eclipse happens when Earth or the Moon gets in the way of the Sun's
+    light. He also said that the Moon is made of rock and earth, like our own world. Many
+    people found that hard to believe.
+vocabulary:
+  - term: Moon
+    meaning: the ball of rock that travels around Earth.
+  - term: Phase
+    meaning: one of the shapes the Moon seems to have.
+  - term: New Moon
+    meaning: when the side we see is dark.
+  - term: Full Moon
+    meaning: when the whole side we see is bright.
+  - term: Reflect
+    meaning: to bounce light back, as a mirror does.
+pictures:
+  - file: companion-phases.tex
+    alt: Earth in the middle and the Moon at four places around it. The side of each Moon that
+      faces the Sun is bright.
+    caption: The side facing the Sun is always the bright side. What we see depends on where
+      the Moon is.
+  - file: companion-full-moon.jpg
+    alt: The full Moon against a black sky, with light and dark areas.
+    caption: A full Moon. The dark patches are flat plains of old lava.
+    credit: Achituv
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Lunar_phase
+  - https://en.wikipedia.org/wiki/Anaxagoras

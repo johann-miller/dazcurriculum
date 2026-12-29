@@ -1,0 +1,60 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - White light is a mixture of colors. The grating has thousands of tiny parallel lines
+    that send each color off at a slightly different angle, so the mixture spreads out
+    into a spectrum. The narrow slit keeps the colors from overlapping.
+  - A hot, dense object, such as the filament of an incandescent bulb, gives off every
+    color. Its spectrum is continuous. A thin, glowing gas gives off only certain colors,
+    which show up as separate bright lines. This is what you see from a fluorescent lamp,
+    which contains mercury vapor.
+  - The lines come from electrons. In an atom, electrons can have only certain energies.
+    When one drops to a lower energy, it gives off light of one exact color. Every element
+    has its own set of energies, so every element has its own pattern of lines, like a bar
+    code.
+  - Starlight shows the pattern in reverse. Light from the hot interior passes through
+    cooler gas on the way out, and each element there absorbs its own colors. That leaves
+    dark lines. Astronomers match those lines to patterns measured in the lab.
+connections:
+  - Crime labs, factories and water-testing labs use spectra to identify unknown
+    substances.
+  - The James Webb Space Telescope looks for the lines of water and carbon dioxide in the
+    air of planets around other stars.
+  - Lines that are shifted toward red or blue show how fast a star is moving away from us
+    or toward us.
+history:
+  - In 1814 Joseph von Fraunhofer mapped hundreds of dark lines in sunlight. In 1868 a
+    yellow line was seen in the Sun's spectrum that matched no known element. It was named
+    helium, after the Greek word for the Sun. It was not found on Earth until 1895.
+  - In 1925 Cecilia Payne used spectra to show that stars are mostly hydrogen and helium.
+    Most experts believed that stars had the same mix as Earth, and a leading astronomer,
+    Henry Norris Russell, called her result "spurious". A few years later he reached the
+    same conclusion himself. In 1956 she became the first woman to chair a department at
+    Harvard.
+vocabulary:
+  - term: Spectrum
+    meaning: light spread out into its colors.
+  - term: Diffraction grating
+    meaning: a surface with many fine lines that spreads light into a spectrum.
+  - term: Continuous spectrum
+    meaning: one with every color and no gaps.
+  - term: Emission line
+    meaning: a bright line at one exact color, given off by a glowing gas.
+  - term: Absorption line
+    meaning: a dark line where a gas has removed one color.
+pictures:
+  - file: companion-spectra.tex
+    alt: Three strips. The first is evenly shaded, the second is dark with a few bright lines,
+      and the third is bright with dark lines in the same places.
+    caption: The same element makes bright lines when it glows and dark lines when it absorbs.
+  - file: companion-payne.jpg
+    alt: A black and white photograph of Cecilia Payne-Gaposchkin.
+    caption: Cecilia Payne-Gaposchkin (1900-1979).
+    credit: Smithsonian Institution/Science Service, restored by Adam Cuerden, via Wikimedia
+      Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Cecilia_Helena_Payne-Gaposchkin_(1900-1979)_-_Science_Service.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin
+  - https://en.wikipedia.org/wiki/Fraunhofer_lines
+  - https://en.wikipedia.org/wiki/Helium
+  - https://en.wikipedia.org/wiki/Emission_spectrum

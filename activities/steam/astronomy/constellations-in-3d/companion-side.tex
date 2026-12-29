@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=0.052cm,y=0.8cm,font=\scriptsize]
+\draw[->] (0,0)--(132,0); \fill (0,0) circle (2.5pt) node[below=2pt] {Earth};
+\foreach \x in {40,80,120} \draw (\x,0.08)--(\x,-0.08) node[below] {\x};
+\foreach \d/\h/\n in {80/0.35/Merak,81/0.7/Megrez,83/1.05/Phecda,83/1.4/Alioth,83/1.75/Mizar} {\fill (\d,\h) circle (1.6pt); \node[left] at (\d,\h) {\n};}
+\fill (104,0.7) circle (1.6pt) node[above] {Alkaid}; \fill (123,0.7) circle (1.6pt) node[above] {Dubhe};
+\end{tikzpicture}

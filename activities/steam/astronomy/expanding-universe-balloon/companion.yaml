@@ -1,0 +1,60 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you inflated the balloon, no dot moved across the rubber. The rubber between the
+    dots stretched. A dot that started twice as far from Home had twice as much rubber in
+    between, so it moved away twice as much. That is why your graph is close to a straight
+    line through zero.
+  - The same is true for galaxies. Space between them stretches, and more space in between
+    means a faster separation. In symbols, v = H x d, where v is speed, d is distance and
+    H is the Hubble constant. Its value is about 70 km/s for every megaparsec, and 1
+    megaparsec is 3.26 million light-years.
+  - Pick any other dot as Home and you get the same pattern. Every dot sees all the others
+    move away, and none is the center. In the same way, there is no center of the universe
+    inside space.
+  - The balloon has limits. Only its surface stands for space, squeezed down to two
+    dimensions. The air inside and the room outside stand for nothing. Also, your drawn
+    dots grow with the balloon, but real galaxies do not, because gravity holds them
+    together.
+connections:
+  - Light traveling through stretching space is stretched too, toward red. This redshift
+    is how the speeds of galaxies are measured.
+  - "Running the expansion backward leads to a hot, dense beginning about 13.8 billion
+    years ago: the Big Bang."
+  - A loaf of raisin bread rising in the oven is another good model. Every raisin moves
+    away from every other raisin.
+history:
+  - Georges Lemaître, a Belgian priest and physicist, published the idea of an expanding
+    universe in 1927. He later recalled Albert Einstein telling him, "Your calculations
+    are correct, but your physics is abominable."
+  - In 1929 Edwin Hubble confirmed from observations that more distant galaxies move away
+    faster. Lemaître went on to propose that everything began as a "primeval atom", an
+    early form of the Big Bang theory. Today the law is officially called the
+    Hubble-Lemaître law, after both of them.
+vocabulary:
+  - term: Galaxy
+    meaning: a huge group of stars, gas and dust held together by gravity.
+  - term: Hubble's law
+    meaning: the farther away a galaxy is, the faster it moves away.
+  - term: Redshift
+    meaning: the stretching of light to longer, redder wavelengths.
+  - term: Megaparsec
+    meaning: 3.26 million light-years.
+  - term: Big Bang
+    meaning: the hot, dense beginning of the universe as we know it.
+pictures:
+  - file: companion-hubble.tex
+    alt: A graph of speed against distance. The points lie near a straight line that starts at
+      zero.
+    caption: "Hubble's law: twice the distance, twice the speed. Your graph should have the
+      same shape."
+  - file: companion-lemaitre.jpg
+    alt: A black and white photograph of Georges Lemaître in a priest's collar and round
+      glasses.
+    caption: Georges Lemaître (1894-1966) in about 1930.
+    credit: Unknown photographer, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:GLemaitre30.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre
+  - https://en.wikipedia.org/wiki/Edwin_Hubble
+  - https://en.wikipedia.org/wiki/Hubble's_law

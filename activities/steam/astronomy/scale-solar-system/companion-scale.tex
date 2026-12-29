@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.165,font=\scriptsize]
+\draw (0,0)--(39.5,0); \fill (0,0) circle (0.5);
+\foreach \x/\n in {5.2/Jupiter,9.6/Saturn,19.2/Uranus,30/Neptune,39.5/Pluto} {\fill (\x,0) circle (0.35); \node[rotate=60,anchor=west] at (\x,0.8) {\n}; \node[below] at (\x,-0.6) {\x};}
+\draw (-0.9,-0.9) rectangle (2.1,0.9); \node[rotate=60,anchor=west] at (0.3,1.2) {Sun to Mars};
+\end{tikzpicture}

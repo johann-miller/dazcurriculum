@@ -3,6 +3,8 @@ title: Cardboard Spectroscope
 bands: [high]
 minutes: 30
 
+context: No one has ever scooped up a piece of a star, yet we know what stars are made of.
+  The answer is hidden in their light. Today you will build the tool that reads it.
 objective: Build a spectroscope and use it to tell light sources apart.
 
 materials:

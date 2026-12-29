@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\shade[left color=gray!15,right color=gray!55] (0,2.4) rectangle (6,3); \draw (0,2.4) rectangle (6,3); \node[anchor=west] at (0,3.25) {hot, dense object: continuous};
+\fill[black!85] (0,1.2) rectangle (6,1.8); \node[anchor=west] at (0,2.05) {glowing gas: bright lines};
+\shade[left color=gray!15,right color=gray!55] (0,0) rectangle (6,0.6); \draw (0,0) rectangle (6,0.6); \node[anchor=west] at (0,0.85) {star: dark lines};
+\foreach \x in {0.8,1.5,3.1,5.2} {\draw[white,line width=1.5pt] (\x,1.2)--(\x,1.8); \draw[line width=1.5pt] (\x,0)--(\x,0.6);}
+\end{tikzpicture}

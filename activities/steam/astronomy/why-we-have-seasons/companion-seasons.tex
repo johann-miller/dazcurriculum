@@ -1,0 +1,5 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw (0,0) circle (0.55) node {Sun};
+\foreach \x/\m in {-2.7/June,2.7/December} {\draw[fill=white] (\x,0) circle (0.7); \draw[thick] ($(\x,0)+(66.6:1.1)$)--($(\x,0)+(246.6:1.1)$); \draw[densely dashed] ($(\x,0)+(156.6:0.7)$)--($(\x,0)+(-23.4:0.7)$); \node at ($(\x,0)+(66.6:1.35)$) {N}; \node at (\x,-1.5) {\m};}
+\draw[->] (-0.75,0)--(-1.8,0); \draw[->] (0.75,0)--(1.8,0);
+\end{tikzpicture}

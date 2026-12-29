@@ -3,6 +3,9 @@ title: Inverse Square Starlight
 bands: [high]
 minutes: 30
 
+context: "A bright star in the sky might be close and ordinary, or far away and enormous.
+  To tell which, astronomers need one rule: how light fades with distance. Today you will
+  find that rule by counting squares."
 objective: Discover how light spreads with distance.
 
 materials:

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \y in {-0.9,0,0.9} \draw[->] (-3.4,\y)--(-1.9,\y);
+\node at (-2.7,1.3) {sunlight};
+\fill[gray!55] (0,-1.5) arc (-90:90:1.5) -- cycle; \draw (0,0) circle (1.5);
+\node at (-0.7,0) {day}; \node at (0.75,0) {night};
+\draw[->,thick] (-0.5,-1.85) .. controls (-0.2,-2) and (0.2,-2) .. (0.5,-1.85);
+\end{tikzpicture}

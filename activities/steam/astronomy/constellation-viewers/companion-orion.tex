@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=0.9,font=\footnotesize]
+\coordinate (b) at (-1,1.7); \coordinate (l) at (0.75,1.5); \coordinate (z) at (-0.35,-0.15); \coordinate (n) at (0,0.03); \coordinate (m) at (0.35,0.22); \coordinate (s) at (-0.7,-1.75); \coordinate (r) at (1.15,-1.5); \coordinate (h) at (-0.05,2.35);
+\draw[gray] (b)--(l)--(m)--(n)--(z)--(b) (z)--(s)--(r)--(m) (b)--(h)--(l);
+\foreach \p/\q in {b/0.1,l/0.075,z/0.08,n/0.08,m/0.07,s/0.07,r/0.11,h/0.045} \fill (\p) circle (\q);
+\node[left=2pt] at (b) {shoulder}; \node[right=2pt] at (l) {shoulder}; \node[right=5pt] at (m) {belt}; \node[left=2pt] at (s) {foot}; \node[right=2pt] at (r) {foot}; \node[above] at (h) {head};
+\end{tikzpicture}

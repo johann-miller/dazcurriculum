@@ -1,0 +1,58 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Hold up a finger and look at it with one eye, then with the other. It seems to jump
+    against the background. That jump is called parallax. The closer your finger, the
+    bigger the jump, so the size of the jump tells you the distance.
+  - In the activity, your two sighting points are like your two eyes. You know one side of
+    the triangle (the baseline) and two angles, and that is enough to calculate the rest.
+    Half of p and half of the baseline make a right triangle, which is why distance = (1
+    m) / tan(p / 2).
+  - The method gets weaker with distance. When p is small, an error of one degree is a big
+    part of it. In this setup it changes the answer by about 3% at 3 m but about 7% at 8
+    m. A longer baseline makes p larger, so the same error matters less.
+  - "For stars, astronomers use the longest baseline they can get: the width of Earth's
+    orbit, about 300 million km. They photograph a star, wait six months until Earth is on
+    the other side of the Sun, and photograph it again. Even so, the angles are tiny. The
+    largest is less than 1/3600 of a degree on each side."
+connections:
+  - Your brain uses the difference between your two eyes to judge depth. Two cameras on a
+    robot or a car can do the same.
+  - Surveyors measure land with triangles in the same way, without crossing rivers or
+    climbing cliffs.
+  - Parallax is the first step of the "distance ladder". Methods for farther objects are
+    checked against it.
+history:
+  - Ancient Greek thinkers knew that if Earth moved, nearby stars should shift. No one
+    could see a shift, and for centuries that was a strong argument that Earth stood
+    still. The truth was that stars are far more distant than anyone had imagined.
+  - "In the 1830s three astronomers finally measured it. In 1838 Friedrich Bessel
+    published a distance for the star 61 Cygni: about 10 light-years, close to today's
+    value of 11.4. The Gaia spacecraft, which observed until January 2025, used the same
+    idea to map the distances of more than a billion stars."
+vocabulary:
+  - term: Parallax
+    meaning: the shift in an object's apparent position when you look from two places.
+  - term: Baseline
+    meaning: the known distance between the two places.
+  - term: Light-year
+    meaning: how far light travels in one year, about 9.5 trillion km.
+  - term: Percent error
+    meaning: the difference from the true value, as a percentage of the true value.
+  - term: Triangulation
+    meaning: finding a distance or position from angles in a triangle.
+pictures:
+  - file: companion-parallax.tex
+    alt: Earth at two places in its orbit, six months apart. Lines from each to a nearby star
+      reach different places among the distant stars.
+    caption: Seen six months apart, a nearby star shifts against the distant ones. (Not to scale.)
+  - file: companion-bessel.jpg
+    alt: A painted portrait of Friedrich Bessel in a dark coat with a medal.
+    caption: Friedrich Bessel, painted in 1839, the year after he published his star distance.
+    credit: Christian Albrecht Jensen
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Bessel_(1839_painting).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Stellar_parallax
+  - https://en.wikipedia.org/wiki/Friedrich_Bessel
+  - https://en.wikipedia.org/wiki/Gaia_(spacecraft)
+  - https://en.wikipedia.org/wiki/61_Cygni

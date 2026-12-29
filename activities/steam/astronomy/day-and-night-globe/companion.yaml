@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Earth is a giant ball that spins like a top. The Sun shines on one half at a time. The
+    half that faces the Sun has day. The other half has night.
+  - Earth takes 24 hours to turn around once. That is one whole day. When Ohio turns
+    toward the Sun, we have morning. When we face the Sun, it is noon. When we turn away,
+    it is evening, and then night.
+  - So when you eat lunch, children on the other side of the world are asleep.
+  - Why don't we feel it? Earth spins smoothly and never stops or jerks. Everything around
+    us moves along with it, even the air.
+connections:
+  - When it is noon in Ohio, it is the middle of the night in China.
+  - That is why there are time zones. Clocks in different places show different times.
+  - Astronauts on the space station go around Earth so fast that they see about 16
+    sunrises every day.
+history:
+  - In 1851 in Paris, Léon Foucault hung a heavy ball on a very long wire from the dome of
+    a big building. The ball swung back and forth. Slowly, the line of its swing seemed to
+    turn. The ball was not turning. The floor was, because Earth was spinning under it!
+    Many science museums have a swinging ball like this today.
+vocabulary:
+  - term: Spin or rotate
+    meaning: to turn around and around.
+  - term: Globe
+    meaning: a ball with a map of Earth on it.
+  - term: Noon
+    meaning: the middle of the day, when the Sun is highest.
+  - term: Time zone
+    meaning: a part of the world where all the clocks show the same time.
+pictures:
+  - file: companion-day-night.tex
+    alt: Earth with sunlight coming from the left. The left half is bright and labeled day.
+      The right half is dark and labeled night.
+    caption: Half of Earth is always in the light. The arrow shows which way Earth turns.
+  - file: companion-terminator.jpg
+    alt: Part of Earth seen from space. Clouds are lit on one side, and the other side fades
+      to black.
+    caption: Earth seen by the Apollo 11 astronauts. You can see the line between day and night.
+    credit: NASA on The Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Apollo_11_Mission_Image_-_View_of_Earth_terminator_(5052744816).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Earth's_rotation
+  - https://en.wikipedia.org/wiki/Foucault_pendulum

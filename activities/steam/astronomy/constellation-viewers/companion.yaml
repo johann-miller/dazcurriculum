@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A constellation is a picture that people see in the stars. The stars are not really
+    joined together. They only look close to each other from here. Some are much farther
+    away than others.
+  - Your cup works because light travels in straight lines. The light goes through each
+    little hole and makes a bright dot on the wall. When you move the cup close to the
+    wall, the picture gets smaller and sharper. When you move back, it gets bigger and
+    blurry.
+  - Stars shine all day and all night. In the daytime the sky is so bright that we cannot
+    see them. When our side of Earth turns away from the Sun, the sky gets dark and the
+    stars show up.
+connections:
+  - Sailors used the stars to find their way at sea before there were maps on phones.
+  - In winter, you can find Orion in the evening sky in Ohio. The Big Dipper can be seen
+    all year.
+  - The Big Dipper points to the North Star. If you walk toward the North Star, you are
+    going north.
+history:
+  - People all over the world made up their own star pictures and stories. Almost 1,900
+    years ago, a man named Ptolemy, who lived in Egypt, wrote a list of 48 constellations.
+  - In 1922, astronomers from many countries agreed on one list for everyone to share. It
+    has 88 constellations, and many of them come from the old list.
+vocabulary:
+  - term: Star
+    meaning: a giant ball of hot, glowing gas. The Sun is a star.
+  - term: Constellation
+    meaning: a picture or pattern that people see in the stars.
+  - term: Astronomer
+    meaning: a scientist who studies space.
+  - term: North Star
+    meaning: a star that stays above the north all night.
+pictures:
+  - file: companion-orion.tex
+    alt: The main stars of Orion. Two stars are his shoulders, three in a row are his belt and
+      two are his feet.
+    caption: Orion, the hunter. Look for the three stars in a row. They are his belt.
+sources:
+  - https://en.wikipedia.org/wiki/Constellation
+  - https://en.wikipedia.org/wiki/Orion_(constellation)
+  - https://en.wikipedia.org/wiki/Ptolemy

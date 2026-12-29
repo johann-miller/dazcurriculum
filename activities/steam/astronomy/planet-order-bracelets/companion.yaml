@@ -1,0 +1,46 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The Sun is a star, and it is in the middle. The planets go around it, each on its own
+    path. Mercury is the closest, so it goes around the fastest. Neptune is the farthest,
+    and it takes 165 years to go around once!
+  - The first four planets, Mercury, Venus, Earth and Mars, are small and rocky. You could
+    stand on them. The next four, Jupiter, Saturn, Uranus and Neptune, are giants. They
+    are made mostly of gas and icy stuff, and they have no hard ground to stand on.
+  - On your bracelet the beads are all the same size and close together. Real planets are
+    very different sizes, and they are very, very far apart.
+connections:
+  - You can see Venus, Mars, Jupiter and Saturn without a telescope. They look like bright
+    stars, but they do not twinkle as much.
+  - Robots with wheels, called rovers, drive around on Mars and send us pictures.
+  - "To remember the order, try: My Very Excited Monkey Just Served Us Noodles."
+history:
+  - People have always known the bright planets, because they can see them. Uranus is hard
+    to spot. In 1781, William Herschel was looking through a telescope he had built
+    himself, and he saw a little round disk. He had found a new planet! His sister
+    Caroline worked with him and found comets of her own.
+  - Neptune was found in 1846. People used math to work out where to look, and there it
+    was.
+  - Pluto used to be called the ninth planet. In 2006, astronomers decided to call it a
+    dwarf planet.
+vocabulary:
+  - term: Planet
+    meaning: a big round world that goes around a star.
+  - term: Solar system
+    meaning: the Sun and everything that goes around it.
+  - term: Orbit
+    meaning: the path a planet takes around the Sun.
+  - term: Telescope
+    meaning: a tool that makes faraway things look bigger and brighter.
+pictures:
+  - file: companion-herschel.jpg
+    alt: A painting of William Herschel, a man with white hair and a dark coat.
+    caption: William Herschel, who discovered Uranus.
+    credit: Lemuel Francis Abbott
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:William_Herschel01.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Solar_System
+  - https://en.wikipedia.org/wiki/William_Herschel
+  - https://en.wikipedia.org/wiki/Caroline_Herschel
+  - https://en.wikipedia.org/wiki/Neptune
+  - https://en.wikipedia.org/wiki/Pluto

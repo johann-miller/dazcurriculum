@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When a planet passes in front of its star, it blocks some of the light. This is called
+    a transit. A graph of brightness over time, a light curve, shows a small dip. The dip
+    repeats once every orbit, so the time between dips is the length of the planet's year.
+  - The depth of the dip gives the size. The light blocked depends on area, and area grows
+    with the square of the width. A ball twice as wide blocks four times as much light.
+    For the same reason, Jupiter would block about 1% of the Sun's light, but Earth less
+    than 0.01%.
+  - Your photoresistor works backward. Its resistance goes up when there is less light, so
+    your graph shows a bump where a real light curve shows a dip.
+  - Your planet is also much too close to the bulb and far too big for it. And a transit
+    happens only if the orbit is lined up edge-on with us. Most are not, so for every
+    planet we see this way, many more go unseen.
+connections:
+  - If a planet has air, some starlight shines through it during a transit. Its spectrum
+    can reveal gases such as water vapor.
+  - Transits help pick out planets that might be the right temperature for liquid water.
+  - Volunteers have found real planets by looking through light curves online, in a
+    project called Planet Hunters.
+history:
+  - The first planet found around a star like the Sun, 51 Pegasi b, was announced in 1995
+    by Michel Mayor and Didier Queloz. They shared the 2019 Nobel Prize in Physics. They
+    did not see a transit. They saw the star wobble as the planet pulled on it.
+  - The first transit was seen in 1999, at a star called HD 209458. NASA's Kepler space
+    telescope, launched in 2009, then watched more than 500,000 stars. By the time it ran
+    out of fuel in 2018, it had discovered more than 2,600 planets.
+vocabulary:
+  - term: Exoplanet
+    meaning: a planet that orbits a star other than the Sun.
+  - term: Transit
+    meaning: when a planet passes in front of its star.
+  - term: Light curve
+    meaning: a graph of brightness over time.
+  - term: Photoresistor
+    meaning: a part whose resistance changes with light.
+  - term: Ratio
+    meaning: a comparison of two amounts by division.
+pictures:
+  - file: companion-transit.tex
+    alt: Above, a planet at three positions as it crosses a star. Below, a graph of brightness
+      that dips while the planet is in front.
+    caption: A transit and its light curve. The deeper the dip, the larger the planet.
+  - file: companion-kepler.jpg
+    alt: "A space telescope: a long tube with solar panels around it."
+    caption: An illustration of the Kepler space telescope.
+    credit: NASA
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Kepler_Space_Telescope_spacecraft_model_2.png
+sources:
+  - https://en.wikipedia.org/wiki/Kepler_space_telescope
+  - https://en.wikipedia.org/wiki/HD_209458_b
+  - https://en.wikipedia.org/wiki/51_Pegasi_b
+  - https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets

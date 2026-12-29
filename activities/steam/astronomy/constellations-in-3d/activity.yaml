@@ -3,6 +3,9 @@ title: Constellations in 3D
 bands: [middle]
 minutes: 30
 
+context: The Big Dipper looks flat, as if its stars were painted on a ceiling. They are
+  not. Today you will build it with real distances and see what it looks like from
+  somewhere else in space.
 objective: Build the Big Dipper to scale and find that its stars are at different distances.
 
 materials:

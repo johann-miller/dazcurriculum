@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "On the flat sheet, the marble rolls straight. When you add a weight, the sheet sags
+    and the marble's path curves toward it. Nothing on the sheet grabs the marble. It
+    simply follows the shape of the surface. In Einstein's theory, planets do something
+    similar: the Sun's mass curves space and time, and the planet follows the curve."
+  - More mass makes a deeper dip and a tighter curve. Near the weight the slope is steep,
+    so the marble goes fastest there. Real planets also move fastest where they are
+    closest to the Sun.
+  - Your marble spirals in because it rubs on the cloth and loses energy. Space is almost
+    empty, so there is nearly nothing to slow a planet down. Earth has been going around
+    the Sun for about 4.5 billion years.
+  - The model has limits. The marble rolls into the dip because Earth's gravity pulls it
+    down, so the model uses gravity to explain gravity. Real space also has three
+    dimensions, and time is bent as well.
+connections:
+  - Satellites stay up because they move sideways so fast that they keep falling around
+    Earth, not into it.
+  - Clocks on GPS satellites run slightly faster than clocks on the ground, because
+    gravity is weaker up there. The system corrects for it. Without that, your phone's map
+    would soon be wrong.
+  - Spacecraft use the "dip" around a planet to speed up and change direction. This is
+    called a gravity assist.
+history:
+  - Newton published his law of gravity in 1687. It worked very well, but Mercury's orbit
+    did not quite match it. In 1915 Einstein's new theory, general relativity, explained
+    Mercury's path exactly.
+  - Einstein's theory also says that moving masses can make ripples in space. On September
+    14, 2015, a hundred years later, the LIGO detectors felt one for the first time. It
+    came from two black holes that had crashed together.
+vocabulary:
+  - term: Mass
+    meaning: how much matter something has.
+  - term: Gravity
+    meaning: the attraction between things that have mass.
+  - term: Orbit
+    meaning: the path of one object around another.
+  - term: Friction
+    meaning: rubbing that slows things down.
+  - term: Black hole
+    meaning: a place where gravity is so strong that not even light can escape.
+pictures:
+  - file: companion-einstein.jpg
+    alt: A black and white portrait of Albert Einstein with white hair and a mustache.
+    caption: Albert Einstein (1879-1955).
+    credit: Oren Jack Turner
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg
+sources:
+  - https://en.wikipedia.org/wiki/General_relativity
+  - https://en.wikipedia.org/wiki/Isaac_Newton
+  - https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves

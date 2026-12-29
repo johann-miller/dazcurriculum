@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - An eclipse is a shadow. In a solar eclipse, the Moon passes between the Sun and Earth,
+    and its shadow falls on us. In a lunar eclipse, Earth is in the middle, and the Moon
+    passes through Earth's shadow.
+  - The Sun is about 400 times wider than the Moon, but it is also about 400 times farther
+    away. That is why they look almost the same size in our sky, and why the Moon can just
+    cover the Sun. The Moon's full shadow is small when it reaches Earth, always less than
+    300 km wide, so only people inside that narrow path see a total eclipse.
+  - The Moon goes around Earth every month. So why don't we get two eclipses a month? The
+    Moon's orbit is tilted by about 5 degrees. Most months the shadows pass above or
+    below, as they did when you raised your Moon 10 cm.
+connections:
+  - Never look at the Sun without eclipse glasses. Even a thin sliver of Sun can damage
+    your eyes.
+  - During a lunar eclipse the Moon often turns red. The only sunlight that reaches it has
+    passed through Earth's air, which lets red light through best.
+  - The next total solar eclipse in the lower 48 states is on August 22, 2044.
+history:
+  - In May 1919, British astronomers traveled to Brazil and to an island off West Africa
+    for a total eclipse. With the Sun covered, they could photograph stars that appeared
+    close to it. The stars seemed slightly out of place, because the Sun's gravity had
+    bent their light. Albert Einstein had predicted exactly that, and the news made him
+    famous.
+vocabulary:
+  - term: Solar eclipse
+    meaning: when the Moon blocks the Sun.
+  - term: Lunar eclipse
+    meaning: when Earth's shadow falls on the Moon.
+  - term: Totality
+    meaning: the few minutes when the Sun is completely covered.
+  - term: Corona
+    meaning: the Sun's thin, glowing outer atmosphere.
+  - term: Umbra
+    meaning: the darkest part of a shadow.
+pictures:
+  - file: companion-tilt.tex
+    alt: The Sun, Earth and the Moon's tilted path. The new Moon is above the line from the
+      Sun to Earth, so its shadow misses.
+    caption: Seen from the side. In most months the new Moon passes above or below the line,
+      and its shadow misses Earth. (Not to scale.)
+  - file: companion-eclipse.jpg
+    alt: The black disk of the Moon covers the Sun, with a white glow around it.
+    caption: The total solar eclipse of April 8, 2024. The glow is the corona, the Sun's outer
+      atmosphere.
+    credit: NASA Headquarters / NASA/Keegan Barber
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080102).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Solar_eclipse
+  - https://en.wikipedia.org/wiki/Lunar_eclipse
+  - https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024
+  - https://en.wikipedia.org/wiki/Solar_eclipse_of_May_29,_1919

@@ -1,0 +1,54 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When we look at the sky, we see direction but not distance. A close, faint star and a
+    far, bright star can look like neighbors. Your model puts back the missing dimension.
+  - "Five of the stars, Mizar, Alioth, Megrez, Phecda and Merak, are all about 80
+    light-years away. They really do belong together: they formed from the same cloud of
+    gas about 400 million years ago, and they still travel through space side by side.
+    Alkaid and Dubhe only happen to lie in the same direction. They are farther away and
+    are moving in different directions."
+  - So the Dipper is an accident of where we are standing. From the side it falls apart.
+    It will also change with time. In tens of thousands of years, the stars will have
+    moved enough that the shape will look different from Earth too.
+  - A light-year is the distance light travels in one year, about 9.5 trillion km. When
+    you look at Dubhe, you see light that left it 123 years ago, in about 1903. That is
+    the year the Wright brothers made their first powered flight.
+connections:
+  - The two stars at the front of the Dipper's bowl, Merak and Dubhe, point to the North
+    Star.
+  - Maps of star distances help astronomers work out how big and how bright stars really
+    are.
+  - Your phone finds its position in a similar way, by combining distances to several
+    satellites.
+history:
+  - In 1989 the European Space Agency launched Hipparcos, a satellite built to measure
+    star positions very exactly. Its catalog of more than 118,200 stars came out in 1997.
+    A later mission, Gaia, measured the sky until January 2025. Its data covers more than
+    a billion objects.
+vocabulary:
+  - term: Light-year
+    meaning: how far light travels in one year, about 9.5 trillion km.
+  - term: Constellation
+    meaning: one of the 88 official regions of the sky, named for a pattern of stars.
+  - term: Asterism
+    meaning: a well-known star pattern that is not an official constellation. The Big Dipper
+      is part of the constellation Ursa Major.
+  - term: Scale
+    meaning: how much smaller a model is than the real thing.
+pictures:
+  - file: companion-side.tex
+    alt: The seven stars placed by distance from Earth. Five are in a group near 80
+      light-years, Alkaid is at 104 and Dubhe is at 123.
+    caption: The Big Dipper sorted by distance from Earth, in light-years. Five stars travel
+      together.
+  - file: companion-hipparcos.jpg
+    alt: A satellite in a large round test chamber lit by bright lamps.
+    caption: The Hipparcos satellite being tested before launch.
+    credit: Michael Perryman
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Hipparcos-testing-estec.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Hipparcos
+  - https://en.wikipedia.org/wiki/Gaia_(spacecraft)
+  - https://en.wikipedia.org/wiki/Ursa_Major_moving_group
+  - https://en.wikipedia.org/wiki/Wright_brothers

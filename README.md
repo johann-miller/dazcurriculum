@@ -41,7 +41,7 @@ the `dummy` line and fill in the fields below.
 | `materials` | Optional. What's in one kit (below) |
 | `results` | Optional. A table to fill in (below) |
 | `bonus`, `questions`, `notes` | Optional. `notes` are for instructors, and are printed on the sheet and in the companion |
-| `prepare` | Optional. Work to do before the session. Only on the website; the sheet says it is there |
+| `prepare` | Optional. Work to do before the session. On the website and in the companion; the sheet says it is there |
 | `answers` | Optional. Answers and expected results. Only on the website, never on the sheet. The companion may explain them |
 | `allergens` | Any of `milk`, `soy`, `wheat`, if a material contains it. Printed on the sheet |
 | `figure` | Optional. Describes the picture for people who can't see it |

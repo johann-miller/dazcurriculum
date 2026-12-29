@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=0.78,font=\footnotesize]
+\coordinate (s) at (0,0); \fill (s) circle (0.08) node[below=3pt] {star};
+\foreach \d/\n in {1/1,2/2,3/3} {\begin{scope}[shift={(1.8*\d,-0.3*\d)}] \foreach \i in {0,...,\n} {\draw (0.3*\i,0.6*\i/2)--(0.3*\i,0.6*\i/2+0.6*\n); \draw (0,0.6*\i)--(0.3*\n,0.6*\i+0.3*\n);} \end{scope} \node at (1.8*\d+0.15*\d,-0.3*\d-0.35) {\d};}
+\draw[gray,densely dashed] (s)--(5.4,-0.9) (s)--(5.4,0.9) (s)--(6.3,1.8);
+\node at (3.6,-1.75) {distance};
+\end{tikzpicture}

@@ -1,0 +1,55 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A comet is a lump of ice, dust and rock, usually a few kilometers across. Far from the
+    Sun it is frozen and dark. When its orbit brings it closer, sunlight warms the ice,
+    and it turns straight into gas. The gas carries dust with it and makes a large, fuzzy
+    cloud around the lump.
+  - Two things push that cloud away from the Sun. Sunlight itself gives a tiny push to the
+    dust. The solar wind, a stream of fast particles from the Sun, sweeps up the gas. Both
+    push outward, so the tail always points away from the Sun, just as your ribbons always
+    blow away from the fan. When a comet is leaving, its tail goes in front!
+  - The closer the comet is to the Sun, the more ice turns to gas and the longer the tail
+    grows. A comet loses material on every trip, and after many trips it can fade away or
+    break apart.
+connections:
+  - Shooting stars often come from comets. When Earth crosses a trail of comet dust, the
+    dust burns up in our air as a meteor shower.
+  - The solar wind also causes the northern lights, when its particles reach the air near
+    Earth's poles.
+  - Halley's Comet comes back about every 76 years. It was last here in 1986 and returns
+    in 2061. How old will you be?
+history:
+  - Comets used to seem unpredictable, and many people feared them. In 1705 Edmond Halley
+    used Newton's laws to show that several comets seen in the past were the same one,
+    coming back again and again. He predicted its return for 1758. It was spotted on
+    December 25 of that year, after his death.
+  - In the 1950s Ludwig Biermann wondered why comet tails always point away from the Sun.
+    He suggested that the Sun gives off a steady stream of particles. Today we call it the
+    solar wind.
+vocabulary:
+  - term: Comet
+    meaning: a lump of ice, dust and rock that orbits the Sun.
+  - term: Nucleus
+    meaning: the solid center of a comet.
+  - term: Solar wind
+    meaning: a stream of tiny particles flowing out from the Sun.
+  - term: Orbit
+    meaning: the path of one object around another.
+  - term: Meteor
+    meaning: a streak of light made by a bit of dust or rock burning up in the air.
+pictures:
+  - file: companion-tail.tex
+    alt: A comet at three places on its curved path around the Sun. At each place its tail
+      points straight away from the Sun.
+    caption: The tail points away from the Sun everywhere on the path.
+  - file: companion-hale-bopp.jpg
+    alt: A comet with a wide pale tail and a narrow blue tail, against stars.
+    caption: Comet Hale-Bopp in 1997. The narrow blue tail is gas, and the wide pale one is dust.
+    credit: E. Kolmhofer and H. Raab, Johannes-Kepler-Observatory, via Wikimedia Commons
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Comet
+  - https://en.wikipedia.org/wiki/Halley's_Comet
+  - https://en.wikipedia.org/wiki/Solar_wind
+  - https://en.wikipedia.org/wiki/Comet_Hale-Bopp

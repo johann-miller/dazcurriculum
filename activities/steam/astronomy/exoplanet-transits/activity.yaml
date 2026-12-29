@@ -3,6 +3,9 @@ title: Exoplanet Transits
 bands: [high]
 minutes: 30
 
+context: Planets around other stars are nearly always too small and faint to photograph.
+  Astronomers find them anyway, by watching a star dim slightly when a planet crosses in
+  front of it. Today you will do the same with a lamp and a ball.
 objective: Detect a model planet by the light it blocks and estimate its size.
 
 materials:

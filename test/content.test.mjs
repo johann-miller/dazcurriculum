@@ -133,6 +133,7 @@ test('a companion has every section, the credit, and the notes of its activity',
 	for (const name of ['Background', 'In real life', 'History', 'Vocabulary', "Instructor's notes"])
 		assert.ok(pdf.includes(`\\companionsection{${name}}`), name);
 	assert.ok(pdf.includes(escape(a.notes)));
+	assert.match(companion({ ...a, prepare: 'Boil the water.' }, 'STEAM'), /Advance preparation:\} Boil the water\./);
 	assert.match(pdf, /\\companioncredit\{.*Public domain/);
 	assert.ok(document(a, 'STEAM').includes(escape(a.context)));
 });

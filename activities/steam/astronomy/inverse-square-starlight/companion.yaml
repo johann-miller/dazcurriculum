@@ -1,0 +1,53 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Light from a small source travels outward in straight lines, so it spreads. At twice
+    the distance, the same light covers a patch twice as wide and twice as tall. That is 4
+    times the area, so each square gets 1/4 of the light. At 3 times the distance it is 9
+    times the area, and 1/9 of the light.
+  - "This is the inverse-square law: brightness is proportional to 1 / distance squared.
+    No light is lost along the way. It is only spread thinner."
+  - Now turn it around. If you know how bright a star really is, and measure how bright it
+    looks, you can calculate its distance. If two stars are identical and one looks 100
+    times dimmer, it must be 10 times farther away, because 10 squared is 100.
+  - A flashlight does not follow the rule at first, because its reflector sends the light
+    out in a narrow beam that spreads slowly.
+connections:
+  - Gravity follows the same rule, and so does the sound of a small source in open air.
+  - Medical and lab workers use it for safety. Standing twice as far from an X-ray source
+    cuts the dose to about a quarter.
+  - Mars is about 1.5 times as far from the Sun as Earth is, so sunlight there is less
+    than half as strong.
+history:
+  - In 1604 Johannes Kepler argued that light from a point spreads out by an
+    inverse-square law. The missing piece was knowing how bright any star truly is.
+  - 'Henrietta Swan Leavitt supplied it. She worked at Harvard as a "computer", measuring
+    stars on glass photographs. In 1912 she showed that certain pulsing stars, called
+    Cepheids, follow a pattern: the slower the pulse, the brighter the star. Time the
+    pulse, and you know the true brightness, and so the distance. After her death, Edwin
+    Hubble used her law to show that the Andromeda Nebula lies far outside our galaxy.'
+vocabulary:
+  - term: Inverse-square law
+    meaning: when distance doubles, strength falls to one quarter.
+  - term: Luminosity
+    meaning: how much light a star really gives off.
+  - term: Apparent brightness
+    meaning: how bright it looks from here.
+  - term: Cepheid
+    meaning: a star that brightens and dims in a regular rhythm.
+  - term: Standard candle
+    meaning: an object whose true brightness is known, used to measure distance.
+pictures:
+  - file: companion-spread.tex
+    alt: Light from a point passes through one square at distance 1, four squares at distance
+      2 and nine squares at distance 3.
+    caption: The same light covers 1, 4 and then 9 squares.
+  - file: companion-leavitt.jpg
+    alt: An old photograph of Henrietta Swan Leavitt with her hair up and a high collar.
+    caption: Henrietta Swan Leavitt (1868-1921), in about 1898.
+    credit: Unknown photographer, via Wikimedia Commons
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt
+  - https://en.wikipedia.org/wiki/Inverse-square_law
+  - https://en.wikipedia.org/wiki/Cepheid_variable

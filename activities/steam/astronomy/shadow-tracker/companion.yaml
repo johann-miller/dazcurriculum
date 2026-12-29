@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A shadow is a dark place where something blocks the light. Your pencil blocks the
+    sunlight, so there is a shadow behind it. The shadow always points away from the Sun.
+  - The Sun seems to move across the sky from east to west. So the shadow moves the other
+    way, from west to east. But the Sun is not really moving around us. Earth is turning,
+    and your pencil is riding along with it.
+  - The shadow also changes length. In the morning the Sun is low, so shadows are long.
+    Around the middle of the day the Sun is high, so shadows are short. In the afternoon
+    they grow long again.
+connections:
+  - Some parks and gardens have a sundial. Look for one and see if it is right!
+  - Trees make long shadows late in the day. That is a good time to find shade.
+  - You can find directions with a shadow. Around the middle of the day in Ohio, shadows
+    point north.
+history:
+  - The oldest sundials we know about are about 3,500 years old. They were made in ancient
+    Egypt and Babylon. People there marked where the shadow fell and used the marks to
+    divide up the day.
+vocabulary:
+  - term: Shadow
+    meaning: a dark place where something blocks the light.
+  - term: Sundial
+    meaning: a clock that uses a shadow to show the time.
+  - term: Gnomon (say NO-mon)
+    meaning: the part of a sundial that makes the shadow.
+  - term: East and west
+    meaning: where the Sun comes up, and where it goes down.
+pictures:
+  - file: companion-shadows.tex
+    alt: Two pictures of a pencil. When the Sun is low, the shadow is long. When the Sun is
+      high, the shadow is short.
+    caption: A low Sun makes a long shadow. A high Sun makes a short one.
+  - file: companion-sundial.jpg
+    alt: A sundial on a building. A metal rod casts a shadow on a dial with hour marks.
+    caption: This sundial is on a very old building in England.
+    credit: Wilson44691
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG
+sources:
+  - https://en.wikipedia.org/wiki/Sundial

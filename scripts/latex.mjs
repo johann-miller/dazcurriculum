@@ -119,7 +119,10 @@ export function companion(a, subjectName) {
 		const credit = p.file.endsWith('.tex') ? '' : `\\companioncredit{${escape(p.credit)}. ${escape(p.license)}.}`;
 		return `\\companionpicture{${image}}{${escape(p.caption)}}{${credit}}`;
 	};
-	const notes = [a.prepare && `\\preparenote{${a.slug}}`, a.notes && escape(a.notes)].filter(Boolean).join('\n');
+	// The sheet only has room to say that there is preparation. Here it is.
+	const notes = [a.prepare && `\\textbf{Advance preparation:} ${escape(a.prepare)}`, a.notes && escape(a.notes)]
+		.filter(Boolean)
+		.join('\\par\n');
 	return `\\documentclass[11pt]{article}
 \\usepackage{stemactivity}
 \\begin{document}

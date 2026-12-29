@@ -24,9 +24,9 @@ steps:
   - Eccentricity e = distance between pins divided by longest width.
 
 results:
-  label: Ellipse
-  columns: [Pin distance (cm), Longest width (cm), e]
-  rows: [2 cm, 6 cm, 9 cm]
+  label: Pin distance (cm)
+  columns: [Longest width (cm), e]
+  rows: [2, 6, 9]
 
 questions:
   - What shape results when e = 0?
