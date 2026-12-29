@@ -1,0 +1,50 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - An unsupported deck works only in bending, and bending is an inefficient way to carry
+    a load. Every cable adds a support partway along, so the deck becomes a series of
+    short spans. The sag of a beam grows very quickly with its length, so shorter spans
+    help a great deal.
+  - Resolve the pull of a cable into two parts. The vertical part holds up the deck. The
+    horizontal part squeezes the deck toward the tower, so the deck is in compression as
+    well. A steeper cable is more efficient, which is why taller towers help.
+  - The cables also pull the tower toward the middle of the bridge. The back cables
+    balance that horizontal pull and carry it to the anchor. Without them, the towers lean
+    in and the cables go slack.
+connections:
+  - In a suspension bridge, such as the Golden Gate, the deck hangs from a big curved
+    cable. In a cable-stayed bridge, the cables run straight from tower to deck.
+  - Engineers can build a cable-stayed deck outward from each tower, a piece at a time,
+    without blocking the river below.
+  - "Tents and tall radio masts use the same trick: ropes pulling in opposite directions
+    keep a pole upright."
+history:
+  - The idea is old. The inventor Fausto Veranzio drew bridges of this type in a book in
+    1595. But the forces in many cables are hard to calculate, and strong steel cable did
+    not exist yet. The Strömsund Bridge in Sweden, finished in 1955 and designed by Franz
+    Dischinger, is often called the first modern one. Since then the type has spread
+    around the world.
+vocabulary:
+  - term: Deck
+    meaning: the part of a bridge that carries the road.
+  - term: Span
+    meaning: the distance between two supports.
+  - term: Component
+    meaning: the part of a force in one direction.
+  - term: Anchor
+    meaning: the fixed point that holds the end of a cable.
+  - term: Stiffness
+    meaning: resistance to bending or stretching.
+pictures:
+  - file: companion-parts.tex
+    alt: One tower with cables to the deck on one side and a back cable to an anchor on the
+      other.
+    caption: The forces on one tower. The back cable balances the pull of the deck cables.
+  - file: companion-changtai.jpg
+    alt: A bridge with very tall towers and many straight cables fanning out to the deck.
+    caption: The Changtai Yangtze River Bridge in China.
+    credit: Glabb
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Changtai_Yangtze_River_Bridge1.JPG
+sources:
+  - https://en.wikipedia.org/wiki/Cable-stayed_bridge
+  - https://en.wikipedia.org/wiki/Fausto_Veranzio

@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A flat card bends easily. When you fold it, the card stands up in more than one
+    direction. Now it is hard to bend. That is why a folded card can hold up other cards.
+  - Your three shapes are not the same. A square can lean over and fold flat. A triangle
+    cannot, because its corners cannot change unless a side breaks. A tube has no corners
+    at all. It shares the weight all the way around.
+  - A tower also needs a wide bottom. If the tower leans too far to one side, it tips
+    over. Builders make the bottom wide and the top small.
+connections:
+  - Cranes and tall radio towers are made of many triangles.
+  - Look inside the edge of a cardboard box. You will see a wavy layer. It makes the box
+    strong.
+  - Trees have wide roots at the bottom so that they do not fall over in the wind.
+history:
+  - The Eiffel Tower in Paris, France, was finished in 1889 for a big fair. It was the
+    tallest thing people had ever built, and it stayed the tallest for 41 years. Some
+    artists said it would be ugly! Today it is one of the most loved buildings in the
+    world.
+vocabulary:
+  - term: Tower
+    meaning: something tall and narrow that stands up.
+  - term: Base
+    meaning: the bottom part that holds up the rest.
+  - term: Triangle
+    meaning: a shape with three sides.
+  - term: Height
+    meaning: how tall something is.
+pictures:
+  - file: companion-shapes.tex
+    alt: A square that has leaned over, and a triangle that has not changed.
+    caption: Push on a square, and it leans. Push on a triangle, and it keeps its shape.
+  - file: companion-eiffel.jpg
+    alt: The Eiffel Tower, wide at the bottom and thin at the top.
+    caption: The Eiffel Tower. How many triangles can you find?
+    credit: Benh LIEU SONG
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Eiffel_Tower
+  - https://en.wikipedia.org/wiki/Truss

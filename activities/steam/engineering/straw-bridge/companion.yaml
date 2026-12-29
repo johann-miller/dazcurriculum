@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you put a weight on a bridge, the middle bends down. The top of the straw gets
+    squeezed together. The bottom gets stretched. If it bends too much, the straw folds,
+    and the bridge falls.
+  - One straw is weak. When you tape many straws side by side, they share the weight. Each
+    one has less work to do.
+  - You can also make a bridge taller. A thick bridge is hard to bend. Triangles help too,
+    because a triangle keeps its shape when you push on it.
+connections:
+  - Many train bridges have big triangles on their sides.
+  - A plank over a puddle is a bridge too. A thick plank bends less than a thin one.
+  - Your bones are hollow tubes, like straws. That makes them strong but light.
+history:
+  - Long ago, big bridges were made of stone or wood. In 1779, builders in England made a
+    big bridge from iron. It is called the Iron Bridge. People could cross it starting on
+    New Year's Day in 1781. Soon there were iron bridges in many places. This one is still
+    standing!
+vocabulary:
+  - term: Bridge
+    meaning: something that helps you cross over a gap.
+  - term: Gap
+    meaning: an empty space between two things.
+  - term: Weight
+    meaning: how heavy something is.
+  - term: Strong
+    meaning: hard to break or bend.
+pictures:
+  - file: companion-bend.tex
+    alt: A bridge that sags in the middle. The top is labeled squeezed and the bottom is
+      labeled stretched.
+    caption: What happens when a bridge bends.
+  - file: companion-ironbridge.jpg
+    alt: A dark red iron bridge shaped like half a circle over a river.
+    caption: The Iron Bridge in England. It is more than 240 years old.
+    credit: Tk420
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:Iron_Bridge_east_side_in_February_2019_(cropped).jpg
+sources:
+  - https://en.wikipedia.org/wiki/The_Iron_Bridge
+  - https://en.wikipedia.org/wiki/Bridge

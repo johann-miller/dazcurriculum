@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Pressure is force divided by area. Pascal's principle says that pressure applied to a
+    trapped liquid spreads equally in all directions. So the pressure is the same under
+    both plungers: F1/A1 = F2/A2. A plunger with four times the area pushes with four
+    times the force."
+  - The price is distance. Water can't be compressed, so the volume that leaves one
+    syringe enters the other. With four times the area, the large plunger moves only a
+    quarter as far. Force times distance is the same on both sides, apart from friction.
+  - Area depends on the square of the diameter. A syringe twice as wide has four times the
+    area. Small errors in measuring the diameter therefore become larger errors in the
+    area.
+  - Air bubbles do compress. Part of your push squeezes the bubble and does not move the
+    load. That is why mechanics "bleed" the air out of brake lines.
+connections:
+  - When a driver presses the brake pedal, liquid carries the pressure to all four wheels.
+  - Rescue teams cut cars open with hydraulic tools.
+  - Dentist and barber chairs rise on hydraulic cylinders.
+history:
+  - Blaise Pascal, a French mathematician, worked out the principle in the 1600s. More
+    than a century later the English inventor Joseph Bramah put it to work in the
+    hydraulic press, which could squeeze, bend and lift with enormous force.
+  - Bramah was also a locksmith and improved the flush toilet. He is considered one of the
+    fathers of hydraulic engineering.
+vocabulary:
+  - term: Pressure
+    meaning: force divided by area, in pascals.
+  - term: Hydraulic
+    meaning: worked by a liquid under pressure.
+  - term: Pascal's principle
+    meaning: pressure applied to a trapped fluid spreads equally throughout it.
+  - term: Work
+    meaning: force times distance.
+  - term: Incompressible
+    meaning: not able to be squeezed into a smaller volume.
+pictures:
+  - file: companion-press.tex
+    alt: Two connected cylinders of water. A small force on the narrow one balances a large
+      force on the wide one.
+    caption: "The same pressure everywhere: a small force on a small area balances a large
+      force on a large one."
+  - file: companion-bramah.jpg
+    alt: A portrait of Joseph Bramah.
+    caption: Joseph Bramah (1748-1814).
+    credit: Unidentified painter
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Joseph_Bramah.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Pascal's_law
+  - https://en.wikipedia.org/wiki/Joseph_Bramah
+  - https://en.wikipedia.org/wiki/Hydraulic_press

@@ -1,0 +1,42 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A flat sheet of paper folds under almost any load. When you roll it into a tube, the
+    paper stands on edge all the way around, and there is no single place where it can
+    fold easily. A tight tube of several layers is much stronger than a loose one.
+  - A leg can fail in two ways. It can buckle, which means that the tube itself bends and
+    kinks. Or it can lean, which means that the tube is fine but the joint gives way.
+    Shorter or thicker legs help against buckling. Diagonal braces, which make triangles,
+    help against leaning.
+  - Once a tube has a kink, it loses most of its strength. Handle your tubes gently before
+    the test.
+connections:
+  - Cardboard tubes hold heavy rolls of carpet and serve as molds for concrete columns.
+  - "Bones, bamboo and bicycle frames are all tubes: a lot of strength for little weight."
+  - Tables with crossed legs or a bar between the legs wobble less.
+history:
+  - In 2011 an earthquake badly damaged the cathedral in Christchurch, New Zealand. The
+    Japanese architect Shigeru Ban designed a replacement that could be built quickly. It
+    opened in August 2013. It rises 24 m and uses more than 90 large cardboard tubes,
+    along with timber and steel. It was planned as a temporary building.
+vocabulary:
+  - term: Load
+    meaning: the weight that a structure carries.
+  - term: Buckle
+    meaning: to bend and give way under a squeezing force.
+  - term: Brace
+    meaning: a piece added to stop a frame from leaning.
+  - term: Joint
+    meaning: the place where two pieces meet.
+  - term: Architect
+    meaning: someone who designs buildings.
+pictures:
+  - file: companion-cathedral.jpg
+    alt: A tall building shaped like a triangle with colored glass at the front.
+    caption: The Cardboard Cathedral in Christchurch, New Zealand.
+    credit: Tony Hisgett from Birmingham, UK
+    license: CC BY 2.0
+    source: https://commons.wikimedia.org/wiki/File:Christchurch_Cardboard_Cathedral_1_(31310889165).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Cardboard_Cathedral
+  - https://en.wikipedia.org/wiki/Shigeru_Ban
+  - https://en.wikipedia.org/wiki/Buckling

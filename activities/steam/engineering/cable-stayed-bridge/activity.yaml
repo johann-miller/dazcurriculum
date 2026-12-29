@@ -3,6 +3,9 @@ title: Cable-Stayed Bridge
 bands: [high]
 minutes: 30
 
+context: From far away, the cables of a modern bridge look like the strings of a harp.
+  Each one holds up a piece of the road. Today you will measure how much difference they
+  make.
 objective: Build a bridge whose deck is held by cables, and compare it with an unsupported deck.
 
 materials:

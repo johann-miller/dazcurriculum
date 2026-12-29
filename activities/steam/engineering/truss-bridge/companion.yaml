@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A square with a hinge at each corner has nothing to stop it from leaning. The sides
+    stay the same length, but the angles change. In a triangle, the three side lengths
+    allow only one shape. To change an angle, you would have to stretch or crush a side.
+  - A truss is a frame made of triangles. When you load it, each strip is only pulled or
+    squeezed along its length, and almost none is bent. Thin materials are much better at
+    resisting that than at resisting bending.
+  - In your bridge, the bottom strips are stretched and the top strips are squeezed.
+    Cardboard strips in compression can buckle, so the top is a likely place for a
+    failure. The other is around a fastener, where the hole can tear.
+connections:
+  - Roofs are often held up by wooden trusses hidden in the attic.
+  - A bicycle frame is made of two triangles.
+  - The International Space Station has a long truss that holds its solar panels.
+history:
+  - "For a long time bridges were built by experience: builders copied what had worked
+    before. Squire Whipple, an American engineer, wanted to calculate. In 1841 he patented
+    an iron bridge truss, and in 1847 he published a book with practical methods for
+    designing iron and wooden bridges."
+  - His bridges became the standard for crossing the Erie Canal, and he is called the
+    father of iron bridge building in America.
+vocabulary:
+  - term: Truss
+    meaning: a frame made of triangles.
+  - term: Rigid
+    meaning: not able to change shape easily.
+  - term: Tension
+    meaning: a pulling force.
+  - term: Compression
+    meaning: a squeezing force.
+  - term: Member
+    meaning: one piece of a structure.
+pictures:
+  - file: companion-forces.tex
+    alt: A truss of three triangles. The top bar is thick and labeled squeezed. The bottom
+      bars are labeled stretched.
+    caption: A truss with a load in the middle.
+  - file: companion-whipple.jpg
+    alt: An old portrait of Squire Whipple.
+    caption: Squire Whipple (1804-1888).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Squire_Whipple.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Truss_bridge
+  - https://en.wikipedia.org/wiki/Squire_Whipple

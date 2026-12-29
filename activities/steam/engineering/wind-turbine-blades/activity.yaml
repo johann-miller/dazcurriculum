@@ -3,6 +3,9 @@ title: Wind Turbine Blades
 bands: [high]
 minutes: 30
 
+context: "The first wind turbine that ran automatically and supplied a home with
+  electricity stood in Cleveland, Ohio. Today you will test the feature that modern
+  engineers still fine-tune every second: the angle of the blades."
 objective: Test how blade angle affects the voltage of a small turbine.
 
 materials:

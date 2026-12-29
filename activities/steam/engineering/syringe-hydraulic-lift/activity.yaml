@@ -3,6 +3,9 @@ title: Syringe Hydraulic Lift
 bands: [high]
 minutes: 30
 
+context: A person can lift a car with one hand, using a jack filled with oil. Excavators,
+  brakes and airplane wheels run on the same principle. Today you will test it with two
+  syringes.
 objective: Use two syringes to multiply force and compare the result with Pascal's principle.
 
 materials:

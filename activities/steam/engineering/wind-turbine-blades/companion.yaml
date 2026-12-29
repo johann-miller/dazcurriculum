@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Wind has kinetic energy. A blade set at an angle deflects the air sideways, and the
+    air pushes back on the blade. If the blade is flat to the wind (0 degrees), the push
+    is straight back and nothing turns. If it is edge-on (90 degrees), it hardly deflects
+    any air.
+  - Once the blade is moving, its own speed matters. It feels the real wind plus a
+    headwind from its own motion, and that combined wind arrives almost from the side. A
+    fast blade therefore needs a small angle. A steep blade may start easily but soon runs
+    into its own headwind.
+  - The motor works as a generator. Its voltage is proportional to how fast it spins, so
+    your meter is really measuring speed.
+  - Not all the energy can be taken. If the air stopped behind the turbine, no more could
+    flow in. Theory puts the limit at about 59%, and good turbines reach 40 to 50%.
+connections:
+  - Large turbines turn their blades edge-on to the wind in a storm to protect themselves.
+  - "Ship and airplane propellers use the same idea in reverse: a motor turns the blades
+    to push the fluid."
+  - Turbine blades are twisted, because the tip moves much faster than the root and needs
+    a smaller angle.
+history:
+  - Charles Brush grew up on a farm near Cleveland and was building electrical machines at
+    age 12. His arc lights lit the streets of many American cities by 1881.
+  - In 1888 he built a large wind turbine behind his mansion in Cleveland. It ran
+    automatically and charged 12 batteries in the house. It is considered the first of its
+    kind in the world.
+vocabulary:
+  - term: Pitch
+    meaning: the angle of a blade.
+  - term: Generator
+    meaning: a machine that turns motion into electricity.
+  - term: Kinetic energy
+    meaning: the energy of motion.
+  - term: Control variable
+    meaning: something you keep the same in an experiment.
+  - term: Efficiency
+    meaning: the share of the energy that is turned into the useful form.
+pictures:
+  - file: companion-angle.tex
+    alt: "A blade seen from its tip at three angles to the plane of rotation: 15, 45 and 75
+      degrees. The wind comes from below."
+    caption: Blades seen from the tip. Angles are measured from the plane of rotation.
+  - file: companion-brush.jpg
+    alt: A portrait of Charles F. Brush, an older man with a mustache.
+    caption: Charles F. Brush (1849-1929), in about 1920.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Charles_F._Brush_ca1920.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Wind_turbine
+  - https://en.wikipedia.org/wiki/Charles_F._Brush
+  - https://en.wikipedia.org/wiki/Betz's_law

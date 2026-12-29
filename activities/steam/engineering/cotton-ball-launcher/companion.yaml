@@ -1,0 +1,36 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you bend the stick back, you store energy in it. It wants to spring back to its
+    shape. When you let go, the stick gives its energy to the cotton ball, and the ball
+    flies!
+  - If you bend it farther, you store more energy. So a big pull usually shoots farther
+    than a small one.
+  - Cotton balls are light and fluffy. The air slows them down quickly. That is why two
+    shots with the same pull do not land in the same place.
+connections:
+  - A diving board bends down and then throws you up.
+  - A bow bends when you pull the string. Then it shoots the arrow.
+  - On some big ships, a kind of catapult helps airplanes take off fast.
+history:
+  - More than 2,400 years ago, the Greeks built the first catapults we know about. They
+    shot arrows. Later ones threw heavy stones. Many got their power from twisted ropes.
+    When people let go, the ropes untwisted very fast.
+vocabulary:
+  - term: Launch
+    meaning: to send something into the air.
+  - term: Energy
+    meaning: what makes things move or change.
+  - term: Distance
+    meaning: how far it is from one place to another.
+  - term: Bend
+    meaning: to push something out of its shape.
+pictures:
+  - file: companion-catapult.jpg
+    alt: A drawing of a wooden machine with a long throwing arm.
+    caption: A drawing of a big old catapult.
+    credit: Rpanjwani3
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Mang2.png
+sources:
+  - https://en.wikipedia.org/wiki/Catapult
+  - https://en.wikipedia.org/wiki/Elastic_energy

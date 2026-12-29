@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you put a boat in the water, it pushes some water out of the way. The water
+    pushes back up. The more water the boat pushes away, the harder the water pushes up.
+  - A ball of foil is small. It pushes away only a little water, so it sinks. A wide boat
+    with tall sides takes up a lot of room. It pushes away much more water, so it can
+    carry pennies.
+  - Each penny makes the boat sit lower. When water comes over the side, the boat fills up
+    and sinks. Pennies in one corner make the boat tip, so spread them out.
+connections:
+  - Ships that carry cargo are wide and flat on the bottom, like a good foil boat.
+  - Workers load ships with care so that the weight is even on both sides.
+  - You float better in a pool when you spread out your arms and legs.
+history:
+  - In 1843, the biggest ship in the world was put into the water in England. It was
+    called the SS Great Britain, and it was made of iron. It had an engine and a big
+    propeller. It carried people across the ocean for many years. Later it was left to
+    rust far away. In 1970, people brought it home and fixed it.
+vocabulary:
+  - term: Float
+    meaning: to stay on top of the water.
+  - term: Sink
+    meaning: to go down to the bottom.
+  - term: Cargo
+    meaning: the things that a ship carries.
+  - term: Hull
+    meaning: the main body of a ship.
+pictures:
+  - file: companion-float.tex
+    alt: A wide foil boat in the water carrying pennies. Arrows show the pennies pushing down
+      and the water pushing up.
+    caption: The pennies push down. The water pushes up.
+  - file: companion-great-britain.jpg
+    alt: A big old ship with a black and white side and tall masts.
+    caption: The SS Great Britain. Today it is a museum.
+    credit: mattbuck
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Bristol_MMB_43_SS_Great_Britain.jpg
+sources:
+  - https://en.wikipedia.org/wiki/SS_Great_Britain
+  - https://en.wikipedia.org/wiki/Buoyancy

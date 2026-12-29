@@ -3,6 +3,8 @@ title: Egg Drop
 bands: [middle]
 minutes: 30
 
+context: "In 1997 a spacecraft landed on Mars by bouncing on airbags. Your job today is
+  the same: bring something fragile down in one piece."
 objective: Design packaging that protects a fragile object from a 2 m fall.
 
 materials:

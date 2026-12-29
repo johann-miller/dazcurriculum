@@ -3,6 +3,8 @@ title: Cardboard Marble Run
 bands: [elementary]
 minutes: 30
 
+context: Roller coasters and marble runs work the same way. Gravity pulls you down the
+  track. But today you don't want to go fast. Can you build the slowest marble run?
 objective: Build a track that makes a marble take as long as possible to reach the bottom.
 
 materials:

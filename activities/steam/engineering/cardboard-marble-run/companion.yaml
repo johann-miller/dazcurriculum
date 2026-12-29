@@ -1,0 +1,37 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Gravity pulls the marble down. On a steep track it speeds up a lot. On a gentle track
+    it speeds up only a little. So gentle tracks make a longer trip.
+  - At each turn the marble bumps into the next track. The bump takes away some of its
+    speed. More turns make more bumps.
+  - The track also rubs on the marble. A bumpy track rubs more than a smooth one. If the
+    marble goes too fast, it cannot turn in time and jumps off.
+connections:
+  - Roads on steep mountains go back and forth in a zigzag. That makes the hill gentle
+    enough for cars.
+  - Water slides have lots of curves so that the ride lasts longer.
+  - Mail and packages slide down curvy ramps in big sorting buildings.
+history:
+  - One of the first roller coasters in the United States opened in 1884 at Coney Island
+    in New York. It was called the Switchback Railway. It cost 5 cents. You climbed a
+    tower, sat down sideways on a bench with wheels, and rolled to another tower. There
+    was no engine. Gravity did all the work!
+vocabulary:
+  - term: Gravity
+    meaning: the pull that brings things down.
+  - term: Slope
+    meaning: ground or a track that is higher at one end.
+  - term: Steep
+    meaning: with a big slope.
+  - term: Zigzag
+    meaning: a line that turns back and forth.
+pictures:
+  - file: companion-switchback.jpg
+    alt: An old drawing of people riding a small train car on a wavy wooden track.
+    caption: The Switchback Railway, one of the first roller coasters in the United States.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Thompsons_Switchback_Railway_1884.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Switchback_Railway
+  - https://en.wikipedia.org/wiki/Roller_coaster

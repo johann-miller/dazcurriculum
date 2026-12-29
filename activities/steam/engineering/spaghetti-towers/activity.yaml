@@ -3,6 +3,9 @@ title: Spaghetti Towers
 bands: [middle]
 minutes: 30
 
+context: Teams of engineers and teams of kindergartners have all tried this challenge, and
+  planning for 17 minutes and testing in the last one usually fails. Today you will learn
+  why engineers test early.
 objective: Build the tallest freestanding tower that supports a marshmallow, and identify where it fails.
 
 materials:

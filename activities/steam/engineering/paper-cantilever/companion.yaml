@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "The weight of the beam tries to rotate it around the table edge. That turning effect
+    is torque: force times distance. A gram at the tip does far more harm than a gram near
+    the table, so a good cantilever is deep and strong at the base and light at the tip."
+  - "Inside the beam, the top is stretched and the bottom is squeezed. These two forces
+    form a couple that resists the torque. If they are twice as far apart, each needs to
+    be only half as big. For the same material, a deeper beam is far stiffer: a solid beam
+    twice as deep is about eight times as stiff."
+  - Paper is strong in tension but buckles easily in compression, so watch the lower
+    members. Rolled tubes or folded L shapes do better there than flat strips. At the
+    base, the tape carries tension along the top and tends to peel. Load it along the
+    surface, not straight up.
+connections:
+  - Tree branches are cantilevers. They are thickest where they join the trunk, where the
+    torque is largest.
+  - Airplane wings carry their load upward in flight, so the top is squeezed and the
+    bottom is stretched.
+  - Tower cranes balance the load on one arm with concrete blocks on the other.
+history:
+  - The Forth Bridge near Edinburgh opened in 1890. Its designers, John Fowler and
+    Benjamin Baker, used huge steel cantilevers. Each main span has two arms of 207 m that
+    hold a shorter truss between them. When it opened, it had the longest cantilever span
+    in the world. It kept that record until 1919, when the Quebec Bridge was completed.
+    Trains still cross it today.
+vocabulary:
+  - term: Cantilever
+    meaning: a beam supported at only one end.
+  - term: Torque
+    meaning: force times distance from the pivot.
+  - term: Tension
+    meaning: a pulling force.
+  - term: Compression
+    meaning: a squeezing force.
+  - term: Buckling
+    meaning: sideways bending under compression.
+pictures:
+  - file: companion-inside.tex
+    alt: A deep beam fixed at the left. The top is marked tension and the bottom compression.
+      The load is at the tip.
+    caption: The forces inside a cantilever.
+  - file: companion-forth.jpg
+    alt: A long red steel railway bridge with three large diamond-shaped frames.
+    caption: The Forth Bridge in Scotland.
+    credit: MrMasterKeyboard
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Forth_Bridge
+  - https://en.wikipedia.org/wiki/Cantilever
+  - https://en.wikipedia.org/wiki/Buckling

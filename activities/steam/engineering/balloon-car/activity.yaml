@@ -3,6 +3,9 @@ title: Balloon Car
 bands: [middle]
 minutes: 30
 
+context: Can a car run on nothing but air? Yours will. A balloon stores the energy of your
+  breath and gives it back all at once. Today the challenge is to waste as little of it as
+  possible.
 objective: Build a car that turns the energy of a stretched balloon into motion.
 
 materials:

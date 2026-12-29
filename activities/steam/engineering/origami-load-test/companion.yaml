@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Thin columns do not usually fail because the material is crushed. They fail by
+    buckling: a small sideways bend grows until the wall folds. To resist it, the material
+    should be far from the middle, where it has the most leverage against bending. That is
+    why a hollow tube beats a flat strip of the same paper."
+  - The walls themselves can buckle too. Flat faces are easy to push in, and the wider the
+    face, the easier it is. A triangle made from the same paper has wide faces, a square
+    has narrower ones, and a circle has none. A curved wall is stiff because it cannot
+    bend inward without stretching.
+  - An accordion fold has many edges, and edges carry most of the load. But without glue,
+    the folds can spread apart.
+  - Uneven edges put the load on one small part of the wall, and it fails early. Careful
+    cutting may matter more than the shape.
+connections:
+  - Metal roofs and shipping containers have ridges so that thin steel does not bend.
+  - Drink cans have thin curved walls. A full can is even stronger, because the pressure
+    inside pushes out.
+  - Engineers fold solar panels like origami to fit them in a rocket.
+history:
+  - Corrugated paper was patented in England in 1856, but not for boxes. It was used as a
+    liner for tall hats. In 1871 Albert Jones of New York City patented it as a packing
+    material and used it to wrap bottles and glass lamp chimneys. Adding flat sheets on
+    both sides made it stiff enough for the shipping boxes we use now.
+vocabulary:
+  - term: Buckling
+    meaning: sudden sideways bending under a squeezing force.
+  - term: Cross section
+    meaning: the shape you see when you cut straight through something.
+  - term: Corrugated
+    meaning: shaped into ridges and grooves.
+  - term: Load
+    meaning: the force that a structure carries.
+  - term: Failure
+    meaning: the point where a structure can no longer do its job.
+pictures:
+  - file: companion-sections.tex
+    alt: "Four outlines seen from above: circle, triangle, square and zigzag."
+    caption: The four columns seen from above. Each uses the same length of paper.
+  - file: companion-corrugated.jpg
+    alt: The edge of corrugated cardboard, showing a wavy layer between flat sheets.
+    caption: "Corrugated cardboard: flat sheets held apart by a wavy one."
+    credit: Richard Wheeler (Zephyris)
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG
+sources:
+  - https://en.wikipedia.org/wiki/Corrugated_fiberboard
+  - https://en.wikipedia.org/wiki/Buckling
+  - https://en.wikipedia.org/wiki/Origami

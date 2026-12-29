@@ -3,6 +3,9 @@ title: Paper Cantilever
 bands: [high]
 minutes: 30
 
+context: Balconies, airplane wings and diving boards all stick out with support at only
+  one end. Engineers call this a cantilever. Today you will push one as far as paper can
+  go.
 objective: Design a cantilever that extends as far as possible from a table edge and explain the loads in it.
 
 materials:

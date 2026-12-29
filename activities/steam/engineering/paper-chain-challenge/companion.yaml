@@ -1,0 +1,40 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Everyone gets the same amount of paper. If you cut wide strips, you get only a few
+    loops. If you cut thin strips, you get many loops, so your chain is longer.
+  - But thin strips take more time to cut and tape. They also tear more easily. So the
+    thinnest strips are not always the best. Engineers must often pick between two good
+    things, like fast and strong.
+  - Working together helps. One person can cut while the other one tapes. You may get much
+    more done in the same time.
+connections:
+  - In a busy kitchen, one cook cuts, one cooks and one fills the plates.
+  - Metal chains are strong because every ring holds the next one.
+  - Bakers cut cookies close together to waste less dough.
+history:
+  - Long ago, a small group of workers built a whole car. In 1913, Henry Ford's factory
+    tried something new. The car moved past the workers, and each worker did just one job.
+    Soon it took only about an hour and a half to put a car together. That is called an
+    assembly line.
+vocabulary:
+  - term: Plan
+    meaning: to think about what you will do before you do it.
+  - term: Chain
+    meaning: rings that are joined together.
+  - term: Loop
+    meaning: a shape that goes around and joins itself.
+  - term: Team
+    meaning: people who work together.
+pictures:
+  - file: companion-strips.tex
+    alt: One sheet of paper cut into 4 wide strips, and one cut into 12 thin strips.
+    caption: "The same paper: 4 wide strips or 12 thin ones."
+  - file: companion-assembly.jpg
+    alt: A large airplane being built in a big hall.
+    caption: Workers building an airplane. Each team has its own job.
+    credit: DearEdward from New York, NY, USA
+    license: CC BY 2.0
+    source: https://commons.wikimedia.org/wiki/File:A321_final_assembly_(9351765668).jpg
+sources:
+  - https://en.wikipedia.org/wiki/Assembly_line
+  - https://en.wikipedia.org/wiki/Chain

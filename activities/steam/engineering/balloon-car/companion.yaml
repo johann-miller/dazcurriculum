@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you blow up the balloon, you do work to stretch the rubber. The rubber then
+    squeezes the air out through the straw. The balloon pushes the air backward, and the
+    air pushes the balloon forward with an equal force. This is Newton's third law, and
+    rockets work the same way.
+  - The push does not need anything to push against. It comes from throwing the air
+    backward, not from the air hitting the floor.
+  - Friction decides how far you get. An axle that rubs against the straw, a wheel that
+    wobbles, or two axles that are not parallel all turn motion into heat. A lighter car
+    also speeds up faster with the same push.
+  - Test one change at a time. If you change the wheels and the straw together, you won't
+    know which one helped.
+connections:
+  - Jet engines throw air backward to push airplanes forward.
+  - Good bicycle wheels turn on small steel balls, called ball bearings, to reduce
+    friction.
+  - Electric cars are shaped to slip through the air, which lets them go farther on one
+    charge.
+history:
+  - Rockets have pushed vehicles on the ground too. John Stapp, a doctor in the US Air
+    Force, rode a rocket-powered sled to learn what sudden speeding up and stopping do to
+    the human body. He reached 1,017 km/h, which made him the fastest man on Earth at the
+    time. His work helped make airplanes and cars safer.
+vocabulary:
+  - term: Axle
+    meaning: the rod that a wheel turns on.
+  - term: Friction
+    meaning: a force that resists rubbing.
+  - term: Potential energy
+    meaning: stored energy, as in a stretched balloon.
+  - term: Kinetic energy
+    meaning: the energy of motion.
+  - term: Reaction
+    meaning: the equal push in the opposite direction.
+pictures:
+  - file: companion-push.tex
+    alt: A car with a balloon. The air goes back and the car goes forward.
+    caption: The air goes one way, and the car goes the other.
+  - file: companion-stapp.jpg
+    alt: A photograph of John Stapp in uniform, wearing glasses.
+    caption: John Stapp (1910-1999).
+    credit: US Air Force
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:John_Stapp.triddle.jpg
+sources:
+  - https://en.wikipedia.org/wiki/John_Stapp
+  - https://en.wikipedia.org/wiki/Newton's_laws_of_motion
+  - https://en.wikipedia.org/wiki/Axle

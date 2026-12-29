@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Every piece of your tower is either being squeezed (compression) or stretched
+    (tension). Spaghetti is fairly good in tension, but it is terrible in compression. A
+    long thin piece bows out sideways and snaps. That is called buckling, and a piece
+    twice as long buckles under only a quarter of the force.
+  - So use short pieces for the parts that are squeezed, or tape several strands into a
+    bundle. String can only pull, so it makes good diagonal bracing.
+  - Triangles matter because a square of spaghetti with tape at the corners folds over. A
+    diagonal turns it into two triangles, and a triangle can't change shape without
+    breaking a side.
+  - The marshmallow looks light, but it sits at the very top, where it is hardest to
+    support. A small lean becomes a big one.
+connections:
+  - Construction cranes and radio towers are frames of triangles, not solid walls, which
+    saves weight.
+  - Crutches and table legs must resist buckling, so many of them are tubes.
+  - Software teams also build a small working version first and test it early.
+history:
+  - Alexander Graham Bell is known for the telephone, but he also loved kites. He wanted a
+    kite that could be made larger without becoming too heavy. He built it from many small
+    pyramids with triangular sides, called tetrahedrons, and described the idea in
+    National Geographic in 1903. The same kind of frame now holds up large roofs.
+vocabulary:
+  - term: Compression
+    meaning: a squeezing force.
+  - term: Tension
+    meaning: a pulling force.
+  - term: Buckling
+    meaning: bending sideways under a squeezing force.
+  - term: Prototype
+    meaning: a first version, made to be tested.
+  - term: Brace
+    meaning: a piece added to stop a frame from leaning.
+pictures:
+  - file: companion-buckle.tex
+    alt: A short strand holds up a weight. A long strand under the same weight bows out
+      sideways.
+    caption: The same weight on a short strand and on a long one.
+  - file: companion-kite.jpg
+    alt: A kite made of many small pyramids.
+    caption: A tetrahedral kite is a light, stiff frame of triangles.
+    credit: G Furtado at English Wikipedia
+    license: CC BY 2.5
+    source: https://commons.wikimedia.org/wiki/File:Tetrahedron_kite.JPG
+sources:
+  - https://en.wikipedia.org/wiki/Tetrahedral_kite
+  - https://en.wikipedia.org/wiki/Buckling
+  - https://en.wikipedia.org/wiki/Alexander_Graham_Bell

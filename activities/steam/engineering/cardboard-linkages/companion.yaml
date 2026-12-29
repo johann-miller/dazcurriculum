@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - In a lever, both ends turn through the same angle. An arm three times as long moves
+    its end three times as far. Energy is conserved, so the force there is three times
+    smaller. You can gain distance or force, but never both.
+  - "A four-bar linkage has one fixed bar and three that move. Fix the position of any one
+    bar, and the others have no choice: the whole mechanism has one degree of freedom.
+    That is what makes it useful, because one motor can drive it."
+  - If opposite bars are equal, you have a parallelogram, and the top bar stays parallel
+    to the fixed one as it swings. That is how a folding lamp keeps its head level. When
+    you shorten one bar, the top bar tilts as it moves, and a point on it traces a new
+    curve. Designers choose the lengths to get the path they need.
+connections:
+  - Two bones and two crossing ligaments in your knee act as a four-bar linkage.
+  - Bolt cutters and locking pliers use linkages to multiply the force of your hand.
+  - The suspension of many mountain bikes and cars is a linkage that controls the path of
+    the wheel.
+history:
+  - James Watt's improved steam engine pushed on both strokes, up and down. The old
+    engines used a chain between the piston and the swinging beam, but a chain can only
+    pull. In 1784 Watt found a set of bars that joined the two and kept the piston rod
+    moving almost straight up and down.
+  - Of all his inventions, this was his favorite. In 1808 he wrote, "I am more proud of
+    the parallel motion than of any other invention I have ever made."
+vocabulary:
+  - term: Linkage
+    meaning: stiff bars joined by pivots.
+  - term: Pivot
+    meaning: a point that something turns around.
+  - term: Mechanical advantage
+    meaning: output force divided by input force.
+  - term: Degree of freedom
+    meaning: one independent way that a mechanism can move.
+  - term: Parallelogram
+    meaning: a four-sided shape with opposite sides parallel.
+pictures:
+  - file: companion-fourbar.tex
+    alt: A parallelogram linkage in two positions. The top bar stays level.
+    caption: A four-bar linkage with equal opposite sides, in two positions. The top bar stays
+      level.
+sources:
+  - https://en.wikipedia.org/wiki/Four-bar_linkage
+  - https://en.wikipedia.org/wiki/Parallel_motion_linkage
+  - https://en.wikipedia.org/wiki/Lever

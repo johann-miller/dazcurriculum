@@ -1,0 +1,42 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A launched object does two things at once. It moves forward, and gravity pulls it
+    down. A low shot moves forward quickly but lands too soon. A high shot stays in the
+    air for a long time but does not go forward much. The best is in between.
+  - With no air, and landing at the same height, that is exactly 45 degrees. Two angles
+    the same amount above and below it, such as 30 and 60, reach the same distance. Light
+    objects such as cotton are slowed a lot by air, so for them the best angle is lower.
+  - Why did you keep the pull the same? If you change two things at once, you can't tell
+    which one made the difference. That is called a controlled experiment. The three shots
+    in each row show how much the result varies by chance.
+connections:
+  - Shot-putters release at less than 45 degrees, partly because they start above the
+    ground.
+  - A gardener can water the farthest plants by tilting the hose about halfway up.
+  - A frog jumping for distance also pushes off at an angle.
+history:
+  - Ancient Greek engineers had catapults by about 399 BC, but they had to find the best
+    settings by trial and error.
+  - In 1638 Galileo published his book Two New Sciences. He showed that a projectile's
+    path is a parabola, and he gave tables of the height and distance for different
+    angles. With these, people could calculate a shot before they made it.
+vocabulary:
+  - term: Projectile
+    meaning: something that is thrown or launched.
+  - term: Variable
+    meaning: something that can change in an experiment.
+  - term: Constant
+    meaning: something you keep the same.
+  - term: Angle
+    meaning: how far something is tilted, in degrees.
+  - term: Parabola
+    meaning: the curved path of a projectile.
+pictures:
+  - file: companion-angles.tex
+    alt: "Three curved paths from the same point: 30, 45 and 60 degrees. The 45 degree path
+      goes farthest, and the other two land in the same place."
+    caption: Paths at the same speed, without air.
+sources:
+  - https://en.wikipedia.org/wiki/Projectile_motion
+  - https://en.wikipedia.org/wiki/Catapult
+  - https://en.wikipedia.org/wiki/Two_New_Sciences

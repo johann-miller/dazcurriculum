@@ -3,6 +3,8 @@ title: Paper Chain Challenge
 bands: [elementary]
 minutes: 30
 
+context: "You have one sheet of paper and 10 minutes. How long a chain can you make? Today
+  you will plan like an engineer: think first, then build, then make it better."
 objective: Make the longest paper chain from one sheet of paper.
 
 materials:

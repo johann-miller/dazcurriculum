@@ -3,6 +3,9 @@ title: Origami Load Test
 bands: [high]
 minutes: 30
 
+context: One sheet of paper, folded the right way, can hold a stack of textbooks. The
+  paper does not get any stronger. Only its shape changes. Today you will find out which
+  shape does best.
 objective: Compare how folding changes the strength of one sheet of paper.
 
 materials:

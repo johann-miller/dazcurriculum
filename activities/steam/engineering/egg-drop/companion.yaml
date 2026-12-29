@@ -1,0 +1,50 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A falling object has to lose all its speed when it lands. What matters is how long
+    that takes. If it stops in a thousandth of a second, the force is enormous. If the
+    stop takes ten times as long, the average force is ten times smaller.
+  - There are two ways to help. You can slow the fall with a parachute or fins, so there
+    is less speed to lose. Or you can cushion the landing, so the stop takes longer. Good
+    cushions crush, bend or tear, because that uses up energy. A springy cushion gives the
+    energy back, and the egg bounces.
+  - From 2 m, an object hits the ground at a little over 6 m/s, or about 22 km/h. From 1 m
+    it is about 4.4 m/s. Doubling the height doubles the energy, but not the speed.
+connections:
+  - Car airbags and seat belts give your body more time to stop.
+  - The front of a car is a "crumple zone". It crushes on purpose, so that the part with
+    people in it does not.
+  - When you jump off something, you bend your knees. That makes your landing last longer.
+  - Bike helmets contain stiff foam that crushes once. After a crash, they have to be
+    replaced.
+history:
+  - Béla Barényi, an Austrian engineer, patented the idea of the crumple zone in 1937.
+    Before that, many people thought the stiffest car was the safest.
+  - On July 4, 1997, Mars Pathfinder used a parachute, rockets and then large airbags,
+    which inflated in less than a second. It bounced to a stop and opened up. Two days
+    later a small rover rolled out.
+vocabulary:
+  - term: Impact
+    meaning: the moment when two things hit.
+  - term: Force
+    meaning: a push or a pull.
+  - term: Absorb
+    meaning: to take in, such as energy.
+  - term: Payload
+    meaning: the thing that a vehicle carries and protects.
+  - term: Crumple zone
+    meaning: a part designed to crush in a crash.
+pictures:
+  - file: companion-impact.tex
+    alt: A graph of force against time. A tall narrow peak is labeled hard floor and a low
+      wide hump is labeled cushion.
+    caption: The same fall, two landings. The cushion spreads out the force.
+  - file: companion-pathfinder.jpg
+    alt: Workers in white suits around a spacecraft in a clean room.
+    caption: Workers prepare the Mars Pathfinder lander.
+    credit: NASA
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Mars_Pathfinder_Lander_preparations.jpg
+sources:
+  - https://en.wikipedia.org/wiki/Mars_Pathfinder
+  - https://en.wikipedia.org/wiki/Crumple_zone
+  - https://en.wikipedia.org/wiki/Airbag

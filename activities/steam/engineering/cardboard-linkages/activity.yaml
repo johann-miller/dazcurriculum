@@ -3,6 +3,9 @@ title: Cardboard Linkages
 bands: [high]
 minutes: 30
 
+context: "Windshield wipers, scissors, robot arms and your own knee are all linkages:
+  stiff bars joined by pivots. Today you will design one that turns one kind of motion
+  into another."
 objective: Build linkages that change the direction, size or type of a motion.
 
 materials:
