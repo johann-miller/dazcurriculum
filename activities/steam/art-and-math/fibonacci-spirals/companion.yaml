@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Each number is the sum of the two before it. When you divide neighbors, the ratio
+    jumps above and below a fixed value and gets closer each time. If the ratio settles at
+    x, the rule requires x = 1 + 1/x, or x² = x + 1. The solution is (1 + square root of
+    5)/2, about 1.618: the golden ratio."
+  - "Any starting numbers will do. Try 4 and 7: 4, 7, 11, 18, 29, 47. The ratios go to the
+    same place, because it comes from the rule and not from the numbers."
+  - Why do plants do it? A growing tip makes each new scale where there is the most room.
+    This leads to a turn of about 137.5 degrees between neighbors, which is the golden
+    angle. The eye then picks out spirals, and their counts are neighbors in the sequence.
+    Nobody tells the plant to count.
+  - Your drawing is made of quarter circles, so it only approximates a true golden spiral.
+    Nautilus shells grow in a spiral too, but usually not in this one.
+connections:
+  - Sunflower heads often have 34 spirals one way and 55 the other. This packs the seeds
+    evenly.
+  - Computer scientists use the sequence in search methods and data structures.
+  - Claims that the Parthenon or famous faces follow the golden ratio usually depend on
+    where you choose to measure.
+history:
+  - Leonardo of Pisa, known as Fibonacci, wrote a book of calculation in 1202. It helped
+    bring the digits 0 to 9 to Europe, which had been using Roman numerals. One of its
+    problems was about a pair of rabbits that has a new pair every month, and the answer
+    is this sequence.
+  - But the numbers were known in India long before. Scholars of poetry, beginning with
+    Pingala more than 2,000 years ago, used them to count the rhythms that can be made
+    from long and short syllables.
+vocabulary:
+  - term: Sequence
+    meaning: a list of numbers in a fixed order.
+  - term: Golden ratio
+    meaning: about 1.618, often written with the Greek letter phi.
+  - term: Limit
+    meaning: the value that a sequence gets closer and closer to.
+  - term: Recursive rule
+    meaning: a rule that uses earlier terms to find the next one.
+  - term: Approximation
+    meaning: a value that is close but not exact.
+pictures:
+  - file: companion-spiral.tex
+    alt: Squares with sides 1, 1, 2, 3, 5 and 8 with a spiral of quarter circles through them.
+    caption: Squares with sides 1, 1, 2, 3, 5 and 8.
+  - file: companion-fibonacci.jpg
+    alt: A statue of a man in a long robe and a hood.
+    caption: A statue of Fibonacci in Pisa, Italy. No picture from his lifetime is known.
+    credit: Taty2007
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:Leonardo_Fibonacci.JPG

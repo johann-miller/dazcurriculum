@@ -1,0 +1,37 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When you fold the paper, the wet paint touches the other side. It leaves a mark in
+    just the same place, but flipped. Now both sides match. This is called symmetry.
+  - The fold is the line of symmetry. If you put a mirror on it, the picture in the mirror
+    looks just like the other side.
+  - When you fold the paper two times, you get two lines. One small splash of paint turns
+    into four!
+connections:
+  - Butterflies, leaves and beetles have symmetry.
+  - Snowflakes have six matching arms.
+  - Airplanes have two matching wings. That keeps them level.
+history:
+  - Wilson Bentley was a farmer in Vermont who loved snow. In 1885, he took a photo of a
+    snowflake through a microscope. He had to work outside in the cold, so that it would
+    not melt. He took thousands of pictures in his life. People called him "Snowflake
+    Bentley".
+vocabulary:
+  - term: Symmetry
+    meaning: when both sides match.
+  - term: Line of symmetry
+    meaning: the line between two matching sides.
+  - term: Mirror
+    meaning: a shiny surface that shows you what is in front of it.
+  - term: Fold
+    meaning: to bend paper over on itself.
+pictures:
+  - file: companion-letters.tex
+    alt: The letter A with a line down the middle, the letter B with a line across, and the
+      letter H with both lines.
+    caption: A has one line, B has one line, and H has two.
+  - file: companion-bentley.jpg
+    alt: An old photograph of Wilson Bentley at work.
+    caption: Wilson Bentley took photos of snowflakes.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Wilson_Alwyn_Bentley_snima_emulzi_ze_sklenene_desky.jpg

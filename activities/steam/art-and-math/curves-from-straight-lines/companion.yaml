@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Each line touches the curve at just one point. It is a tangent. The curve is the edge
+    that all the lines share, called their envelope. You never draw it. Your eye joins the
+    points.
+  - Why a parabola? On the right angle, the two marks of every line add up to 13, so the
+    line is x/a + y/(13 - a) = 1. If you find the points that only just lie on one of
+    these lines, you get square root of x + square root of y = square root of 13. That is
+    a parabola, tilted by 45 degrees. A different angle stretches the picture, and a
+    stretched parabola is still a parabola.
+  - "There is another way to see it. As you go from one line to the next, one end moves
+    steadily down one side while the other moves steadily along the other side. That is
+    exactly how a computer draws a quadratic Bézier curve from three control points: the
+    two ends and the corner."
+connections:
+  - The letters you are reading were drawn with Bézier curves.
+  - Satellite dishes and headlights are parabolic, because a parabola sends parallel rays
+    to a single point.
+  - Some roofs and towers are curved but built entirely from straight beams.
+history:
+  - "Mary Everest Boole, who taught herself much of her mathematics, discovered curve
+    stitching as a child, when she played with sewing cards. She later recommended it for
+    teaching: children could get a feeling for geometry with their hands before they
+    learned the formulas."
+  - In the 1960s the French engineer Pierre Bézier, who worked for the car maker Renault,
+    used curves with control points to design car bodies on computers. Designers still use
+    them every day.
+vocabulary:
+  - term: Envelope
+    meaning: a curve that touches every line of a family.
+  - term: Tangent
+    meaning: a line that touches a curve at one point without crossing it there.
+  - term: Parabola
+    meaning: the curve of a quadratic equation.
+  - term: Control point
+    meaning: a point that shapes a curve.
+  - term: Vertex
+    meaning: the point where the sides of an angle meet.
+pictures:
+  - file: companion-envelope.tex
+    alt: Straight lines between two sides of a right angle. Together they outline a curve.
+    caption: Twelve straight lines outline a parabola.
+  - file: companion-boole.jpg
+    alt: A photograph of Mary Everest Boole.
+    caption: Mary Everest Boole (1832-1916).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Mary_Everest_Boole.jpg

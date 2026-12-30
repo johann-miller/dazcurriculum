@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Look at the big empty triangle in the middle. To land in it, you would have to start
+    from a point outside the large triangle, because each move halves your distance to a
+    corner. The same argument rules out the middle of each smaller triangle, and so on
+    without end.
+  - Each roll shrinks the whole picture by half toward one corner. So the final pattern
+    must consist of three half-size copies of itself. This is called self-similarity.
+    Chance decides only the order in which the parts are filled in.
+  - The first few dots may be wrong, because your starting point was arbitrary. Each move
+    halves the error. After 5 moves it is 1/32 of what it was.
+  - "What is its dimension? Double the size of a line and you get 2 copies. Double a
+    square and you get 4. Double this triangle and you get 3. So its dimension is log 3 /
+    log 2, about 1.585: more than a line and less than an area."
+connections:
+  - Coastlines, clouds, blood vessels and trees all look similar at different scales.
+  - Movies use fractals to draw mountains and forests that nobody had to design by hand.
+  - Some phone antennas have fractal shapes, so that they work at several frequencies.
+history:
+  - "The Polish mathematician Wacław Sierpiński described the triangle in 1915. But
+    artists were there first: similar patterns appear in stone floors in Italy from the
+    1200s."
+  - In 1975 Benoit Mandelbrot gave such shapes a name, fractals. He worked at IBM and was
+    one of the first to draw them with a computer. He showed that they describe many rough
+    things in nature better than smooth curves do.
+vocabulary:
+  - term: Fractal
+    meaning: a shape that shows similar detail at every scale.
+  - term: Self-similar
+    meaning: made of smaller copies of itself.
+  - term: Iteration
+    meaning: repeating a step, using the last result each time.
+  - term: Random
+    meaning: not predictable from one step to the next.
+  - term: Dimension
+    meaning: a number that tells how a shape fills space.
+pictures:
+  - file: companion-triangle.tex
+    alt: "A Sierpinski triangle: a triangle divided again and again, with the middle triangle
+      removed each time."
+    caption: The Sierpinski triangle after four steps.
+  - file: companion-mandelbrot.jpg
+    alt: A photograph of Benoit Mandelbrot.
+    caption: Benoit Mandelbrot (1924-2010).
+    credit: Steve Jurvetson
+    license: CC BY 2.0
+    source: https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot,_TED_2010_(3x4_cropped).jpg

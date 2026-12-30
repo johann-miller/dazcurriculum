@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - In a plain loop, the inside and the outside never meet. The half twist joins the front
+    of the strip to its own back. So the line you draw goes all the way around twice and
+    covers both "sides" before it meets its start. The loop also has only one edge.
+  - When you cut along the middle, you expect two pieces. But the one long edge keeps
+    everything together. You get a single loop, twice as long, with two full twists. It is
+    no longer a Möbius strip.
+  - Cutting at one third is different. Your cut goes around twice before it closes. It
+    takes off the outer edge as one long loop and leaves the middle as a smaller Möbius
+    strip, linked through it.
+  - With two half twists, the strip has two sides again. The two pieces come apart, but
+    they are linked like a chain.
+connections:
+  - Some conveyor belts have a half twist, so that they wear evenly on both sides.
+  - The recycling symbol is a loop of arrows with a twist.
+  - Some roller coasters have a single track that passes the station twice, on the same
+    principle.
+history:
+  - In 1858 two German mathematicians, August Ferdinand Möbius and Johann Benedict
+    Listing, described the strip independently of each other. It is named after Möbius,
+    although Listing had also given the field its name, topology.
+  - The shape itself is much older. Roman mosaics from about 1,800 years ago show a band
+    with a single twist, but we don't know whether the artists noticed anything special
+    about it.
+vocabulary:
+  - term: Topology
+    meaning: the study of shapes that stay the same when they are bent or stretched.
+  - term: Surface
+    meaning: the outside of something.
+  - term: Edge
+    meaning: the border of a surface.
+  - term: Half twist
+    meaning: a turn of 180 degrees.
+  - term: Prediction
+    meaning: what you expect to happen, before you test it.
+pictures:
+  - file: companion-strip.jpg
+    alt: A strip of paper joined into a loop with a half twist.
+    caption: A Möbius strip made of paper.
+    credit: David Benbennick
+    license: CC BY-SA 2.0
+    source: https://commons.wikimedia.org/wiki/File:M%C3%B6bius_Strip.jpg

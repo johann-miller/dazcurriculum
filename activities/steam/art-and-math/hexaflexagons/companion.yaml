@@ -1,0 +1,46 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A strip of paper has two sides. When you fold it into a hexagon, some triangles end up
+    on the front, some on the back and some hidden between the layers. The hidden ones
+    make up the third face.
+  - When you pinch and open it, you turn each pair of triangles over like the pages of a
+    book. The hidden face comes to the front, the front goes to the back, and the back
+    folds inside. After three flexes, you are back where you started.
+  - "The strip has 10 triangles, and two are glued together. That leaves 9 triangles with
+    two sides each: 18 triangles to show. Six fit on each face, so there are exactly 3
+    faces."
+  - Patterns change as you flex, because the triangles also turn. The corner that was in
+    the middle of the hexagon moves to the outside.
+connections:
+  - Folded maps, airbags and solar panels on satellites are folded so that they open
+    smoothly.
+  - Some greeting cards and toys use flexagons to hide a picture.
+  - Proteins in your body also work because of the way a long chain folds.
+history:
+  - The hexaflexagon began with scraps. In 1939 Arthur Stone, who was British, was
+    studying at Princeton University. The story goes that American paper was too big for
+    his binder from home, so he trimmed it and played with the strips that were left over.
+  - Soon Bryant Tuckerman, John Tukey and Richard Feynman were folding too, and the four
+    friends called themselves the Princeton Flexagon Committee. Feynman later won a Nobel
+    Prize in Physics.
+vocabulary:
+  - term: Hexagon
+    meaning: a shape with six sides.
+  - term: Equilateral triangle
+    meaning: a triangle with three equal sides.
+  - term: Face
+    meaning: one flat side that you can see.
+  - term: Flex
+    meaning: to bend and open.
+  - term: Hexaflexagon
+    meaning: a folded paper hexagon with hidden faces.
+pictures:
+  - file: companion-strip.tex
+    alt: A strip of ten triangles. Folding it gives a hexagon with three faces.
+    caption: 9 triangles x 2 sides = 18 = 3 faces of 6.
+  - file: companion-hexahexaflexagon.jpg
+    alt: Two paper hexagons made of triangles, with small dancing figures drawn on them.
+    caption: Two sides of a larger flexagon that has six faces.
+    credit: Anna Frodesiak
+    license: CC0
+    source: https://commons.wikimedia.org/wiki/File:Hexahexaflexagon_-_two_sides_-_01.jpg

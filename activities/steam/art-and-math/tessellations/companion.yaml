@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Start with something that already tiles, such as a square. When you cut a bump from
+    the left side and slide it to the right, the bump on one tile fits exactly into the
+    gap of the next. You take away and add the same amount, so the area never changes.
+  - Which shapes tile by themselves? Look at a corner where tiles meet. The angles must
+    add up to 360 degrees. A square has 90, and 4 of them fit. A triangle has 60, and 6
+    fit. A hexagon has 120, and 3 fit. A regular pentagon has 108. Three make 324, which
+    leaves a gap, and four are too many.
+  - Pieces must slide and not flip. Sliding is called translation. If you also allow
+    turning or flipping, you can make other families of patterns.
+connections:
+  - Bees build with hexagons, which hold the most honey for the least wax.
+  - Paving stones often have a shape that locks each one to its neighbors.
+  - Fabric and wallpaper are designed as one tile that repeats.
+history:
+  - People have decorated walls with repeating tiles for thousands of years. Muslim
+    artists in Spain and Morocco became masters of it, for example in the Alhambra palace
+    in Granada.
+  - The Dutch artist M. C. Escher visited the Alhambra again in 1936 and spent days
+    copying its patterns. Afterward he turned the idea into interlocking birds, fish and
+    lizards. Mathematicians admired his pictures, although he believed that he had no
+    talent for mathematics.
+vocabulary:
+  - term: Tessellation
+    meaning: a pattern of shapes with no gaps or overlaps.
+  - term: Translation
+    meaning: sliding a shape without turning it.
+  - term: Regular polygon
+    meaning: a flat shape with equal sides and equal angles.
+  - term: Area
+    meaning: how much space a flat shape covers.
+  - term: Vertex
+    meaning: a corner point.
+pictures:
+  - file: companion-corners.tex
+    alt: "Around a point: six triangles, four squares and three hexagons fit. Three pentagons
+      leave a gap."
+    caption: Three regular pentagons leave a gap of 36 degrees.
+  - file: companion-tiles.jpg
+    alt: A wall covered with small colored tiles in a star pattern.
+    caption: Ceramic tiles in Marrakech, Morocco.
+    credit: Ian Alexander
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Ceramic_Tile_Tessellations_in_Marrakech.jpg

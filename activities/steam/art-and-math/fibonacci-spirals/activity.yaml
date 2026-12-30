@@ -3,6 +3,9 @@ title: Fibonacci Spirals
 bands: [high]
 minutes: 30
 
+context: The same number sequence turns up in pine cones, sunflowers, a puzzle about
+  rabbits and ancient Indian poetry. Some of the claims about it are true and some are
+  not. Today you will learn to tell the difference.
 objective: Build a spiral from a number sequence and find the ratio it approaches.
 
 materials:

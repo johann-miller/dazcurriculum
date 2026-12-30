@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "A tangram has 7 pieces: 5 triangles, 1 square and 1 slanted shape called a
+    parallelogram. All of them come from one big square."
+  - The pieces fit together in many ways. The two small triangles make a square. They also
+    make the slanted shape, or a bigger triangle! That is because their sides match.
+  - Everyone uses the same 7 pieces. So every animal covers the same amount of table, even
+    if one looks long and thin and another looks short and fat. We say that they have the
+    same area.
+connections:
+  - Quilts are made by sewing small shapes together.
+  - Floor tiles fit together with no gaps.
+  - When you pack a suitcase, you turn things around until they fit.
+history:
+  - The tangram comes from China. It was probably made up about 200 years ago or a little
+    more. Sailors on trading ships took it home. In 1816, one came on a ship to
+    Philadelphia. Soon people in America and Europe loved it too. They made books full of
+    pictures to copy.
+vocabulary:
+  - term: Tangram
+    meaning: a puzzle with 7 flat pieces from China.
+  - term: Triangle
+    meaning: a shape with three sides.
+  - term: Parallelogram
+    meaning: a slanted shape with four sides.
+  - term: Area
+    meaning: how much space a flat shape covers.
+pictures:
+  - file: companion-two.tex
+    alt: Two small triangles put together in three ways to make a square, a bigger triangle
+      and a parallelogram.
+    caption: Two small triangles can make three shapes.
+  - file: companion-tangram.jpg
+    alt: A set of seven tangram pieces.
+    caption: A tangram set.
+    credit: Nevit Dilmen
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Tangram_set_00.jpg

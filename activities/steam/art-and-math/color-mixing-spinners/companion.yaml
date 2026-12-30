@@ -1,0 +1,39 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When something moves in front of your eyes, you still see it for a tiny moment after
+    it is gone. When the spinner goes fast, the next color comes before the last one goes
+    away. Your eyes and brain mix them into one new color.
+  - Red and yellow mix to orange. When the spinner slows down, your eyes can keep up
+    again, and the colors come back.
+  - With six colors you might guess that you will see a rainbow. But you see gray or tan!
+    If the colors were perfect, like the colors of light, it would look almost white.
+    Crayons are not that bright.
+connections:
+  - Movies are many still pictures shown very fast. Your eyes blend them, so things seem
+    to move.
+  - A TV has only red, green and blue dots. Your eyes mix them into all the other colors.
+  - A fan with spinning blades looks like a blurry circle.
+history:
+  - More than 300 years ago, Isaac Newton found out that white light is made of many
+    colors. He drew them in a circle. Later, James Clerk Maxwell spun tops with colored
+    paper to study how our eyes mix colors. In 1861, he showed people one of the first
+    color photos. It was a picture of a ribbon.
+vocabulary:
+  - term: Mix
+    meaning: to put things together.
+  - term: Spin
+    meaning: to turn around fast.
+  - term: Color wheel
+    meaning: a circle that shows colors in order.
+  - term: Blend
+    meaning: to mix so well that you see only one thing.
+pictures:
+  - file: companion-wheel.tex
+    alt: "A wheel with six slices: red, orange, yellow, green, blue and purple."
+    caption: The six colors, in the same order as a rainbow.
+  - file: companion-maxwell.jpg
+    alt: A portrait of James Clerk Maxwell, a man with a big beard.
+    caption: James Clerk Maxwell used spinning tops to study color.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:James-Clerk-Maxwell-1831-1879.jpg

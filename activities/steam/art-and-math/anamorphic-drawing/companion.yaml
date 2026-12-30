@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Things look smaller when they are farther away. On a drawing that lies flat on the
+    table, the top edge is farther from your eye than the bottom edge. So the top seems to
+    shrink, both in width and, even more, in height.
+  - You undo this in advance. You make the boxes wider and taller toward the top by just
+    the right amount. From the right spot, the shrinking and the stretching cancel, and
+    your brain sees a normal picture.
+  - From any other spot they don't cancel, and it looks distorted. Closing one eye helps,
+    because two eyes can tell that the paper is flat.
+  - Your brain always has to guess what made the picture in your eye, since many different
+    shapes could make the same one. This trick is a way to make it guess wrong.
+connections:
+  - Words such as BUS LANE and SCHOOL are stretched on roads so that drivers can read them.
+  - Ads painted on sports fields look upright on TV but stretched from the seats.
+  - Sidewalk artists draw holes and waterfalls that look real from one place.
+history:
+  - The oldest known example is a drawing of an eye by Leonardo da Vinci, made around
+    1500. In 1533 Hans Holbein painted two rich and learned men with their books and
+    instruments. Across the floor is a strange gray shape. From the side it turns into a
+    skull, a common reminder at the time that life is short.
+vocabulary:
+  - term: Anamorphosis
+    meaning: a picture that looks right only from one position or in a curved mirror.
+  - term: Distort
+    meaning: to stretch or twist out of shape.
+  - term: Viewpoint
+    meaning: the place that you look from.
+  - term: Grid
+    meaning: lines that divide a picture into boxes.
+  - term: Illusion
+    meaning: something that looks different from what it really is.
+pictures:
+  - file: companion-eye.tex
+    alt: An eye looks at a flat drawing at a low angle. The lines from the eye to equal steps
+      on an upright picture hit the table at growing distances.
+    caption: Equal steps in the picture you see become longer and longer steps on the table.
+  - file: companion-ambassadors.jpg
+    alt: A painting of two men beside a table with instruments. A long stretched gray shape
+      lies across the floor.
+    caption: The Ambassadors (1533) by Hans Holbein. The stretched shape at the bottom is a
+      skull. Look at it from the side.
+    credit: Hans Holbein the Younger
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg

@@ -1,0 +1,3 @@
+\begin{tikzpicture}[scale=0.8]
+\fill[gray!75] (0,0)--(4.8,0)--(2.4,4.157)--cycle; \foreach \n in {0,1,2,3} {\pgfmathsetmacro{\s}{4.8/2^\n} \pgfmathtruncatemacro{\m}{2^\n-1} \foreach \r in {0,...,\m} \foreach \c in {0,...,\r} {\pgfmathtruncatemacro{\k}{\m-\r} \pgfmathtruncatemacro{\ok}{and(\c,\r-\c)} \fill[white] ({(\c+\k/2)*\s+0.5*\s},{\k*\s*0.866}) -- ++(60:\s/2) -- ++(180:\s/2) -- cycle;}}
+\end{tikzpicture}

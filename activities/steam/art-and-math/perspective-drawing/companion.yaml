@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Imagine looking at the street through a window and tracing what you see on the glass.
+    Each point in the scene sends a straight line to your eye, and it is drawn where the
+    line crosses the glass. All of perspective follows from that.
+  - Lines that are parallel in the real world and run away from you seem to meet at one
+    point. The horizon is at the height of your eyes. Lines above eye level slope down to
+    it, and lines below slope up.
+  - Each post forms a triangle with the vanishing point. All of these triangles have the
+    same angles, so they are similar, and the ratio of height to distance is the same for
+    all of them.
+  - "This also tells you about real distances. A post that is drawn half as tall is twice
+    as far away from you. Posts at equal real distances are therefore not evenly spaced on
+    paper: they crowd together toward the vanishing point."
+connections:
+  - Video games compute this projection for millions of points, many times a second.
+  - Self-driving cars and phone apps use it in reverse, to estimate distance from a
+    picture.
+  - Investigators can work out a person's height from a photo if something of known size
+    is in it.
+history:
+  - Filippo Brunelleschi, who built the great dome of Florence Cathedral, worked out
+    linear perspective between about 1415 and 1420. According to his early biographers, he
+    painted a building, drilled a hole in the panel and had people look through it from
+    the back, to show how well the picture matched the real view.
+  - In about 1435 his friend Leon Battista Alberti wrote down the rules in a book on
+    painting. Within a few decades artists all over Italy were using them.
+vocabulary:
+  - term: Horizon line
+    meaning: the level of the viewer's eyes.
+  - term: Vanishing point
+    meaning: the point where receding parallel lines seem to meet.
+  - term: Similar triangles
+    meaning: triangles with the same angles and sides in proportion.
+  - term: Projection
+    meaning: showing a solid scene on a flat surface.
+  - term: Ratio
+    meaning: one number divided by another.
+pictures:
+  - file: companion-similar.tex
+    alt: Four posts between two lines that meet at a vanishing point.
+    caption: "Similar triangles: the ratio of height to distance is the same for each post."
+  - file: companion-brunelleschi.jpg
+    alt: "A detail of an old wall painting: the head of a man with dark hair, seen from the
+      side."
+    caption: Filippo Brunelleschi (1377-1446), painted by Masaccio.
+    credit: Masaccio; scan by Sailko
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi-184.jpg

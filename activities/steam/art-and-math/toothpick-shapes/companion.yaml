@@ -1,0 +1,35 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A square is wobbly. If you push on a corner, it leans over. The toothpicks do not
+    bend, but the corners do. A triangle can't lean. Its three sides hold each other in
+    place.
+  - A cube is made of squares, so it wobbles too. If you put a toothpick across a square,
+    you get two triangles, and it gets strong.
+  - A pyramid has triangles on its sides. That is why it stands so well.
+  - A flat shape, like a square, has only sides and corners. A cube takes up space. You
+    can hold it and put things inside. We call it a solid shape.
+connections:
+  - Climbing domes at the playground are made of triangles.
+  - The Great Pyramid in Egypt has stood for about 4,500 years.
+  - Dice are cubes, and so are many boxes.
+history:
+  - Buckminster Fuller was an inventor. He wanted to build big rooms with very little
+    material. In the 1940s, he and his students built round domes from many triangles. A
+    dome like that needs no posts in the middle. The first one was built even earlier in
+    Germany, for a place where people look at stars.
+vocabulary:
+  - term: Edge
+    meaning: the line where two sides meet.
+  - term: Corner
+    meaning: the point where edges meet.
+  - term: Cube
+    meaning: a solid shape with 6 square faces.
+  - term: Pyramid
+    meaning: a solid shape with triangles that meet at the top.
+pictures:
+  - file: companion-biosphere.jpg
+    alt: A giant round building made of many small triangles.
+    caption: A big dome made of triangles in Montreal, Canada.
+    credit: Eberhard von Nellenburg
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Mtl._Biosphere_in_Sept._2004.jpg
