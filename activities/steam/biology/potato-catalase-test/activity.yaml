@@ -3,6 +3,9 @@ title: Potato Catalase Test
 bands: [high]
 minutes: 30
 
+context: "Every cell in a potato, and in you, makes a small amount of poison: hydrogen
+  peroxide. It also makes the enzyme that destroys it. Today you will test what that
+  enzyme can and can't handle."
 objective: Test how temperature and surface area affect an enzyme.
 
 materials:

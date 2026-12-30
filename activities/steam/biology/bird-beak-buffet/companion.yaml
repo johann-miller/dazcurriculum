@@ -1,0 +1,34 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Tweezers are thin, like the beak of a bird that picks up worms or bugs. A spoon is
+    wide, like the beak of a duck. A clothespin is strong and pinches, like the beak of a
+    bird that cracks seeds.
+  - No beak is best at everything. A thin beak can grab a worm, but it can't crack a nut.
+    A strong beak can crack a nut, but it can't reach a bug in a tiny hole.
+  - Birds with the right beak for the food around them get more to eat. They stay healthy
+    and have more chicks. Their chicks have beaks like theirs.
+connections:
+  - A hummingbird has a long, thin beak to drink from flowers.
+  - A woodpecker has a hard beak, like a chisel, to make holes in trees.
+  - Look at tools in a kitchen. A spoon, a fork and tongs each do a different job too.
+history:
+  - Almost 200 years ago, Charles Darwin sailed around the world. He stopped at the
+    Galápagos Islands and brought home some small birds. A bird expert named John Gould
+    looked at them. He saw that they were different kinds of finches, each with its own
+    kind of beak. This helped Darwin think about how animals change over a very long time.
+vocabulary:
+  - term: Beak
+    meaning: the hard mouth of a bird.
+  - term: Tool
+    meaning: something that helps you do a job.
+  - term: Food
+    meaning: what living things eat to live and grow.
+  - term: Finch
+    meaning: a small bird that often eats seeds.
+pictures:
+  - file: companion-finches.jpg
+    alt: A drawing of four bird heads. Each has a beak of a different size.
+    caption: Four finches from the Galápagos Islands. Look at their beaks!
+    credit: John Gould
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg

@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "The population starts with variation: three colors. The fabric is the environment.
+    The predator removes the beans that stand out, so the matching color survives more
+    often. Survivors pass on their color. Those conditions, variation, inheritance and
+    unequal survival, are enough for the population to change."
+  - Notice what isn't needed. No bean tries to adapt, and there is no goal. If the fabric
+    changes, a different color is favored. "Fit" means fit for one environment, at one
+    time.
+  - "The change speeds up at first. If one color survives at twice the rate of another,
+    the ratio between them doubles every generation: 1, 2, 4, 8, 16."
+  - Chance plays a part too. In a small population a color can vanish by bad luck, even a
+    well-hidden one. This is called genetic drift. It is why you should compare your
+    results with other groups.
+  - The model leaves a lot out. Real offspring are not exact copies, new variations arise
+    by mutation, and camouflage is only one of many traits.
+connections:
+  - Bacteria that resist an antibiotic survive it and multiply. That is why doctors avoid
+    giving antibiotics when they aren't needed.
+  - Farmers see the same thing in weeds and insects that no longer respond to sprays.
+  - Dog breeds and corn come from artificial selection, in which people choose who
+    reproduces.
+history:
+  - Charles Darwin worked on the idea of natural selection for some twenty years without
+    publishing it. In 1858 a paper arrived from Alfred Russel Wallace, who was collecting
+    animals in the islands of Southeast Asia. Wallace had reached the same idea on his
+    own.
+  - Their writings were published together that year, and in 1859 Darwin published On the
+    Origin of Species. Neither knew how traits are passed on. Gregor Mendel's work on that
+    appeared in 1866, but hardly anyone noticed it until 1900.
+vocabulary:
+  - term: Natural selection
+    meaning: the process in which individuals with helpful traits leave more offspring.
+  - term: Variation
+    meaning: differences between the members of a population.
+  - term: Inheritance
+    meaning: the passing of traits from parents to offspring.
+  - term: Genetic drift
+    meaning: change in a population caused by chance.
+  - term: Adaptation
+    meaning: a trait that helps a living thing survive in its environment.
+pictures:
+  - file: companion-graph.tex
+    alt: A graph of three lines over generations. One rises and two fall.
+    caption: A typical result. The matching color takes over.
+  - file: companion-wallace.jpg
+    alt: A photograph of Alfred Russel Wallace, an old man with a white beard and glasses.
+    caption: Alfred Russel Wallace (1823-1913), in about 1895.
+    credit: London Stereoscopic and Photographic Company
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Alfred-Russel-Wallace-c1895.jpg

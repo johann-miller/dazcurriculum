@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Each exchange is a contact. If an infected cup meets a clean one, both are infected
+    afterward. So the number can double each round: 1, 2, 4, 8. That is exponential
+    growth. It looks slow at first and then becomes overwhelming. Ten rounds could reach
+    1,024 people."
+  - It often grows more slowly than the maximum. When two infected people meet, nothing
+    new happens, and the more people are infected, the more often that occurs. In real
+    epidemics, the curve bends for the same reason.
+  - To trace the source, start with the clean cups. Everyone they met must have been clean
+    at the time of that meeting. This removes many suspects. Usually two people are left,
+    the pair from the first infected exchange, because after it their cups were the same.
+  - Vaccinated people break chains. If each case infects fewer than one other person on
+    average, the outbreak dies out. This also protects people who can't be vaccinated.
+connections:
+  - Health departments use contact tracing to stop outbreaks of measles and food poisoning.
+  - Rumors, videos and computer viruses spread by the same mathematics.
+  - Washing hands and staying home when you are sick lower the number of people each case
+    infects.
+history:
+  - "Smallpox killed a large share of the people who caught it. In 1796 the English doctor
+    Edward Jenner tested an idea: people who had caught the mild disease cowpox seemed to
+    be protected. He gave cowpox to the 8-year-old son of his gardener, and later exposed
+    him to smallpox. The boy stayed healthy. An experiment like that on a child would not
+    be allowed today."
+  - The word "vaccine" comes from the Latin word for cow. After a worldwide campaign, the
+    World Health Organization declared smallpox gone in 1980. It is the only human disease
+    that has been wiped out.
+vocabulary:
+  - term: Epidemic
+    meaning: the rapid spread of a disease through many people.
+  - term: Contact tracing
+    meaning: finding everyone an infected person met.
+  - term: Exponential growth
+    meaning: growth by the same factor in each step.
+  - term: Vaccine
+    meaning: something that trains the body to fight a disease.
+  - term: Herd immunity
+    meaning: protection for everyone when enough people are immune.
+pictures:
+  - file: companion-tree.tex
+    alt: A branching diagram. One case becomes two, then four, then eight.
+    caption: The most cups that can be infected after each round.
+  - file: companion-jenner.jpg
+    alt: A painting of Edward Jenner in a dark coat.
+    caption: Edward Jenner (1749-1823).
+    credit: James Northcote
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg

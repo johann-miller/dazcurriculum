@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The lines in a leaf are called veins. They are like little pipes. They bring water
+    from the roots to the leaf. They also carry food from the leaf to the rest of the
+    plant.
+  - The veins make the leaf stiff too, so it can stay flat and catch the sun. They stick
+    out on the back. That is why the crayon shows them.
+  - A leaf uses sunlight, water and air to make sugar. The sugar is food for the plant.
+    The leaf also gives off oxygen, the gas we need to breathe.
+connections:
+  - You have veins too. Look at the inside of your wrist.
+  - We eat many leaves, like lettuce, spinach and cabbage.
+  - Leaves change color in fall when the green part goes away. Then you can see the yellow
+    and orange.
+history:
+  - In 1779, a doctor named Jan Ingenhousz put plants under water and watched them. In the
+    sun, the leaves made tiny bubbles. In the dark, the bubbles stopped. So he learned
+    that leaves need sunlight to do their work. We call this work photosynthesis.
+vocabulary:
+  - term: Leaf
+    meaning: the flat part of a plant that catches sunlight.
+  - term: Vein
+    meaning: a tiny pipe that carries water and food.
+  - term: Stem
+    meaning: the part that holds the leaf up.
+  - term: Oxygen
+    meaning: the gas in the air that we need to breathe.
+pictures:
+  - file: companion-kitchen.tex
+    alt: A leaf with arrows. Sunlight and air go in, water comes up the stem, and oxygen goes
+      out.
+    caption: What goes in and out of a leaf.
+  - file: companion-ingenhousz.jpg
+    alt: An old portrait of Jan Ingenhousz.
+    caption: Jan Ingenhousz found out that leaves need light.
+    credit: Unknnown
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Jan_Ingenhousz.jpg

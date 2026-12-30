@@ -1,0 +1,39 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Your body is warm. In cold water, the heat leaves your hand very fast. That is why
+    your hand feels cold.
+  - Fat slows the heat down. It is like a thick coat. In the blubber glove, the heat stays
+    in your hand longer. So your hand feels warmer.
+  - The fat does not make heat. Your body makes the heat, and the fat keeps it in.
+    Something that keeps heat in is called an insulator.
+connections:
+  - A winter coat keeps your heat in, just like blubber. It has fluffy stuff with air
+    inside.
+  - Houses have fluffy material in the walls to keep the heat in.
+  - Penguins have blubber and thick feathers. They also stand close together to stay warm.
+history:
+  - Matthew Henson was an explorer. In 1909, he and Robert Peary traveled over the ice
+    with four Inuit men to look for the North Pole. They said that they got there. Henson
+    learned the language of the Inuit, who have lived in the cold for a very long time.
+    They taught him how to drive dog sleds and how to stay warm. He was one of the first
+    famous Black explorers.
+vocabulary:
+  - term: Blubber
+    meaning: a thick layer of fat under the skin.
+  - term: Insulator
+    meaning: something that slows heat down.
+  - term: Heat
+    meaning: the energy that makes things warm.
+  - term: Arctic
+    meaning: the cold place around the North Pole.
+pictures:
+  - file: companion-blubber.tex
+    alt: A hand in water with thick fat around it. Only a small arrow of heat gets out. A bare
+      hand has big arrows of heat going out.
+    caption: "No fat: lots of heat gets out. With fat: only a little gets out."
+  - file: companion-henson.jpg
+    alt: A photograph of Matthew Henson in a thick fur coat and hood.
+    caption: Matthew Henson in warm fur clothes.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg

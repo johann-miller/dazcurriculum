@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The bird does not choose a color on purpose. It just finds the moths that stand out
+    first. On newspaper, the white dots are easier to see, so more of the printed ones
+    survive. On white paper it is the reverse.
+  - The survivors have the young, and the young look like their parents. So the next
+    generation has more of the color that was hard to see. Repeat this many times and the
+    population changes. This is natural selection.
+  - "Three things are needed: the animals differ, the differences are passed on, and the
+    differences affect who survives. No single moth changes its color or tries to fit in."
+  - Your count depends on chance as well. With 60 moths a few lucky finds matter, and that
+    is why scientists use large numbers and repeat their tests.
+connections:
+  - Snowshoe hares are brown in summer and white in winter.
+  - Tigers look bright orange to us, but deer cannot see orange well. To them, a tiger
+    blends into the grass.
+  - Germs change in the same way. When a medicine kills most of them, the ones that resist
+    it survive and multiply.
+history:
+  - Peppered moths in England were mostly pale with dark specks, and they blended in with
+    light tree bark. During the 1800s, factories covered the trees with soot. A dark form,
+    seen in Manchester in 1848, became common, and by 1895 about 98% of the moths there
+    were dark. When the air was cleaned up, the pale form came back.
+  - In the 1950s Bernard Kettlewell tested whether birds were the reason. Others
+    criticized his methods. So Michael Majerus ran a seven-year study starting in 2001,
+    and it supported the explanation.
+vocabulary:
+  - term: Camouflage
+    meaning: colors or shapes that help an animal blend in.
+  - term: Habitat
+    meaning: the place where an animal lives.
+  - term: Population
+    meaning: all the animals of one kind in a place.
+  - term: Generation
+    meaning: all the young born at about the same time.
+  - term: Natural selection
+    meaning: the process in which living things that fit their surroundings leave more young.
+pictures:
+  - file: companion-moth.jpg
+    alt: A white moth with small black spots.
+    caption: A peppered moth in its light form.
+    credit: Chiswick Chap
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Biston.betularia.7200.jpg

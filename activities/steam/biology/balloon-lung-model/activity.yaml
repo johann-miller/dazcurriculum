@@ -3,6 +3,8 @@ title: Balloon Lung Model
 bands: [middle]
 minutes: 30
 
+context: Your lungs have no muscles of their own. So how do they fill with air about
+  20,000 times a day? Today you will build a model that shows the trick.
 objective: Build a model that shows how the diaphragm moves air.
 
 materials:

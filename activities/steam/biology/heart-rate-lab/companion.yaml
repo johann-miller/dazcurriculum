@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The heart is a double pump. The right side sends blood to the lungs, where it picks up
+    oxygen. The left side sends that blood to the rest of the body. Each push stretches
+    the arteries a little, and that is the pulse you feel at your wrist.
+  - Working muscles burn sugar with oxygen, and they need up to 20 times as much blood as
+    resting ones. So your brain and hormones tell the heart to beat faster and harder. You
+    breathe faster for the same reason.
+  - After you stop, the muscles still need extra oxygen for a while. The heart rate falls
+    quickly in the first minute and then more slowly. People who exercise often usually
+    have a stronger heart. It moves more blood with each beat, so it beats less often at
+    rest.
+  - Counting for 15 seconds and multiplying by 4 saves time, but it also multiplies any
+    mistake by 4. Missing one beat changes your answer by 4.
+connections:
+  - Small animals have fast hearts. A mouse's heart beats about 10 times a second, and a
+    blue whale's only a few times a minute.
+  - Fitness watches shine green light into the skin and measure how much blood is there.
+  - Astronauts' hearts get weaker in space because they do not have to pump against
+    gravity, so astronauts exercise every day.
+history:
+  - For more than a thousand years doctors believed that the liver kept making new blood,
+    which the body used up. In 1628 the English doctor William Harvey published a book
+    that showed otherwise. He calculated how much blood the heart pumps, and it was far
+    too much to be made from food. The same blood had to be going around in a circle.
+  - In 1816 René Laennec, a French doctor who also carved wooden flutes, used a tube to
+    listen to a patient's heart. It became the stethoscope.
+vocabulary:
+  - term: Pulse
+    meaning: the beat you can feel in an artery.
+  - term: Heart rate
+    meaning: the number of beats per minute.
+  - term: Artery
+    meaning: a blood vessel that carries blood away from the heart.
+  - term: Oxygen
+    meaning: the gas that cells need to release energy.
+  - term: Recovery
+    meaning: the return to the resting state.
+pictures:
+  - file: companion-loop.tex
+    alt: A figure eight. Blood goes from the right side of the heart to the lungs, back to the
+      left side, out to the body and back.
+    caption: Blood travels in two loops, one through the lungs and one through the body.
+  - file: companion-laennec.jpg
+    alt: A portrait of René Laennec.
+    caption: René Laennec (1781-1826), who invented the stethoscope.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Rene-Theophile-Hyacinthe_Laennec.jpg

@@ -1,0 +1,37 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Every insect has three body parts. The head has the eyes, the mouth and two antennae.
+    The middle part has the legs and wings. The end part holds the stomach.
+  - Every insect has six legs. A spider has eight legs and only two body parts, so it is
+    not an insect.
+  - Insects have no bones inside. They have a hard shell on the outside, like a suit of
+    armor.
+  - An insect's body fits the place where it lives. A water bug has legs like paddles. A
+    bug on a tree may look just like a leaf or a stick, so birds can't find it.
+connections:
+  - Bees carry pollen from flower to flower. Without them we would have fewer apples and
+    berries.
+  - Ants can lift things much heavier than they are.
+  - Crickets make sounds by rubbing their wings together.
+history:
+  - More than 300 years ago, many people thought insects were bad and did not care about
+    them. Maria Sibylla Merian did. She watched caterpillars every day and painted how
+    they turned into butterflies. In 1699, she sailed across the ocean with her daughter
+    to Suriname, in South America, to study insects in the rain forest. Her book has
+    beautiful pictures.
+vocabulary:
+  - term: Insect
+    meaning: an animal with six legs and three body parts.
+  - term: Antennae
+    meaning: two feelers on the head that smell and touch.
+  - term: Wings
+    meaning: parts that help an animal fly.
+  - term: Caterpillar
+    meaning: a young butterfly or moth, before it has wings.
+pictures:
+  - file: companion-merian.jpg
+    alt: A painting of a woman with a white collar.
+    caption: Maria Sibylla Merian, who painted insects.
+    credit: Jacob Marrel
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Bildnis_der_Maria_Sibylla_Merian,_1679.jpg

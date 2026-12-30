@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Under your lungs is a dome-shaped muscle called the diaphragm. When it tightens, it
+    moves down and flattens, and the space in your chest gets bigger. The air inside has
+    more room, so its pressure drops below the pressure outside. Outside air is then
+    pushed in.
+  - When the diaphragm relaxes, it moves back up. The space shrinks, the pressure rises,
+    and air is pushed out.
+  - The model shows this well. You never blow into the balloon. You only change the space
+    around it. If there is a leak at the clay, air enters there and the balloon does not
+    fill.
+  - Every model leaves things out. Your chest also widens as the ribs move. Your lungs are
+    not hollow bags but more like sponges, with about 480 million tiny sacs. And there is
+    hardly any space between your lungs and your chest wall.
+connections:
+  - Hiccups happen when your diaphragm tightens suddenly.
+  - Singers and wind players train their diaphragm to control the flow of air.
+  - A vacuum cleaner works on the same idea. A fan lowers the pressure inside, and air
+    rushes in.
+history:
+  - The disease polio could paralyze the muscles used for breathing. In 1928 a machine by
+    Philip Drinker and Louis Shaw was first used with a patient, at the Boston Children's
+    Hospital. The body lay inside a sealed tank, and a pump lowered and raised the
+    pressure around the chest. That moved air in and out, just as in your bottle.
+  - When polio spread in the following decades, some hospitals had whole rooms of these
+    "iron lungs". Vaccines have since made polio very rare.
+vocabulary:
+  - term: Diaphragm
+    meaning: the muscle under the lungs that moves air in and out.
+  - term: Pressure
+    meaning: how hard something pushes on each bit of a surface.
+  - term: Inhale
+    meaning: to breathe in.
+  - term: Exhale
+    meaning: to breathe out.
+  - term: Model
+    meaning: something simple that shows how a real thing works.
+pictures:
+  - file: companion-breath.tex
+    alt: Two chests. In one the diaphragm is down and air goes in. In the other it is up and
+      air goes out.
+    caption: Breathing in and breathing out.
+  - file: companion-iron-lung.jpg
+    alt: A large metal tube, pulled open to show a flat bed inside. One end has a hole for the
+      head.
+    caption: An iron lung. The patient's head stays outside.
+    credit: CDC/GHO/Mary Hilpertshauser
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg

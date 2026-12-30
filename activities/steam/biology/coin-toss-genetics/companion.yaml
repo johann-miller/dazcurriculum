@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Most genes come in pairs, one copy from each parent. Different versions of a gene are
+    called alleles. A Tt parent passes on T or t with equal chance, just like a fair coin.
+    So two coins stand for two parents, and each toss is one child.
+  - "There are four equally likely outcomes: TT, Tt, tT and tt. The middle two are the
+    same, so the ratio is 1:2:1. If T is dominant, one copy is enough to show the trait.
+    TT and Tt then look alike, and the visible ratio is 3:1."
+  - Your 40 tosses will probably miss 10:20:10 by a few. That is normal. Random variation
+    grows with the square root of the number of tosses, so the percentage error shrinks as
+    the sample gets bigger. That is why the class total is usually closer.
+  - Coins have no memory, and neither do genes. After three children without the trait,
+    the chance for the fourth is still 1 in 4.
+  - Real traits are often messier. Eye color and height depend on many genes, so a single
+    Punnett square can't predict them.
+connections:
+  - Genetic counselors use these probabilities to help families understand the risk of
+    some inherited diseases.
+  - Plant breeders use them to plan crosses for crops.
+  - "Casinos and insurance companies rely on the same law: one result is unpredictable,
+    but thousands together are very predictable."
+history:
+  - Gregor Mendel was a friar in what is now the Czech Republic. From 1856 to 1863 he
+    crossed thousands of pea plants and, unusually for a biologist of his time, counted
+    the results. When he crossed yellow-seeded and green-seeded peas, all the offspring
+    were yellow, but the green came back in the next generation, in about one plant in
+    four.
+  - He published in 1866, and almost nobody noticed. Over the next 35 years, other
+    scientists mentioned his paper about three times. In 1900 three scientists
+    independently found the same rules, and discovered that Mendel had been there first.
+vocabulary:
+  - term: Gene
+    meaning: a piece of DNA with instructions for a trait.
+  - term: Allele
+    meaning: one version of a gene.
+  - term: Dominant
+    meaning: showing its effect even when only one copy is present.
+  - term: Recessive
+    meaning: showing its effect only when both copies are the same.
+  - term: Independent
+    meaning: not affected by earlier results.
+pictures:
+  - file: companion-punnett.tex
+    alt: A two by two Punnett square for Tt crossed with Tt.
+    caption: The Punnett square for Tt x Tt.
+  - file: companion-mendel.jpg
+    alt: A portrait of Gregor Mendel, a man with glasses.
+    caption: Gregor Mendel (1822-1884).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg

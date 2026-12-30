@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Molecules never stop moving. When a substance is more concentrated in one place, more
+    molecules wander out than in, and it spreads until it is even. This is diffusion. It
+    needs no pump.
+  - Plastic film looks solid, but there are gaps between its long molecules. Iodine
+    molecules are small enough to slip through. A starch molecule is thousands of times
+    larger and can't.
+  - Inside the bag, the iodine slides into the coils of the starch and turns blue-black.
+    Because it is tied up there, little free iodine remains inside, so more keeps
+    entering. That is why the cup gets lighter and does not just stop at an even level.
+  - A cell membrane is selective in a cleverer way. It is a double layer of fatty
+    molecules with protein gates. Small uncharged molecules slip through. Ions, sugar and
+    even most water go through special channels, and some are pumped against the flow,
+    which costs energy.
+connections:
+  - In a dialysis machine, blood flows past a membrane. Waste passes through, and blood
+    cells and proteins stay.
+  - Tea bags hold back the leaves and let the flavor out.
+  - Oxygen reaches your blood by diffusion through walls thinner than a thousandth of a
+    millimeter.
+history:
+  - The Scottish chemist Thomas Graham studied how gases and dissolved substances spread.
+    He found that a membrane could separate small molecules from large ones, built a
+    simple "dialyzer" and laid the groundwork for a treatment he never saw.
+  - "In 1943, in the occupied Netherlands during World War II, the doctor Willem Kolff
+    built an artificial kidney from what he could find: sausage casings, orange juice cans
+    and used auto parts. His first patients did not survive, but he kept improving it. In
+    1945 it saved a woman's life. Today dialysis keeps millions of people alive."
+vocabulary:
+  - term: Diffusion
+    meaning: the spreading of a substance from high to low concentration.
+  - term: Membrane
+    meaning: a thin layer that separates two spaces.
+  - term: Semipermeable
+    meaning: letting some substances through but not others.
+  - term: Concentration
+    meaning: how much of a substance is in a given volume.
+  - term: Dialysis
+    meaning: separating molecules by size with a membrane.
+pictures:
+  - file: companion-membrane.tex
+    alt: A bag with large coils inside. Small dots outside cross the wall, but the coils stay
+      in.
+    caption: Small iodine molecules cross the plastic. Large starch molecules cannot.
+  - file: companion-graham.jpg
+    alt: A photograph of Thomas Graham.
+    caption: Thomas Graham (1805-1869).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Thomas_Graham.jpg

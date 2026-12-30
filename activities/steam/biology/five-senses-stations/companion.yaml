@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "You have five main senses: seeing, hearing, touching, smelling and tasting. Your
+    eyes, ears, skin, nose and tongue pick up clues. Then they send messages to your
+    brain. Your brain puts the clues together and tells you what is there."
+  - When you use only one sense, there are fewer clues. That makes it harder. You have to
+    pay more attention!
+  - We do not use taste today. Some foods make people sick. Never taste things in science
+    unless a grown-up says it is safe.
+connections:
+  - Dogs smell much better than we do. Some dogs help find lost people.
+  - Bats find bugs in the dark by listening for echoes.
+  - Your nose helps you taste. That is why food tastes plain when you have a cold.
+history:
+  - Louis Braille lived in France about 200 years ago. He lost his sight when he was a
+    little boy. He loved to learn, but there were very few books for blind people. When he
+    was a teenager, he made a way to write with little bumps on paper. People can read the
+    bumps with their fingers. It is called braille, and you can find it on signs and
+    elevator buttons today.
+vocabulary:
+  - term: Senses
+    meaning: the ways your body learns about the world.
+  - term: Brain
+    meaning: the part inside your head that thinks.
+  - term: Clue
+    meaning: something that helps you find an answer.
+  - term: Braille
+    meaning: letters made of bumps that you can feel.
+pictures:
+  - file: companion-senses.tex
+    alt: An eye, ear, hand, nose and tongue, each with an arrow to a brain.
+    caption: Your senses send messages to your brain.
+  - file: companion-braille.jpg
+    alt: A drawing of Louis Braille.
+    caption: Louis Braille.
+    credit: Henri Thiriat
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg

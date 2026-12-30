@@ -1,0 +1,40 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The lines on your fingers are called ridges. They help you hold things, and they help
+    you feel. They were there before you were born, and the pattern stays the same your
+    whole life.
+  - There are three main patterns. In a loop, the lines go in and come back out on the
+    same side. In a whorl, they go around in a circle. In an arch, they go up and down
+    like a hill.
+  - Many people have loops. But the tiny parts of the lines are different for everyone.
+    Even twins have different fingerprints!
+  - Your skin has a little oil on it. When you touch glass, the oil makes a print. That is
+    why windows get smudges.
+connections:
+  - Some phones and doors open when you touch them with your finger.
+  - Koalas have fingerprints that look a lot like ours!
+  - Every zebra has its own pattern of stripes, just as you have your own fingerprints.
+history:
+  - More than 100 years ago in Argentina, a police worker named Juan Vucetich started to
+    collect fingerprints and sort them by their patterns. In 1892, a fingerprint helped
+    the police there solve a crime. Soon police in many countries used fingerprints too.
+vocabulary:
+  - term: Fingerprint
+    meaning: the mark made by the lines on your fingertip.
+  - term: Pattern
+    meaning: something that repeats or has a shape you know.
+  - term: Ridge
+    meaning: a line that sticks up.
+  - term: Unique
+    meaning: the only one of its kind.
+pictures:
+  - file: companion-patterns.tex
+    alt: "Three patterns side by side: a loop, a whorl and an arch."
+    caption: Loop, whorl and arch.
+  - file: companion-vucetich.jpg
+    alt: An old photograph of Juan Vucetich, a man with a short gray beard, sitting in a
+      chair.
+    caption: Juan Vucetich.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Photo_of_Juan_Vucetich.jpg

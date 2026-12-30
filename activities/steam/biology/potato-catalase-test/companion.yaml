@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Catalase turns peroxide into water and oxygen: 2 H2O2 becomes 2 H2O + O2. An enzyme
+    is a protein folded into a precise shape. The peroxide fits into a pocket, the active
+    site, where the reaction is much easier."
+  - Heat makes the protein shake. Above roughly 50 °C, the weak bonds that hold its folds
+    together break, and the pocket loses its shape. This is denaturation, and it does not
+    reverse when the potato cools. Boiling an egg does the same thing to egg white.
+  - Cold is different. The enzyme keeps its shape, but the molecules move more slowly and
+    meet less often. When it warms up, it works normally again.
+  - Chopping does not change the enzyme. It opens more cells and exposes more surface, so
+    more enzyme meets the peroxide at once.
+  - Foam height is only an indirect measure of oxygen. Bubbles pop, and cup width matters.
+    That is why all four samples need the same kind of cup.
+connections:
+  - A high fever is dangerous partly because it brings enzymes close to their limit.
+  - Vegetables are often dipped in boiling water before freezing. This destroys enzymes
+    that would spoil the taste.
+  - Pineapple contains an enzyme that breaks down protein. It keeps gelatin from setting,
+    unless the pineapple is canned, which means it was heated.
+history:
+  - Enzymes were named after yeast. In 1877 Wilhelm Kühne put the word together from Greek
+    words that mean "in yeast". Many scientists believed that such reactions needed a
+    living cell, with some special life force.
+  - Eduard Buchner ground up yeast until no living cells were left. The juice still turned
+    sugar into alcohol and carbon dioxide. No life force was needed, only chemistry. He
+    received the Nobel Prize in Chemistry in 1907.
+vocabulary:
+  - term: Enzyme
+    meaning: a protein that speeds up a reaction in living things.
+  - term: Active site
+    meaning: the pocket of an enzyme where the reaction happens.
+  - term: Substrate
+    meaning: the molecule that an enzyme acts on.
+  - term: Denature
+    meaning: to change the shape of a protein so that it no longer works.
+  - term: Optimum
+    meaning: the condition at which something works best.
+pictures:
+  - file: companion-temperature.tex
+    alt: A graph of enzyme activity against temperature. It rises slowly to a peak near body
+      temperature and then falls steeply.
+    caption: Enzymes speed up as it gets warmer, until they lose their shape.
+  - file: companion-buchner.jpg
+    alt: A photograph of Eduard Buchner, a man with a mustache.
+    caption: Eduard Buchner (1860-1917), in 1907.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Eduard_Buchner_(Nobel_1907).jpg

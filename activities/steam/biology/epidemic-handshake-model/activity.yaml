@@ -3,6 +3,9 @@ title: Epidemic Handshake Model
 bands: [high]
 minutes: 30
 
+context: Epidemiologists are disease detectives. They work out how an illness spreads, and
+  trace it back to where it started. Today your class will be the outbreak, and the
+  detectives.
 objective: Model how a disease spreads and trace it to its source.
 
 materials:

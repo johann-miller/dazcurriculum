@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - DNA sits in the nucleus of each cell, wrapped in membranes and packed around proteins.
+    To get it out, you have to open the packages one by one.
+  - "Mashing breaks up the fruit and many cell walls. The soap does what it does to greasy
+    dishes: it pulls apart the fatty membranes around the cell and the nucleus. The salt
+    helps the DNA strands clump together and lets go of some of the proteins."
+  - DNA dissolves in water but not in cold alcohol. Where the two liquids meet, the DNA
+    comes out of the water as white, slimy strands. You are seeing thousands of strands
+    tangled together. One strand is far too thin to see.
+  - Strawberries work so well because each of their cells has eight copies of every
+    chromosome. Yours have two.
+connections:
+  - DNA tests can show which people are related and can help find the cause of some
+    diseases.
+  - Farmers and scientists use DNA to choose plants that resist drought or insects.
+  - All living things use the same DNA code, from strawberries to whales.
+history:
+  - In 1869 the Swiss doctor Friedrich Miescher found a new substance in the nuclei of
+    white blood cells. He got the cells from used hospital bandages. He called it nuclein.
+    Nobody knew that it carried the instructions for life.
+  - In 1952 Rosalind Franklin and her student Raymond Gosling took a very clear X-ray
+    picture of DNA. It was shown to James Watson without her knowledge. In 1953 he and
+    Francis Crick used it, with other evidence, to work out the double helix.
+vocabulary:
+  - term: DNA
+    meaning: the molecule that stores the instructions of a living thing.
+  - term: Cell
+    meaning: the smallest living part of a plant or animal.
+  - term: Nucleus
+    meaning: the part of a cell that holds the DNA.
+  - term: Membrane
+    meaning: a thin layer around a cell or nucleus.
+  - term: Extract
+    meaning: to take something out of a mixture.
+pictures:
+  - file: companion-helix.tex
+    alt: A twisted ladder with short rungs.
+    caption: DNA is shaped like a twisted ladder.
+  - file: companion-franklin.jpg
+    alt: A photograph of Rosalind Franklin looking into a microscope.
+    caption: Rosalind Franklin (1920-1958).
+    credit: MRC Laboratory of Molecular Biology
+    license: CC BY-SA 4.0
+    source: https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg

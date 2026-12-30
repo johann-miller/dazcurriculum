@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Each pore is called a stoma (plural: stomata). Carbon dioxide enters through it for
+    photosynthesis, and oxygen leaves. But water vapor escapes through the same opening.
+    Every plant has to balance food against thirst."
+  - Two guard cells surround the pore. When they take in water, they swell and bend apart,
+    and the pore opens. When the plant is dry, they go limp and the pore closes. The inner
+    walls are thicker than the outer ones, which is why the cells bend.
+  - In most trees and houseplants, the lower surface has far more stomata. It is shaded
+    and cooler, and the air there is stiller, so less water is lost. Grasses stand upright
+    and have them on both sides. Water lilies have them on top, since the underside
+    touches water.
+  - Three views give a rough average, because stomata are not spread evenly. To compare
+    with other people's results, you would divide by the area you can see, which gives the
+    density.
+connections:
+  - A large oak can release hundreds of liters of water on a hot day. This helps make
+    clouds and cools the air.
+  - Cacti open their stomata at night, when it is cooler, and store the carbon dioxide
+    until morning.
+  - Scientists count stomata on fossil leaves to estimate how much carbon dioxide was in
+    the air long ago.
+history:
+  - For a long time people thought plants took all their food from the soil. In 1779 the
+    doctor Jan Ingenhousz showed that green leaves give off oxygen in sunlight, and that
+    part of a plant's mass comes from the air. That air has to get in somewhere, and
+    stomata are the doors. "Stoma" is the Greek word for mouth.
+vocabulary:
+  - term: Stoma
+    meaning: a pore in a leaf. The plural is stomata.
+  - term: Guard cell
+    meaning: one of the two cells that open and close a stoma.
+  - term: Transpiration
+    meaning: the loss of water vapor from a plant.
+  - term: Photosynthesis
+    meaning: making sugar from carbon dioxide and water with light.
+  - term: Density
+    meaning: how many there are in a given area.
+pictures:
+  - file: companion-guard.tex
+    alt: An open and a closed stoma. In the open one, two swollen bean-shaped cells bend
+      apart. In the closed one, they lie together.
+    caption: Open and closed. Swollen guard cells bend and open the pore.
+  - file: companion-stoma.jpg
+    alt: A close-up of one oval pore between two cells on a green leaf surface.
+    caption: A stoma on a tomato leaf, seen with an electron microscope. The color was added.
+    credit: Photohound
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Tomato_leaf_stomate_1-color.jpg

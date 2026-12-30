@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When the ruler starts to fall, light from it reaches your eye. A signal travels along
+    nerves to the back of your brain, which works out what you are seeing. Another part
+    decides to act, and a new signal runs down the spinal cord to your hand. Then the
+    muscles must tighten.
+  - The ruler falls the same way every time, so distance can be turned into time. Because
+    it speeds up as it falls, the distance grows faster than the time. Doubling the
+    distance does not double the time.
+  - When you say the alphabet backward, your brain has to share its attention. The signals
+    travel just as fast, but the decision takes longer.
+  - You can improve with practice, mostly because you learn what to look for. But if you
+    catch it after only 5 cm, you probably guessed.
+connections:
+  - Drivers who look at a phone can travel the length of a football field at highway speed
+    without seeing the road.
+  - In a sprint, a start less than 0.1 s after the signal counts as a false start. Nobody
+    can react that fast.
+  - When you touch something hot, your hand pulls back before you feel the pain. That
+    reflex goes only through the spinal cord.
+history:
+  - Many scientists once believed that nerve signals were far too fast to measure, perhaps
+    instant. In 1849 the German scientist Hermann von Helmholtz measured the speed along a
+    nerve from a frog. The signal moved only about 30 m per second, slower than a car on a
+    highway. It showed that sensing and acting take time, and that the time can be
+    studied.
+vocabulary:
+  - term: Reaction time
+    meaning: the time between a signal and your response.
+  - term: Nerve
+    meaning: a bundle of fibers that carries signals in the body.
+  - term: Reflex
+    meaning: a fast response that does not need the brain to decide.
+  - term: Average
+    meaning: the total divided by how many there are.
+  - term: Distraction
+    meaning: something that takes your attention away.
+pictures:
+  - file: companion-path.tex
+    alt: "A chain of five boxes joined by arrows: eye, brain sees, brain decides, spinal cord,
+      hand."
+    caption: The path of the signal. Most of the time is spent in the brain.
+  - file: companion-helmholtz.jpg
+    alt: A portrait of Hermann von Helmholtz.
+    caption: Hermann von Helmholtz (1821-1894).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz.jpg

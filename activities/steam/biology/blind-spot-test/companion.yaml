@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The back of your eye is covered with cells that sense light. This layer is the retina.
+    The nerve fibers from all those cells gather at one place and leave the eye as the
+    optic nerve. At that place there are no light-sensing cells, so nothing that falls
+    there can be seen.
+  - "The blind spot is about 15 degrees to the side of where you are looking, toward your
+    ear. With marks 8 cm apart, simple geometry puts the card about 30 cm away: 8 divided
+    by tan(15°)."
+  - Why don't you notice a hole? Your brain fills it in with whatever is around it. That
+    is why the line looks unbroken when it passes through. Also, the two eyes have their
+    blind spots in different places, so each covers for the other.
+connections:
+  - "Cars have blind spots too, but for a different reason: the mirrors do not show
+    everything. Drivers have to turn their heads."
+  - Octopus eyes have no blind spot. Their nerve fibers run behind the light-sensing cells.
+  - Many optical illusions work because the brain guesses what should be there.
+history:
+  - In the 1660s the French scientist Edme Mariotte wondered what happens where the optic
+    nerve enters the eye. People thought it should be the most sensitive place of all. He
+    tested it and found the opposite.
+  - He showed the French royal court how to make a small coin vanish from sight without
+    touching it. They were amazed.
+vocabulary:
+  - term: Retina
+    meaning: the layer at the back of the eye that senses light.
+  - term: Optic nerve
+    meaning: the nerve that carries signals from the eye to the brain.
+  - term: Blind spot
+    meaning: the place on the retina that cannot sense light.
+  - term: Illusion
+    meaning: something that looks different from what it really is.
+pictures:
+  - file: companion-eye.tex
+    alt: An eye from above. Light from the X lands at the center of the retina, and light from
+      the dot lands where the optic nerve leaves.
+    caption: The right eye, seen from above. Light from the dot lands where the nerve leaves
+      the eye.
+  - file: companion-mariotte.jpg
+    alt: An old portrait of Edme Mariotte.
+    caption: Edme Mariotte, who found the blind spot.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Edme_Mariotte.png

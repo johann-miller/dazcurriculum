@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \x/\h/\t/\w in {0/-0.1/in/1,3.4/0.7/out/0.75} {\draw[thick] (\x-0.15,2.8)--(\x-0.15,2.4) .. controls (\x-1.4,2.2) and (\x-1.4,1) .. (\x-1.4,0) (\x+0.15,2.8)--(\x+0.15,2.4) .. controls (\x+1.4,2.2) and (\x+1.4,1) .. (\x+1.4,0); \draw[very thick] (\x-1.4,0) .. controls (\x-0.6,\h+0.25) and (\x+0.6,\h+0.25) .. (\x+1.4,0); \draw[fill=gray!25] (\x-0.6,1.25) ellipse ({0.42*\w} and {0.75*\w}) (\x+0.6,1.25) ellipse ({0.42*\w} and {0.75*\w}); \node[below] at (\x,-0.1) {breathing \t};}
+\draw[->,thick] (0,3.5)--(0,2.6); \draw[->,thick] (3.4,2.6)--(3.4,3.5);
+\end{tikzpicture}

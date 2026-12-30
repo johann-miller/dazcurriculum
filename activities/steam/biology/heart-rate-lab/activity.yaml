@@ -3,6 +3,9 @@ title: Heart Rate Lab
 bands: [middle]
 minutes: 30
 
+context: Your heart beats about 100,000 times a day without being told to. When you run,
+  it speeds up within seconds. Today you will measure how much, and how fast it calms down
+  again.
 objective: Measure how exercise changes heart rate and how quickly it recovers.
 
 materials:
