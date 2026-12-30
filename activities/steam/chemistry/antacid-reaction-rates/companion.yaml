@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - For two particles to react, they must collide with enough energy to break bonds. That
+    minimum is the activation energy. At any temperature the particles have a wide range
+    of energies, and only the fastest few can react.
+  - When the water is warmer, the average energy rises only slightly, but the number of
+    particles above the threshold rises sharply. That is why a modest change in
+    temperature can multiply the rate. A common rule of thumb is that the rate doubles for
+    every 10 °C.
+  - Surface area works differently. The tablet can dissolve and react only where water
+    touches it. Breaking or crushing it exposes more surface, so there are more collisions
+    each second. The energy of the collisions does not change.
+  - 1 divided by time is an average rate for the whole reaction. The real rate is highest
+    at the start and falls as the tablet is used up.
+connections:
+  - Fine flour or sugar dust in the air can explode, because its surface area is enormous.
+    Mills must control dust carefully.
+  - Chewing increases the surface area of food, so enzymes can work faster.
+  - Patients who are cooled during some heart operations need less oxygen, because their
+    body chemistry slows down.
+history:
+  - In 1889 the Swedish chemist Svante Arrhenius explained why heat speeds up reactions so
+    strongly. He proposed an energy barrier that molecules must overcome, and he wrote an
+    equation that connects it with temperature. Chemists still use the Arrhenius equation.
+  - "His Nobel Prize, in 1903, was for something else: his earlier work on how salts split
+    into ions in water. No one from Sweden had won one before."
+vocabulary:
+  - term: Reaction rate
+    meaning: how quickly reactants turn into products.
+  - term: Activation energy
+    meaning: the least energy a collision needs to cause a reaction.
+  - term: Surface area
+    meaning: the total area of the outside of something.
+  - term: Collision theory
+    meaning: the idea that particles must collide to react.
+  - term: Concentration
+    meaning: how much of a substance is in a given volume.
+pictures:
+  - file: companion-energy.tex
+    alt: Two curves of number of particles against energy. The warm curve is lower and wider,
+      and more of it lies beyond the line for activation energy.
+    caption: The share of particles beyond the activation energy (Ea) is much larger when it
+      is warm.
+  - file: companion-arrhenius.jpg
+    alt: A photograph of Svante Arrhenius, a man with a mustache.
+    caption: Svante Arrhenius (1859-1927).
+    credit: Photogravure Meisenbach Riffarth & Co. Leipzig.
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Arrhenius2.jpg

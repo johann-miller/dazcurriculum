@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Vinegar is about 5% acetic acid in water. Each particle of acetic acid reacts with
+    exactly one particle of baking soda. Together they make one particle of carbon
+    dioxide, along with water and a salt called sodium acetate.
+  - With a little baking soda, there is plenty of acid. The soda is used up first, so
+    doubling the soda doubles the gas. Later the acid runs out first. After that, extra
+    soda just sits at the bottom, and the balloon stops growing.
+  - The substance that runs out first is called the limiting reactant. In 50 mL of vinegar
+    there is enough acid for about 3.5 g of baking soda, which is roughly 3/4 of a
+    teaspoon. That is why the change comes between 1/2 and 1 teaspoon.
+  - Measuring around the balloon makes the differences look small. A balloon that is 26%
+    bigger around holds twice as much gas.
+connections:
+  - Car engines measure the air and the fuel so that neither is wasted.
+  - Bakers who double a recipe have to double every ingredient, or something will be left
+    over.
+  - Factories buy ingredients in the right ratio, because leftovers cost money.
+history:
+  - In the 1790s the German chemist Jeremias Benjamin Richter measured how much acid was
+    needed to use up different bases. He believed that chemistry was a branch of
+    mathematics, which few chemists of his time thought.
+  - He found that the amounts were always in fixed proportions, and he invented the word
+    stoichiometry for the study of them. It took years before other chemists saw how
+    important his work was.
+vocabulary:
+  - term: Reactant
+    meaning: a substance that is used up in a reaction.
+  - term: Product
+    meaning: a substance that is made in a reaction.
+  - term: Limiting reactant
+    meaning: the one that runs out first.
+  - term: Ratio
+    meaning: how much there is of one thing compared with another.
+  - term: Stoichiometry
+    meaning: working out the amounts in a chemical reaction.
+pictures:
+  - file: companion-graph.tex
+    alt: A graph of gas against baking soda. It rises in a straight line and then becomes
+      flat.
+    caption: The gas stops increasing when the vinegar runs out.
+  - file: companion-richter.jpg
+    alt: An old portrait of Jeremias Benjamin Richter.
+    caption: Jeremias Benjamin Richter (1762-1807).
+    credit: Dr. Manuel at German Wikipedia
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Jeremias_Benjamin_Richter.jpeg

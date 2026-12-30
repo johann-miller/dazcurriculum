@@ -1,0 +1,52 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When a salt dissolves, two things happen. Pulling the ions out of the crystal takes
+    energy. When water molecules surround the ions, energy is released. The balance
+    decides the result. For calcium chloride, the release is larger, and the water heats
+    up.
+  - Citric acid and baking soda react and make carbon dioxide, water and a salt. The
+    products need more energy than the reactants had, and that energy is taken from the
+    water, so it cools.
+  - Why does it happen at all if it needs energy? The gas and the dissolved ions are much
+    more spread out than the solids were. This increase in disorder (entropy) drives the
+    reaction.
+  - Your value for q is too low, because some heat goes into the cup, the thermometer and
+    the air. You also ignored the mass of the salt. A lid and a second cup around the
+    first would help.
+connections:
+  - Road crews spread calcium chloride in very cold weather. It melts ice even when table
+    salt no longer works.
+  - Many hand warmers contain iron powder that rusts quickly and gives off heat.
+  - Some instant cold packs contain a salt that cools as it dissolves. The two parts are
+    kept apart by a thin inner bag until you squeeze it.
+history:
+  - Melting ice takes in heat without getting warmer. The Scottish scientist Joseph Black
+    explained this in 1761 and called it latent heat. Two French scientists, Antoine
+    Lavoisier and Pierre-Simon Laplace, saw that it could be used for measuring, and in
+    the winter of 1782-83 they worked with a calorimeter packed with ice. They measured
+    the heat of a reaction by the amount of ice it melted. They even put a guinea pig
+    inside, and compared its body heat with a burning candle.
+vocabulary:
+  - term: Exothermic
+    meaning: releasing heat.
+  - term: Endothermic
+    meaning: taking in heat.
+  - term: Calorimeter
+    meaning: a device that measures heat.
+  - term: Specific heat
+    meaning: the energy needed to warm 1 g of a substance by 1 °C. For water it is 4.18 J.
+  - term: Entropy
+    meaning: a measure of how spread out energy and matter are.
+pictures:
+  - file: companion-levels.tex
+    alt: Two energy diagrams. In the exothermic one the products are lower than the reactants.
+      In the endothermic one they are higher.
+    caption: "Exothermic: energy goes out to the water. Endothermic: it comes in."
+  - file: companion-ice-calorimeter.jpg
+    alt: A drawing of a metal container on tall legs, cut open to show its layers, with its
+      parts beside it.
+    caption: The ice calorimeter of Lavoisier and Laplace. The amount of ice that melted
+      showed how much heat was released.
+    credit: Originally en:User:Sadi Carnot
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Ice-calorimeter.jpg

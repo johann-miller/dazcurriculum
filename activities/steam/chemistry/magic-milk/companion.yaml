@@ -1,0 +1,39 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Milk is mostly water, but it has tiny bits of fat in it. Fat is like oil. It does not
+    mix well with water.
+  - The top of the milk acts like a thin, stretchy skin. Soap makes that skin weak in one
+    spot. The rest of the skin pulls away, and it takes the colors with it.
+  - Soap also likes to grab fat. It rushes around in the milk to find all the little bits.
+    That keeps the colors swirling. Plain water has no fat to grab, so the colors do not
+    swirl for long.
+connections:
+  - Dish soap grabs the grease on a plate so that water can wash it away.
+  - Some bugs can walk on water because of the water's stretchy skin.
+  - Soap makes it easier to blow bubbles. Plain water bubbles pop too fast.
+history:
+  - Agnes Pockels lived in Germany. She wanted to study science, but women were not
+    allowed to go to the university. So she used what she had. While she washed the
+    dishes, she watched what soap does to water. She built a tool to measure it when she
+    was about 20. Later, a famous scientist read her letter and helped to share her work
+    with the world.
+vocabulary:
+  - term: Fat
+    meaning: the oily part of food, like butter.
+  - term: Soap
+    meaning: something that helps water wash away dirt and grease.
+  - term: Surface
+    meaning: the top or outside of something.
+  - term: Swirl
+    meaning: to move around in circles.
+pictures:
+  - file: companion-soap.tex
+    alt: A drop of soap in the middle of the milk. Arrows point out from the soap in all
+      directions.
+    caption: The skin of the milk pulls away from the soap.
+  - file: companion-pockels.jpg
+    alt: An old photograph of Agnes Pockels.
+    caption: Agnes Pockels (1862-1935).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Agnes_Pockels_ca1922.jpg

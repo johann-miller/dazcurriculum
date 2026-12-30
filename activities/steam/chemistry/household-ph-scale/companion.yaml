@@ -1,0 +1,46 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When an acid dissolves in water, it releases hydrogen ions (H+). A base takes them up
+    or releases hydroxide ions (OH-). The pH tells you how concentrated the hydrogen ions
+    are. Below 7 is acidic, 7 is neutral, and above 7 is basic.
+  - "The scale works backward: more hydrogen ions means a lower pH. It also works in
+    tenfold steps. A liquid with pH 3 has 10 times as many hydrogen ions as one with pH 4,
+    and 100 times as many as one with pH 5."
+  - When you mix an acid and a base, hydrogen ions are used up. With vinegar and baking
+    soda, the products are water, carbon dioxide and a salt. The fizz is the carbon
+    dioxide leaving.
+  - You may be surprised that soda is almost as acidic as lemon juice or vinegar. You
+    don't notice, because sugar hides the sour taste.
+connections:
+  - Gardeners test their soil. Blueberries like acidic soil, and hydrangeas change color
+    with it.
+  - Swimming pools are kept near pH 7.4 so that they don't sting your eyes.
+  - Acid from bacteria in your mouth slowly attacks your teeth after you eat sugar.
+history:
+  - In 1909 the Danish chemist S. P. L. Sørensen was the head of the Carlsberg Laboratory
+    in Copenhagen, where he studied proteins. The amount of hydrogen ions mattered a lot
+    for his experiments, but the numbers were tiny and awkward, such as 0.0000001. So he
+    invented the pH scale to express them simply. His wife, Margrethe Høyrup Sørensen,
+    worked with him.
+vocabulary:
+  - term: Acid
+    meaning: a substance that releases hydrogen ions in water.
+  - term: Base
+    meaning: a substance that takes up hydrogen ions.
+  - term: Neutral
+    meaning: neither acidic nor basic, pH 7.
+  - term: Ion
+    meaning: an atom or group of atoms with an electric charge.
+  - term: Indicator
+    meaning: something that changes color with pH.
+pictures:
+  - file: companion-scale.tex
+    alt: A pH scale from 0 to 14. Lemon juice is at 2, vinegar at 3, water at 7, baking soda
+      at 8 to 9 and bleach at about 12 to 13.
+    caption: The pH scale. Never test bleach yourself.
+  - file: companion-sorensen.jpg
+    alt: A photograph of S. P. L. Sørensen.
+    caption: S. P. L. Sørensen (1868-1939).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:SPL_Sorensen.jpg

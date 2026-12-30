@@ -1,0 +1,37 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Purple cabbage has a special color inside it. It changes when it meets something sour,
+    like lemon juice or vinegar. Then it turns pink. Things like that are called acids.
+  - It turns blue or green with things like baking soda. They are called bases. They are
+    the opposite of acids.
+  - When you mix an acid and a base, they work against each other. If you add just enough,
+    the juice turns purple again. Vinegar and baking soda also make a gas, so you see
+    fizz.
+connections:
+  - Lemons, oranges and yogurt taste sour because they have acids in them.
+  - Many soaps and cleaners are bases. That is why some feel slippery.
+  - Your stomach makes a strong acid that helps break down food.
+history:
+  - People have used plant colors like this for hundreds of years. One of them is called
+    litmus. It is made from lichens, which grow on rocks and trees. Scientists still use
+    paper with litmus on it. It turns red in an acid and blue in a base.
+vocabulary:
+  - term: Acid
+    meaning: something like lemon juice that turns the cabbage juice pink.
+  - term: Base
+    meaning: something like baking soda that turns it blue or green.
+  - term: Sort
+    meaning: to put things into groups.
+  - term: Compare
+    meaning: to look at how things are the same or different.
+pictures:
+  - file: companion-colors.tex
+    alt: A line from pink on the left to purple in the middle to green on the right. Lemon and
+      vinegar are at the pink end and baking soda is toward the green end.
+    caption: What the colors tell you.
+  - file: companion-hydrangea.jpg
+    alt: A bush with round clusters of blue flowers.
+    caption: Hydrangea flowers can be blue or pink. It depends on the soil.
+    credit: belvedere04
+    license: CC BY 4.0
+    source: https://commons.wikimedia.org/wiki/File:(Natural)_Hydrangea_macrophylla,_Iwafune,_Isumi,_Chiba,_Japan_2.jpg

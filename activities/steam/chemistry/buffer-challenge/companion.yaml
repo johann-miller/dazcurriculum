@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Vinegar releases hydrogen ions. In plain water there is nothing to catch them, so a
+    few drops send the pH down several units. In the second cup there are bicarbonate ions
+    (HCO3-). They pick up the hydrogen ions and become carbonic acid (H2CO3), which turns
+    into water and carbon dioxide.
+  - So the added ions do not stay free, and the pH hardly moves. But the bicarbonate is
+    slowly used up. If you kept adding vinegar, the pH would suddenly drop once most of it
+    was gone. The amount of acid that a buffer can absorb is its capacity.
+  - "A buffer works best when both members of the pair are present in similar amounts: one
+    to catch hydrogen ions and one to release them. For carbonic acid and bicarbonate,
+    that is near pH 6.4. Blood sits at 7.4, a full unit away, but it works because the
+    lungs can remove the carbon dioxide."
+connections:
+  - When you hold your breath, carbon dioxide builds up and your blood becomes slightly
+    more acidic. That is what makes you want to breathe.
+  - Sea water is buffered by carbonates. It absorbs a lot of our carbon dioxide, but its
+    pH is slowly falling, which harms corals and shellfish.
+  - Fish tanks, shampoos, medicines and swimming pools all contain buffers.
+history:
+  - In 1908 the American scientist Lawrence Joseph Henderson wrote an equation for how
+    carbonic acid acts as a buffer. He showed that blood, lungs and kidneys all work
+    together to control the balance of acids and bases. The Danish doctor Karl Albert
+    Hasselbalch later rewrote it using pH. Every chemistry and medical student now learns
+    the Henderson-Hasselbalch equation.
+vocabulary:
+  - term: Buffer
+    meaning: a solution that resists changes in pH.
+  - term: Conjugate pair
+    meaning: an acid and the base it becomes when it gives up a hydrogen ion.
+  - term: Bicarbonate
+    meaning: the ion HCO3-, found in baking soda and in blood.
+  - term: Buffer capacity
+    meaning: how much acid or base a buffer can take up.
+  - term: Equilibrium
+    meaning: a state in which a reaction and its reverse run at the same rate.
+pictures:
+  - file: companion-curve.tex
+    alt: A graph of pH against drops of vinegar. Water drops steeply at once and levels off
+      near 3. The buffer falls only slightly.
+    caption: What to expect from your graph.

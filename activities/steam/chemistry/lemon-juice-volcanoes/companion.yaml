@@ -1,0 +1,36 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Lemon juice and vinegar are acids. Acids taste sour. When an acid touches baking soda,
+    they make a gas called carbon dioxide. The gas makes bubbles, and the bubbles push up
+    and out of the cup.
+  - Water is not an acid, so it makes no gas. The baking soda just gets wet.
+  - The soap makes the bubbles last. Without it, they pop right away. With soap, the gas
+    gets trapped, and you see lots of foam.
+  - If you want more foam, what can you change? You could add more juice or more soap.
+    Change only one thing, so you will know what worked.
+connections:
+  - Shake a bottle of soda and open it. The gas rushes out and takes the soda with it,
+    just like a volcano!
+  - Pancakes get fluffy when acids and baking soda make gas in the batter.
+  - Foam in a fire extinguisher covers a fire and keeps the air out.
+history:
+  - In real volcanoes there is hot melted rock with gas in it. In 1980, a volcano called
+    Mount St. Helens erupted in the state of Washington. One whole side of the mountain
+    slid down! Then the gas and ash shot out. The ash cloud went up 24 kilometers, much
+    higher than airplanes fly. Ash fell on 11 states.
+vocabulary:
+  - term: Volcano
+    meaning: a mountain where hot melted rock and gas can come out.
+  - term: Erupt
+    meaning: to burst out.
+  - term: Acid
+    meaning: something sour, like lemon juice.
+  - term: Foam
+    meaning: many tiny bubbles together.
+pictures:
+  - file: companion-st-helens.jpg
+    alt: A huge gray cloud of ash rising from a mountain.
+    caption: Mount St. Helens erupting on May 18, 1980.
+    credit: Austin Post
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg

@@ -1,0 +1,3 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \x/\c/\n in {0/0/{some left},2.3/0/{almost gone},4.6/65/{used up}} {\fill[gray!\c] (\x-0.68,0.02) rectangle (\x+0.68,0.9); \draw[thick] (\x-0.7,1.3)--(\x-0.7,0)--(\x+0.7,0)--(\x+0.7,1.3); \draw (\x-0.7,0.9)--(\x+0.7,0.9); \fill (\x,1.75) circle (0.09); \draw[->] (\x,1.6)--(\x,1.1); \node[below] at (\x,0) {\n};}
+\end{tikzpicture}

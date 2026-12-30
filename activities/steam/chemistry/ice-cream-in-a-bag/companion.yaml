@@ -1,0 +1,39 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Cream does not freeze at 0 °C. The sugar in it lowers its freezing point by a few
+    degrees. So plain ice, which sits at 0 °C while it melts, is not cold enough.
+  - "Salt lowers the freezing point of water. Ice at 0 °C can no longer stay solid when it
+    touches salt, so it starts to melt. But melting takes heat, and the ice takes it from
+    everything around it: from the salty water, from the cream and from your hands. The
+    mixture gets colder and can fall to -10 °C or below."
+  - So the salt does not add any cold. Heat moves out of the cream and into the melting
+    ice.
+  - Shaking does two jobs. It brings all the cream to the cold wall of the bag, and it
+    keeps the ice crystals small. Small crystals make ice cream smooth.
+connections:
+  - Trucks spread salt on icy roads. It lowers the freezing point, so the ice melts. When
+    it is extremely cold, it stops working.
+  - Sweat cools you in a similar way. It takes heat from your skin when it dries.
+  - The sea freezes at about -2 °C because it is salty.
+history:
+  - Around 1832 Augustus Jackson became known for his ice cream recipes and for a better
+    way of freezing it by adding salt to the ice.
+  - In 1843 Nancy Johnson of Philadelphia received the first US patent for a small ice
+    cream freezer turned by a hand crank. Many families could now make ice cream at home.
+    Freezers with cranks, ice and salt are still sold today.
+vocabulary:
+  - term: Freezing point
+    meaning: the temperature at which a liquid becomes solid.
+  - term: Melt
+    meaning: to change from solid to liquid.
+  - term: Endothermic
+    meaning: taking in heat.
+  - term: Crystal
+    meaning: a solid whose particles are arranged in a regular pattern.
+  - term: Heat
+    meaning: energy that moves from warmer things to colder ones.
+pictures:
+  - file: companion-heat.tex
+    alt: A small bag of cream inside a large bag of salty ice. Arrows show heat moving from
+      the cream to the ice.
+    caption: Heat moves out of the cream and melts the ice.

@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Hydrogen peroxide slowly falls apart by itself: 2 H2O2 becomes 2 H2O + O2. In a
+    bottle it takes months. The enzyme catalase offers another path with a much lower
+    activation energy, and the reaction runs millions of times faster."
+  - The enzyme is not used up. Each molecule releases its products and takes the next
+    peroxide molecule. One molecule of catalase can process millions of molecules of
+    peroxide each second.
+  - With more yeast, there is more enzyme, and the foam rises faster at first. But the
+    final amount of oxygen depends only on the peroxide, so all three should end with
+    about the same amount of gas. In practice the slow ones may look smaller, because
+    their bubbles pop before the reaction ends.
+  - The products have less energy than the reactants. The difference comes out as heat, so
+    the cylinder gets warm.
+connections:
+  - The catalytic converter in a car uses platinum and similar metals to turn poisonous
+    gases into less harmful ones.
+  - Laundry detergents contain enzymes that break down stains, even in cool water.
+  - People with lactose intolerance have too little of one enzyme. They can take it as a
+    tablet.
+history:
+  - The French chemist Louis Jacques Thénard first described hydrogen peroxide in 1818.
+    The Swedish chemist Jöns Jacob Berzelius noticed that many reactions are helped by a
+    substance that is not used up. In the 1830s he gave this the name "catalysis".
+  - Berzelius also introduced the letters we use for the elements, such as H and O. The
+    words "protein" and "polymer" go back to him too.
+vocabulary:
+  - term: Catalyst
+    meaning: a substance that speeds up a reaction without being used up.
+  - term: Enzyme
+    meaning: a protein that acts as a catalyst in living things.
+  - term: Substrate
+    meaning: the substance that an enzyme works on.
+  - term: Exothermic
+    meaning: releasing heat.
+  - term: Activation energy
+    meaning: the least energy a collision needs to cause a reaction.
+pictures:
+  - file: companion-barrier.tex
+    alt: An energy diagram. The path without a catalyst goes over a high hill. The path with a
+      catalyst goes over a low one. Both start and end at the same levels.
+    caption: A catalyst lowers the hill. The start and the end stay the same.
+  - file: companion-berzelius.jpg
+    alt: A portrait of Jöns Jacob Berzelius.
+    caption: Jöns Jacob Berzelius (1779-1848), in 1826.
+    credit: John Way [1]
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:J%C3%B6ns_Jacob_Berzelius_1826.jpg

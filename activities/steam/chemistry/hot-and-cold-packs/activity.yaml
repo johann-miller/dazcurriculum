@@ -3,6 +3,8 @@ title: Hot and Cold Packs
 bands: [high]
 minutes: 30
 
+context: Athletes break a pack and it turns ice cold. Hikers open another one and it stays
+  warm for hours. Neither has a battery. Today you will measure the energy behind both.
 objective: Classify dissolving and reacting as exothermic or endothermic, then design a pack.
 
 materials:

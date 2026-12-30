@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Paper is made of fibers with tiny gaps between them. Water climbs up through the gaps
+    because it sticks to the fibers and to itself. When it reaches your dot, it picks up
+    the dyes and carries them along.
+  - "Each dye is pulled two ways: it can stay dissolved in the water, or it can cling to
+    the paper. A dye that dissolves well and clings weakly travels almost as fast as the
+    water. A dye that clings strongly falls behind. So the dyes spread out."
+  - The ratio of dye distance to water distance is called the Rf value. It is always
+    between 0 and 1. It stays about the same for one dye on one kind of paper, no matter
+    how long you wait. That makes it useful for identifying a dye.
+  - The line must be in pencil, because pencil is graphite, which does not dissolve. Ink
+    would run too.
+connections:
+  - Labs test food, medicine and athletes' samples with machines that work on this
+    principle.
+  - Crime labs can compare the ink on a note with the ink in a pen.
+  - A coffee spill dries with a dark ring, because the water moves outward and carries the
+    coffee with it.
+history:
+  - The Russian-Italian botanist Mikhail Tsvet wanted to know why leaves are green. In
+    1900 he poured a leaf extract through a tube packed with chalk powder. It separated
+    into bands of different greens and yellows.
+  - 'He called the method chromatography, from the Greek words for "color" and "write",
+    and first used the word in print in 1906. There may be a joke in it: his own name,
+    Tsvet, is the Russian word for color.'
+vocabulary:
+  - term: Mixture
+    meaning: two or more substances together that are not chemically joined.
+  - term: Dissolve
+    meaning: to mix completely into a liquid.
+  - term: Solvent
+    meaning: the liquid that does the dissolving.
+  - term: Chromatography
+    meaning: separating a mixture by letting it move through a material.
+  - term: Dye
+    meaning: a colored substance that dissolves.
+pictures:
+  - file: companion-strip.tex
+    alt: A paper strip with a start line, two spots at different heights and the water line at
+      the top.
+    caption: Rf = dye distance divided by water distance.
+  - file: companion-tsvet.jpg
+    alt: A photograph of Mikhail Tsvet, a man with a beard.
+    caption: Mikhail Tsvet (1872-1919).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Mikhail_Tsvet.jpg

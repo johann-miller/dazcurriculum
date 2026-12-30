@@ -1,0 +1,36 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Vinegar and baking soda change when they mix. They make something new: a gas called
+    carbon dioxide. You can't see it, but you can see its bubbles and hear the fizz."
+  - A gas spreads out to fill all the space it can. More and more gas is made inside the
+    bottle. It has nowhere to go but up, so it pushes into the balloon and stretches it.
+  - The fizz stops when one of the two things is used up. After that, no more gas is made.
+connections:
+  - The bubbles in soda pop are carbon dioxide too.
+  - Baking soda makes gas in a cake. The gas makes little holes, so the cake is soft.
+  - You breathe out carbon dioxide, and plants use it to grow.
+history:
+  - More than 250 years ago in Scotland, Joseph Black found a gas that was different from
+    the air around us. A candle would not burn in it, and it was heavier than air. He
+    called it "fixed air". He also showed that it is in the air we breathe out. Today we
+    call it carbon dioxide.
+vocabulary:
+  - term: Gas
+    meaning: something like air that spreads out to fill a space.
+  - term: Carbon dioxide
+    meaning: the gas in soda bubbles.
+  - term: Reaction
+    meaning: when things mix and make something new.
+  - term: Fizz
+    meaning: to make many tiny bubbles.
+pictures:
+  - file: companion-gas.tex
+    alt: A bottle with a balloon on top. Bubbles rise from the liquid, and arrows show gas
+      pushing the balloon out.
+    caption: The gas needs room, so it fills the balloon.
+  - file: companion-black.jpg
+    alt: A portrait of Joseph Black.
+    caption: Joseph Black found out that carbon dioxide is a special gas.
+    credit: Rogers, J
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Joseph_Black_b1728.jpg

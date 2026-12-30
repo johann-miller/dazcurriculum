@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Iron gives electrons to oxygen: 4 Fe + 3 O2 becomes 2 Fe2O3. In real rust, water is
+    part of the structure too. The bonds in the product are stronger than those in the
+    reactants, so energy is released as heat."
+  - Steel wool has a very large surface, so a lot of iron can react at once. But
+    manufacturers coat it with a thin film of oil to stop it from rusting. The vinegar
+    strips the film, exposes bare metal and leaves it damp. Water matters, because rusting
+    needs ions that can move.
+  - The temperature rises quickly, levels off and then falls. It levels off when the heat
+    produced equals the heat lost to the room. It falls when the oxygen in the cup or the
+    fresh surface is running out. If the cup is sealed well, you may see the plastic wrap
+    pulled inward, because oxygen gas is being used up.
+  - "Iron is oxidized: it loses electrons. Oxygen is reduced: it gains them. Neither can
+    happen without the other."
+connections:
+  - Disposable hand warmers hold iron powder, salt, water and charcoal. When you open the
+    packet, air gets in and it rusts.
+  - Bridges and ships are painted, or coated with zinc, to keep oxygen and water away.
+  - Your body also gets its energy by passing electrons to oxygen, in small, controlled
+    steps.
+history:
+  - In the 1700s many chemists believed that burning things released a substance called
+    phlogiston. Antoine Lavoisier weighed everything carefully and showed that burning
+    metals gain mass, because something from the air joins them. In 1778 he named that
+    part of the air oxygen.
+  - He did not do it alone. His wife, Marie-Anne Paulze Lavoisier, was a chemist too and
+    helped to run the experiments. Together with other evidence, their careful weighing
+    supported the law of conservation of mass.
+vocabulary:
+  - term: Oxidation
+    meaning: the loss of electrons.
+  - term: Reduction
+    meaning: the gain of electrons.
+  - term: Redox reaction
+    meaning: a reaction in which electrons move from one substance to another.
+  - term: Exothermic
+    meaning: releasing heat.
+  - term: Corrosion
+    meaning: the slow damage of a metal by its surroundings.
+pictures:
+  - file: companion-curves.tex
+    alt: A graph of temperature against time. The line for the vinegar pad rises and levels
+      off. The line for the dry pad stays nearly flat.
+    caption: What to expect from the two pads.
+  - file: companion-lavoisier.jpg
+    alt: Part of a painting of Antoine Lavoisier, who looks up to one side.
+    caption: Antoine Lavoisier (1743-1794), painted by Jacques-Louis David.
+    credit: Jacques-Louis David
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped)2.jpg

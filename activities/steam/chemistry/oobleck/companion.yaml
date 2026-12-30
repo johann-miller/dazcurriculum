@@ -1,0 +1,33 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Cornstarch is made of tiny hard grains. They do not melt in the water. They just float
+    in it, very close together.
+  - When you push slowly, the grains have time to slide past each other, and your finger
+    goes in. It acts like a liquid. When you tap fast, the grains get jammed together and
+    can't move away. It acts like a solid!
+  - The same thing happens when you squeeze it. It feels like a ball. Open your hand, and
+    it melts away between your fingers.
+connections:
+  - Ketchup is the other way around. It is thick until you shake it, and then it flows.
+  - Wet sand at the beach feels hard when you run on it, but your feet sink in when you
+    stand still.
+  - Some people have run across a big pool of this goo! They must not stop, or they sink
+    in.
+history:
+  - The name "oobleck" comes from a children's book. In 1949, Dr. Seuss wrote "Bartholomew
+    and the Oobleck". In the story, a king is bored with rain and snow. He asks for
+    something new, and sticky green goo falls from the sky!
+vocabulary:
+  - term: Solid
+    meaning: something that keeps its shape, like a rock.
+  - term: Liquid
+    meaning: something that flows, like water.
+  - term: Mixture
+    meaning: two or more things stirred together.
+  - term: Grain
+    meaning: a very small, hard bit of something.
+pictures:
+  - file: companion-grains.tex
+    alt: Two pictures of grains in water. With a slow push, the grains have space between
+      them. With a fast push, they are jammed together.
+    caption: "Slow push: the grains slide apart. Fast tap: they get stuck."

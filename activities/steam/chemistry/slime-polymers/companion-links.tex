@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \s in {0,3.6} \foreach \y in {0,0.8,1.6} \draw[thick] (\s,\y) .. controls (\s+0.5,\y+0.4) and (\s+0.9,\y-0.4) .. (\s+1.4,\y) .. controls (\s+1.9,\y+0.4) and (\s+2.3,\y-0.4) .. (\s+2.8,\y);
+\foreach \x/\y in {4.1/0,5/0,6/0,4.5/0.8,5.6/0.8} \draw[line width=2.5pt,gray] (\x,\y+0.1)--(\x,\y+0.72); \node at (1.4,-0.6) {glue}; \node at (5,-0.6) {slime};
+\end{tikzpicture}

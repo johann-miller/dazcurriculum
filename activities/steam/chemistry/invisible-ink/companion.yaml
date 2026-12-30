@@ -1,0 +1,36 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When the baking soda water dries, you can't see it on the paper. But the baking soda
+    is still there. Grape juice has a color that changes when it touches baking soda. The
+    paper turns one color, and your message turns another!
+  - The crayon message works in a different way. Crayon is made of wax. Wax does not let
+    water in. When you paint over it, the paint soaks into the paper but not into the wax.
+    So your message stays white.
+connections:
+  - Raincoats and some leaves have a wax-like coating, so water rolls off.
+  - Paper money has hidden marks that glow under a special light.
+  - Some artists draw with wax first and then paint over it.
+history:
+  - Almost 250 years ago, George Washington was fighting a war to make a new country. He
+    needed to know what the other army was doing in New York. A group of spies called the
+    Culper Ring helped him. They wrote with invisible ink between the lines of plain
+    letters. They also had secret names. Very few people knew who they were.
+vocabulary:
+  - term: Invisible
+    meaning: not able to be seen.
+  - term: Message
+    meaning: words you send to someone.
+  - term: Spy
+    meaning: someone who finds out secrets.
+  - term: Wax
+    meaning: a smooth, slippery material that keeps water out.
+pictures:
+  - file: companion-wax.tex
+    alt: Paint on paper. The paint soaks in, except where there is wax.
+    caption: The paint soaks into the paper, but not where there is wax.
+  - file: companion-tallmadge.jpg
+    alt: A painting of a man in a chair with a young boy beside him.
+    caption: Benjamin Tallmadge ran a spy ring for George Washington.
+    credit: Ralph Earl
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Benjamin_Tallmadge_by_Ralph_Earl.jpeg

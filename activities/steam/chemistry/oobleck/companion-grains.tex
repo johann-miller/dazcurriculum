@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \x/\y in {0.3/0.3,1/0.2,1.7/0.35,2.3/0.25,0.6/0.85,1.4/0.9,2.1/0.85,0.25/1.35,2.4/1.4} \draw[fill=gray!40] (\x,\y) circle (0.2); \draw (0,0) rectangle (2.6,1.7); \draw[->] (1.3,2.4)--(1.3,1.4); \node at (1.3,-0.35) {slow};
+\begin{scope}[xshift=3.6cm] \foreach \x in {0.25,0.67,1.09,1.51,1.93,2.35} {\draw[fill=gray!40] (\x,0.21) circle (0.21) (\x,1.03) circle (0.21);} \foreach \x in {0.46,0.88,1.3,1.72,2.14} \draw[fill=gray!40] (\x,0.62) circle (0.21); \draw (0,0) rectangle (2.6,1.7); \draw[->,line width=2pt] (1.3,2.4)--(1.3,1.35); \node at (1.3,-0.35) {fast}; \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Vitamin C (ascorbic acid) gives electrons away easily. Iodine takes them and becomes
+    iodide, which is colorless. As long as any vitamin C is left, each drop of iodine is
+    used up at once.
+  - When the vitamin C is gone, the next drop of iodine survives. It slides inside the
+    coiled starch molecules and forms a deep blue-black complex. That color is your
+    signal, the endpoint.
+  - One molecule of iodine reacts with one molecule of vitamin C. So the number of drops
+    is proportional to the amount of vitamin C. You don't need to know how strong the
+    iodine is, because you compare with a standard of known concentration.
+  - "The water control shows how much iodine it takes to see the color with no vitamin C
+    at all. It should be about one drop. If the color appears and then fades, you are not
+    yet at the endpoint: keep swirling."
+connections:
+  - Cut apples turn brown when they react with oxygen. Lemon juice slows it down, because
+    its vitamin C reacts first.
+  - Pharmacists use titration to check how much medicine is really in a tablet.
+  - Vitamin C is lost during storage and cooking, so fresh and old juice can differ a lot.
+history:
+  - "Scurvy made sailors weak and made their gums bleed. In 1747 the ship's doctor James
+    Lind gave 12 sick sailors the same food, but a different daily remedy to each pair:
+    cider, vinegar, sea water and others. The pair that ate oranges and lemons recovered
+    best. It was one of the first controlled clinical trials."
+  - Nobody knew why it worked until the 1930s. Albert Szent-Györgyi isolated vitamin C, in
+    part from paprika, the pride of his country, Hungary. He received the Nobel Prize in
+    1937.
+vocabulary:
+  - term: Titration
+    meaning: finding an amount by adding a reactant until the reaction is complete.
+  - term: Endpoint
+    meaning: the moment when the indicator changes.
+  - term: Standard
+    meaning: a sample whose concentration is known.
+  - term: Control
+    meaning: a test without the substance being studied.
+  - term: Oxidation
+    meaning: the loss of electrons.
+pictures:
+  - file: companion-steps.tex
+    alt: Three cups. In the first, iodine is used up and the cup is clear. In the second, one
+      more drop. In the third, the cup is dark.
+    caption: While vitamin C is left, the cup stays clear. After that, one drop turns it dark.
+  - file: companion-lind.jpg
+    alt: A portrait of James Lind in a wig and a dark coat.
+    caption: James Lind (1716-1794).
+    credit: George Chalmers
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:James_Lind_by_Chalmers.jpg

@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\fill[gray!30,domain=3.4:5.4,samples=30] (3.4,0) -- plot (\x,{2.1*\x*exp(-\x*\x/4.6)*0.95+0.04}) -- (5.4,0) -- cycle;
+\draw[->] (0,0)--(5.7,0) node[midway,below] {energy}; \draw[->] (0,0)--(0,2.7) node[midway,above,rotate=90] {particles}; \draw[thick,domain=0:5.4,samples=60] plot (\x,{3.4*\x*exp(-\x*\x/2.4)}); \draw[thick,densely dashed,domain=0:5.4,samples=60] plot (\x,{2.0*\x*exp(-\x*\x/4.6)+0.02}); \draw (3.4,0)--(3.4,2) node[above] {Ea}; \node[right] at (1.55,2.35) {cold}; \node[right] at (3.5,1.0) {warm}; \draw (3.55,0.95)--(2.85,0.98);
+\end{tikzpicture}

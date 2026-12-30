@@ -3,6 +3,9 @@ title: Antacid Reaction Rates
 bands: [high]
 minutes: 30
 
+context: Food rots slowly in the refrigerator, and medicines work faster as powder than as
+  a tablet. Both are questions of reaction rate. Today you will measure how much
+  temperature and surface area matter.
 objective: Measure how temperature and surface area affect the rate of a reaction.
 
 materials:

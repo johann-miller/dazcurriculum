@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "White glue contains a polymer: long, chain-like molecules, each made of thousands of
+    repeating units. In the glue, the chains slide past each other like cooked spaghetti,
+    so it flows."
+  - The contact lens solution contains boric acid. Baking soda turns part of it into
+    borate ions, and these form bridges between neighboring chains. This is called
+    cross-linking. The chains become one big net with water trapped in it, and that is
+    slime.
+  - The bridges are weak. They break and form again all the time. When you pull slowly,
+    they have time to let go and the slime stretches. When you pull fast, they do not, and
+    it snaps.
+  - With more linker there are more bridges. The net is tighter, so the slime is firmer,
+    bounces better and stretches less.
+connections:
+  - Car tires are cross-linked with sulfur. Without it, rubber would be sticky in summer
+    and brittle in winter.
+  - The proteins in your hair are linked chains. Perms and straighteners break the links
+    and form new ones.
+  - Gelatin desserts and contact lenses are also nets of long molecules that hold water.
+history:
+  - In 1920 the German chemist Hermann Staudinger proposed that rubber, starch and
+    proteins are giant chains of small repeating units. It went against the ideas of the
+    time. He kept working at it, and he turned out to be right. He received the Nobel
+    Prize in Chemistry in 1953.
+vocabulary:
+  - term: Molecule
+    meaning: a group of atoms joined together.
+  - term: Polymer
+    meaning: a very long molecule made of repeating units.
+  - term: Cross-link
+    meaning: a bridge between two polymer chains.
+  - term: Elastic
+    meaning: able to stretch and return to its shape.
+  - term: Viscous
+    meaning: thick and slow to flow.
+pictures:
+  - file: companion-links.tex
+    alt: Three wavy chains with no links on the left, and the same chains joined by short bars
+      on the right.
+    caption: Long chains, before and after they are linked.
+  - file: companion-staudinger.jpg
+    alt: A photograph of Hermann Staudinger.
+    caption: Hermann Staudinger (1881-1965).
+    credit: Nobel Foundation
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Hermann_Staudinger.jpg
