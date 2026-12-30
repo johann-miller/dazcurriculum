@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A contour line joins all the points at one height. If you walked along it, you would
+    go neither up nor down. Each of your slices has the same thickness, so each line is 1
+    cm higher than the one below.
+  - On a steep side, you climb 1 cm over a short distance, so the lines are close
+    together. On a gentle side they are far apart. The map doesn't just show where things
+    are. It shows how hard the walk will be.
+  - Lines never cross, because a point cannot have two heights. Closed rings with no other
+    line inside mark a peak or a pit. V shapes point uphill where a stream runs down.
+  - The holes matter. Without them you couldn't stack the outlines in the right place, and
+    the steep side might end up looking gentle. Mapmakers call such fixed points control
+    points.
+connections:
+  - Hikers use contour maps to find a safe route and to guess how long it will take.
+  - Weather maps have lines too. They join places with the same air pressure.
+  - Farmers plow along the contours of a hill, so that rain does not wash the soil down
+    the rows.
+history:
+  - In 1774 scientists in Scotland tried to find the mass of the whole Earth. They
+    measured how much the mountain Schiehallion pulled a hanging weight to one side. To do
+    that, they had to know the size and shape of the mountain.
+  - Charles Hutton had a huge table of heights. He joined the points of equal height with
+    lines, and the shape appeared. Others had used such lines before, for example to show
+    the depth of a river in 1584, but his work helped make them common.
+vocabulary:
+  - term: Contour line
+    meaning: a line that joins points of the same height.
+  - term: Elevation
+    meaning: height above sea level.
+  - term: Contour interval
+    meaning: the height difference between two lines.
+  - term: Slope
+    meaning: how steep the ground is.
+  - term: Topographic map
+    meaning: a map that shows the shape of the land.
+pictures:
+  - file: companion-profile.tex
+    alt: A hill seen from the side with level lines, and the contour map below. The lines are
+      close together on the steep left side.
+    caption: The same hill from the side and from above.
+  - file: companion-schiehallion.jpg
+    alt: A mountain with an even, pointed shape behind trees and a green field.
+    caption: Schiehallion, a mountain in Scotland.
+    credit: Andrew2606 at English Wikipedia
+    license: CC BY 3.0
+    source: https://commons.wikimedia.org/wiki/File:Schiehallion_01.jpg

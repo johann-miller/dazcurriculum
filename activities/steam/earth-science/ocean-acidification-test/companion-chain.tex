@@ -1,0 +1,3 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \i/\n in {0/{carbon dioxide dissolves},1/{carbonic acid forms},2/{hydrogen ions are released},3/{less carbonate for shells}} {\node[draw,thick,minimum width=4.4cm] (n\i) at (0,-\i*0.95) {\n};} \foreach \i/\j in {0/1,1/2,2/3} \draw[->,thick] (n\i)--(n\j);
+\end{tikzpicture}

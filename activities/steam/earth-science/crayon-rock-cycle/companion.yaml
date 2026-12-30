@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Your shavings are sediment. In nature, rivers carry sand and mud to low places, where
+    layers pile up. The weight of the upper layers presses the lower ones together, and
+    minerals in the water glue the grains. The result is sedimentary rock, such as
+    sandstone.
+  - If rock is buried deeper, it gets hot. It does not melt, but the pressure squeezes it
+    and new crystals grow. This is metamorphic rock. Limestone turns into marble this way.
+    In your model the pieces are flattened and start to join.
+  - If it gets hot enough to melt, it becomes magma. When that cools, it is igneous rock,
+    such as granite or basalt. Fast cooling gives tiny crystals, and slow cooling gives
+    large ones.
+  - The cycle has no fixed order. Any kind of rock can be melted, squeezed or worn down to
+    sediment.
+connections:
+  - The Statue of Liberty stands on a base of granite and concrete, and many famous
+    statues are marble.
+  - Fossils are found almost only in sedimentary rock. Heat and melting destroy them.
+  - Much of Ohio lies on limestone and shale from an ancient sea.
+history:
+  - In the 1700s many people in Europe thought that Earth was only a few thousand years
+    old. James Hutton, a Scottish farmer and scientist, watched how slowly soil wore away.
+    In 1788 he went by boat to Siccar Point, where flat layers of red rock lie on top of
+    older layers that stand almost upright.
+  - The lower layers must have been laid down, hardened, tilted and worn off before the
+    upper ones even formed. That needed an enormous amount of time. He wrote that he saw
+    "no vestige of a beginning, no prospect of an end".
+vocabulary:
+  - term: Sediment
+    meaning: loose bits of rock, sand or mud.
+  - term: Sedimentary
+    meaning: made from pressed and cemented sediment.
+  - term: Metamorphic
+    meaning: changed by heat and pressure without melting.
+  - term: Igneous
+    meaning: made from cooled magma or lava.
+  - term: Erosion
+    meaning: the wearing away and carrying off of rock and soil.
+pictures:
+  - file: companion-cycle.tex
+    alt: "Three boxes in a triangle: sedimentary, metamorphic and igneous, with arrows labeled
+      heat and pressure, melting, and wearing down."
+    caption: Any rock can turn into another kind.
+  - file: companion-hutton.jpg
+    alt: A painting of James Hutton sitting beside a table with stones and papers.
+    caption: James Hutton (1726-1797).
+    credit: Henry Raeburn
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_James_Hutton,_1726_-_1797._Geologist_-_PG_2686_-_National_Galleries_of_Scotland.jpg

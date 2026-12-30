@@ -1,0 +1,39 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Water always runs downhill. On your paper, it starts on the high edges and runs into
+    the low places. The low places are like lakes.
+  - All the land that sends its water to the same lake or river is called a watershed. You
+    live in one! Rain that falls on your street may end up in a river far away.
+  - Water picks up things on its way. The colors on your paper show this. Real rain can
+    carry soil, oil from cars, and trash. So what we drop on the ground can end up in the
+    lake.
+connections:
+  - Water in many street drains goes straight to a river.
+  - Ohio has water that flows north to Lake Erie and water that flows south to the Ohio
+    River.
+  - Plants beside a river help clean the water that runs in.
+history:
+  - The Cuyahoga River runs through Cleveland, Ohio. Long ago, factories put so much oil
+    and trash in it that the river caught fire! It happened many times. After a fire in
+    1969, many people said, "This must stop." New laws were made to keep water clean. Now
+    fish live in the river again.
+vocabulary:
+  - term: Watershed
+    meaning: all the land that sends its water to one place.
+  - term: Lake
+    meaning: a low place filled with water.
+  - term: Pollution
+    meaning: harmful things in the water, air or ground.
+  - term: River
+    meaning: a long, wide stream of water.
+pictures:
+  - file: companion-shed.tex
+    alt: A hill with rain on top. Arrows show water running down one side to a lake and down
+      the other side to a river.
+    caption: Rain runs down both sides of a hill.
+  - file: companion-cuyahoga.jpg
+    alt: A river bending through a city with bridges and tall buildings.
+    caption: The Cuyahoga River in Cleveland, Ohio.
+    credit: Tim Evanson
+    license: CC BY-SA 2.0
+    source: https://commons.wikimedia.org/wiki/File:Collision_Bend_-_Cuyahoga_River_-_Cleveland.jpg

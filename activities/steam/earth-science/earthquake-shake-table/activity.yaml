@@ -3,6 +3,8 @@ title: Earthquake Shake Table
 bands: [middle]
 minutes: 30
 
+context: An earthquake doesn't have to knock a building down. Engineers can design towers
+  that sway and survive. Today you will shake one of your own and find its weak points.
 objective: Design a building that survives a repeatable earthquake.
 
 materials:

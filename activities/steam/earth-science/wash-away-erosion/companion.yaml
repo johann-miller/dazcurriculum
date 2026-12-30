@@ -1,0 +1,35 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When a raindrop hits bare soil, it is like a tiny splash bomb. It knocks bits of soil
+    loose. Then the water runs downhill and takes the bits with it. This is called
+    erosion.
+  - Leaves and gravel are like an umbrella. The rain hits them first. The water slows down
+    and soaks in, so less soil is washed away.
+  - Living plants are even better. Their roots hold on to the soil like many little
+    fingers.
+connections:
+  - The Grand Canyon was cut by a river over millions of years.
+  - Builders put up low plastic fences to stop soil from washing into the street.
+  - People plant grass on sand hills at the beach to keep the sand from blowing away.
+history:
+  - In the 1930s, farmers in the middle of America had dug up the wild grass to plant
+    wheat. Then it stopped raining. The plants died, and nothing held the soil. Big winds
+    picked it up and made huge black clouds of dust. People called it the Dust Bowl. A
+    scientist named Hugh Bennett taught farmers how to take care of the soil.
+vocabulary:
+  - term: Soil
+    meaning: the dirt that plants grow in.
+  - term: Erosion
+    meaning: when water or wind carries soil away.
+  - term: Roots
+    meaning: the parts of a plant that grow in the ground.
+  - term: Gravel
+    meaning: lots of small stones.
+pictures:
+  - file: companion-dust.jpg
+    alt: An old photograph of a farmer and two children walking past a small building in a
+      storm of dust.
+    caption: A farmer and his sons in a dust storm in Oklahoma, in 1936.
+    credit: Arthur Rothstein
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg

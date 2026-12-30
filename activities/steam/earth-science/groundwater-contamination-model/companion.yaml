@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Groundwater is not an underground lake. It fills the spaces between grains of sand and
+    gravel. The top of the filled zone is the water table. A layer that holds and passes
+    water well is an aquifer.
+  - Water flows from high to low pressure. How fast depends on the slope and on how easily
+    water passes through the material. Gravel is fast, sand is slow, and clay almost stops
+    it. Real groundwater often moves less than a meter a day.
+  - When you pump, the water level around the well drops and forms a cone of depression.
+    Water flows toward the low point from every side and brings the color along. A strong
+    well can even reverse the natural direction of flow.
+  - Clean rain dilutes the color, but it doesn't remove it quickly. Some of it sticks to
+    grains and leaks out bit by bit. That is why cleaning up a real site can take decades,
+    and why prevention is much cheaper.
+connections:
+  - Gas stations must have tanks that detect leaks, because a small leak can spoil a lot
+    of groundwater.
+  - Road salt slowly makes some wells salty.
+  - Cities protect the land around their wells and limit what may be stored there.
+history:
+  - In 1854 cholera broke out in the Soho area of London. Most doctors blamed bad air.
+    John Snow talked with the people who lived there and marked where they got sick. The
+    cases clustered around one public water pump on Broad Street.
+  - He persuaded the local council to take the handle off the pump. The outbreak was
+    already fading by then, but his careful work on the pattern helped to found
+    epidemiology. It also showed that water that looks clean can carry disease.
+vocabulary:
+  - term: Groundwater
+    meaning: water in the spaces between grains and in cracks underground.
+  - term: Aquifer
+    meaning: a layer that holds and passes usable amounts of water.
+  - term: Water table
+    meaning: the top of the zone filled with water.
+  - term: Permeability
+    meaning: how easily water passes through a material.
+  - term: Plume
+    meaning: the spreading cloud of pollution in groundwater.
+pictures:
+  - file: companion-cone.tex
+    alt: A cross section with a well. The water table dips down around the well, and pollution
+      at the surface moves toward it.
+    caption: Pumping pulls down the water table and draws pollution to the well.
+  - file: companion-snow.jpg
+    alt: A photograph of John Snow.
+    caption: John Snow (1813-1858).
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:John_Snow.jpg

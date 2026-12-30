@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - In an earthquake the ground moves suddenly, but a building has inertia and tends to
+    stay where it was. The base goes one way, and the top lags behind. This bends the
+    frame and strains every joint.
+  - Diagonal braces make triangles, which keep the frame from folding. A wide base and a
+    low center of mass make it harder to tip.
+  - Being stiff is not enough. A material that bends takes in energy. One that doesn't
+    bend stores it until something snaps. Spaghetti is brittle, while the marshmallow
+    joints are soft, so your tower has a bit of both.
+  - Every tower also has a natural rhythm. If you shake at that rhythm, each push adds to
+    the last, and the sway grows. This is resonance. A tower that survives slow shaking
+    may fail at a faster speed, or the other way around.
+connections:
+  - Some hospitals stand on rubber pads or sliding bearings. The ground moves, but the
+    building moves much less.
+  - The tower Taipei 101 has a 660-ton steel ball hanging near the top to calm its swaying.
+  - Heavy shelves and water heaters should be fastened to the wall in places that have
+    earthquakes.
+history:
+  - The people of San Francisco were woken by an earthquake on April 18, 1906. Its
+    magnitude was about 7.9. The shaking did a lot of damage, but the fires afterward did
+    far more, and in the end about four fifths of the city was gone. Broken gas pipes fed
+    the flames, and broken water pipes left the firefighters without water.
+  - Earthquakes like this one taught engineers a lot, and building codes in California now
+    require designs that can bend without collapsing.
+vocabulary:
+  - term: Magnitude
+    meaning: a number for the size of an earthquake.
+  - term: Brace
+    meaning: a diagonal piece that keeps a frame from folding.
+  - term: Resonance
+    meaning: growing motion when pushes match a natural rhythm.
+  - term: Damper
+    meaning: something that takes energy out of a motion.
+  - term: Brittle
+    meaning: breaking before it bends.
+pictures:
+  - file: companion-damper.tex
+    alt: A tower leaning to the right. A heavy ball hanging near the top swings to the left.
+    caption: A hanging weight swings against the sway and calms the tower.
+  - file: companion-san-francisco.jpg
+    alt: An old photograph of a city in ruins, with a few tall buildings still standing.
+    caption: San Francisco after the earthquake and fires of 1906.
+    credit: Chadwick, H. D
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Post-and-Grant-Avenue-Look.jpg

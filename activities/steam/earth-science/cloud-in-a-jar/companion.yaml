@@ -1,0 +1,31 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - There is water in the air all around us. We can't see it, because it is a gas. It is
+    called water vapor. The warm water in the jar puts lots of vapor into the air.
+  - The ice makes the air near the top cold. Cold air can't hold as much vapor. So some of
+    it turns back into tiny drops of water.
+  - The drops need something to hold on to. In the jar they use tiny bits of the spray. In
+    the sky they use dust, smoke or salt from the sea. When there are lots and lots of
+    drops, you see a cloud.
+connections:
+  - Your breath makes a little cloud on a cold day.
+  - Drops form on the outside of a cold glass in summer. They come from the air.
+  - The bathroom mirror gets foggy when you take a hot shower.
+history:
+  - About 200 years ago in England, Luke Howard loved to look at the sky. He gave names to
+    the clouds. Puffy clouds are cumulus. Flat clouds are stratus. Thin, wispy clouds are
+    cirrus. We still use his names today. Go outside and see which ones you can find!
+vocabulary:
+  - term: Cloud
+    meaning: lots of tiny drops of water in the air.
+  - term: Water vapor
+    meaning: water that is a gas.
+  - term: Condense
+    meaning: to turn from a gas into a liquid.
+  - term: Fog
+    meaning: a cloud that is on the ground.
+pictures:
+  - file: companion-rise.tex
+    alt: Water rises from the warm water at the bottom of a jar and turns into drops near the
+      ice at the top.
+    caption: Warm at the bottom, cold at the top, and a cloud in between.

@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - An earthquake sends out several kinds of waves. P waves squeeze and stretch the rock
+    and travel fastest. S waves shake it from side to side and are slower. Both start
+    together, so the gap between their arrivals grows with distance, just as thunder falls
+    farther behind lightning.
+  - Where does the 8 come from? If P waves travel at about 6 km/s and S waves at about 3.4
+    km/s, the delay is d/3.4 - d/6. Solve for d, and you get roughly 8 km for each second.
+  - "One station gives you the distance but not the direction: a circle. Two circles
+    usually cross at two points. The third one decides between them. This method is called
+    trilateration."
+  - In reality the circles never meet at exactly one point. Rock varies, clocks and
+    readings have small errors, and the source is some way below the surface. So
+    seismologists use many stations and find the best fit.
+connections:
+  - Early warning systems detect the fast P waves and send alerts before the stronger S
+    waves arrive.
+  - GPS receivers find their position in the same way, with distances to satellites.
+  - Seismographs on the Moon and Mars have shown scientists what is inside them.
+history:
+  - Earthquake waves are also our best view of the deep Earth. S waves can't pass through
+    liquid, and this told scientists that the outer core is molten.
+  - "In 1936 the Danish seismologist Inge Lehmann studied P waves that turned up where a
+    fully liquid core should not have let them through. She realized that they were
+    reflected by something solid at the center. The title of her famous paper is one of
+    the shortest in science: P'. She lived to be 104."
+vocabulary:
+  - term: Epicenter
+    meaning: the point on the surface above the start of an earthquake.
+  - term: P wave
+    meaning: the fastest earthquake wave. It squeezes and stretches rock.
+  - term: S wave
+    meaning: a slower wave that shakes rock from side to side.
+  - term: Seismograph
+    meaning: an instrument that records ground motion.
+  - term: Trilateration
+    meaning: finding a position from distances to known points.
+pictures:
+  - file: companion-circles.tex
+    alt: Three circles around stations A, B and C that cross at one point, marked with a dot.
+    caption: Only one point is at the right distance from all three stations.
+  - file: companion-lehmann.jpg
+    alt: A photograph of Inge Lehmann.
+    caption: Inge Lehmann (1888-1993).
+    credit: Even Neuhaus
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Inge_Lehman.jpg

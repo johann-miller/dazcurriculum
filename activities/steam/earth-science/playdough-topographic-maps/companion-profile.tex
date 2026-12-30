@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\draw[thick] (0,2)--(1.2,4)--(5.6,2); \foreach \i in {1,2,3} \draw[gray] (\i*0.3,2+\i*0.5)--(5.6-\i*1.1,2+\i*0.5); \draw[thick] (0,2)--(5.6,2);
+\foreach \i in {0,1,2,3} {\draw[densely dotted] (\i*0.3,2+\i*0.5)--(\i*0.3,0.6); \draw[thick] ({(\i*0.3+5.6-\i*1.1)/2},0.4) ellipse ({(5.6-\i*1.4)/2} and {0.9-\i*0.2});}
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Earth's outer shell, the lithosphere, is broken into plates. They move a few
+    centimeters a year over hotter, weaker rock. What you find at a boundary depends on
+    the direction of the motion and on the type of crust.
+  - "Oceanic crust is thin and dense, and continental crust is thick and light. When an
+    ocean plate meets a continent, it sinks: subduction. Water released from the sinking
+    plate lowers the melting point of the rock above it, and that feeds volcanoes. When
+    two continents collide, neither sinks easily, so the crust crumples and thickens."
+  - Where plates move apart, the pressure on the hot rock below drops. It partly melts and
+    rises to form new crust. At a transform boundary the plates slide past each other.
+    They stick, build up strain and then slip suddenly in earthquakes, but there are few
+    volcanoes.
+  - The main force is not a push from below. It is largely the weight of the cold, sinking
+    slabs, which pull the plates behind them.
+connections:
+  - GPS stations measure plate motion directly. North America and Europe move apart by
+    about 2 cm a year.
+  - The Ring of Fire around the Pacific is a chain of subduction zones with most of the
+    world's strong earthquakes.
+  - Similar fossils in South America and Africa date from the time when the continents
+    were joined.
+history:
+  - In 1912 Alfred Wegener, a German meteorologist, proposed that the continents had once
+    been one land mass and had drifted apart. He had good evidence but no convincing
+    cause, and most geologists rejected it.
+  - In 1952 Marie Tharp was turning ship soundings into maps of the Atlantic floor when
+    she found a deep valley along the top of the Mid-Atlantic Ridge. It suggested that the
+    sea floor was splitting. Her work helped lead scientists to accept plate tectonics.
+vocabulary:
+  - term: Lithosphere
+    meaning: the crust and the stiff top of the mantle.
+  - term: Divergent boundary
+    meaning: where plates move apart.
+  - term: Convergent boundary
+    meaning: where plates move together.
+  - term: Transform boundary
+    meaning: where plates slide past each other.
+  - term: Subduction
+    meaning: the sinking of one plate under another.
+pictures:
+  - file: companion-subduction.tex
+    alt: An ocean plate slides under a continent. Above it, magma rises to a volcano.
+    caption: "Subduction: the dense ocean plate sinks, and volcanoes form above it."
+  - file: companion-tharp.jpg
+    alt: A photograph of Marie Tharp, who wears glasses and looks down at an instrument in her
+      hands.
+    caption: Marie Tharp aboard the ship USNS Kane in 1968.
+    credit: AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection
+    license: CC0
+    source: https://commons.wikimedia.org/wiki/File:Marie_Tharp_working_with_fathometer_record_(cropped).jpg

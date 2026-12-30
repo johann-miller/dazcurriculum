@@ -3,6 +3,9 @@ title: Locating an Epicenter
 bands: [high]
 minutes: 30
 
+context: Within minutes of an earthquake, scientists can say where it happened, even under
+  the ocean. All it takes is a few clocks and some geometry. Today you will do it
+  yourself.
 objective: Use wave arrival times from three stations to locate an earthquake.
 
 materials:

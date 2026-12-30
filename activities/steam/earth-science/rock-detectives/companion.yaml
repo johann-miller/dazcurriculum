@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Rocks are made of tiny bits called minerals. Some minerals are soft, and some are
+    hard. A hard thing can scratch a soft thing, but a soft thing can't scratch a hard
+    one. So a scratch test tells you which is harder.
+  - Your fingernail is soft. A penny is harder. A steel nail is harder still.
+  - Some rocks make bubbles when you put vinegar on them. They have a mineral called
+    calcite. Limestone is one of these rocks. It is often made from very old seashells!
+  - Color can fool you. Two rocks with the same color can be very different. That is why
+    scientists do more than one test.
+connections:
+  - Pencils have a soft mineral called graphite in them. It rubs off on paper.
+  - Chalk was once the shells of tiny sea animals.
+  - Diamonds are so hard that people use them to cut stone.
+history:
+  - About 200 years ago, a scientist named Friedrich Mohs picked ten minerals and put them
+    in a row, from soft to hard. Talc is number 1. It is so soft that you can scratch it
+    with your fingernail. Diamond is number 10. Nothing else in the row can scratch it.
+    Scientists still use his list.
+vocabulary:
+  - term: Rock
+    meaning: a hard piece of the Earth, made of minerals.
+  - term: Mineral
+    meaning: one of the materials that rocks are made of.
+  - term: Hard
+    meaning: not easy to scratch.
+  - term: Sort
+    meaning: to put things into groups.
+pictures:
+  - file: companion-hardness.tex
+    alt: A line from soft to hard with fingernail, penny, nail and diamond.
+    caption: From soft to hard.
+  - file: companion-mohs.jpg
+    alt: An open wooden box with ten small stones in two rows.
+    caption: Ten minerals, from the softest to the hardest.
+    credit: Hannes Grobe
+    license: CC BY 3.0
+    source: https://commons.wikimedia.org/wiki/File:Mohssche-haerteskala_hg.jpg

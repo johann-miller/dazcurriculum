@@ -1,0 +1,41 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Each layer catches something different. Gravel stops leaves and pebbles. Sand has
+    smaller gaps and stops grit. The cotton and coffee filter catch fine bits. If you put
+    the sand first, it clogs quickly, so coarse layers go on top.
+  - Charcoal works in another way. It is full of tiny pores, and some chemicals and colors
+    stick to their walls. This is called adsorption. One gram of activated charcoal can
+    have more surface than a tennis court.
+  - Slow is good. The longer the water is in contact with the sand and charcoal, the more
+    is left behind. A second pass usually helps, but less than the first, because only the
+    finest bits are left.
+  - Clear is not the same as clean. Bacteria are about a thousandth of a millimeter long,
+    far smaller than the gaps in sand. Dissolved salt or lead passes right through. That
+    is why water plants also kill germs with chlorine, ozone or ultraviolet light.
+connections:
+  - The soil itself is a filter. Rain that sinks through sand and rock often comes out
+    cleaner in a spring.
+  - Coffee filters, dust masks and your kidneys all sort things by size.
+  - Hikers carry filters with gaps small enough to stop bacteria, or they boil the water.
+history:
+  - In 1804 John Gibb, who owned a bleaching business in Paisley, Scotland, had a sand
+    filter built to clean water for his work. He sold the extra to the public.
+  - In 1829 the idea reached London, where James Simpson built sand filters for the
+    Chelsea Waterworks. No public water supply had ever been treated before. At the time
+    nobody knew about germs. People later found out that filtered water made fewer people
+    sick.
+vocabulary:
+  - term: Filter
+    meaning: something that lets water through and holds back solids.
+  - term: Sediment
+    meaning: bits of soil and rock carried by water.
+  - term: Adsorption
+    meaning: sticking to a surface.
+  - term: Pore
+    meaning: a tiny hole.
+  - term: Bacteria
+    meaning: living things made of a single cell. Some cause disease.
+pictures:
+  - file: companion-layers.tex
+    alt: "Layers in a filter from top to bottom: gravel, sand, charcoal and cotton."
+    caption: Coarse layers on top, fine layers below.

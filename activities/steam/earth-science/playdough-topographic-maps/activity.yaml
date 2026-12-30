@@ -3,6 +3,9 @@ title: Playdough Topographic Maps
 bands: [middle]
 minutes: 30
 
+context: How do you show a mountain on a flat piece of paper? Mapmakers found a clever
+  answer, and hikers still depend on it. Today you will build a mountain and turn it into
+  a map.
 objective: Make a contour map from a model mountain.
 
 materials:

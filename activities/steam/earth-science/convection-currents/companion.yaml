@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - When water warms up, its particles move faster and spread out slightly. The warm water
+    is less dense than the cooler water around it, so it is pushed up. At the top it
+    spreads out, cools, becomes denser and sinks at the sides. The loop is called a
+    convection current.
+  - The blue water is the opposite. It is cold and dense, so it sinks from the ice and
+    slides along the bottom toward the middle, where the warm water is rising.
+  - "The motion moves heat far faster than it would travel through still water. Three
+    things carry heat: conduction (by touch), convection (by moving fluid) and radiation
+    (by light and infrared)."
+  - The water must be still at the start, because any swirl left from pouring is stronger
+    than the gentle push you are trying to see.
+connections:
+  - Sea breezes are convection. Land warms faster than water, the air above it rises, and
+    cooler air flows in from the sea.
+  - Heaters are placed low and air conditioners high, so that the air mixes by itself.
+  - The Gulf Stream carries warm water from the Gulf of Mexico toward Europe.
+history:
+  - Why did British mail ships need weeks longer to reach America than merchant ships?
+    Benjamin Franklin was asked this in 1768, and he turned to a relative who hunted
+    whales in the Atlantic. Timothy Folger could explain it. Merchant captains crossed the
+    Gulf Stream, and the mail ships sailed against it.
+  - In the 1900s the British geologist Arthur Holmes suggested that hot rock deep in the
+    mantle flows very slowly in convection currents and moves the crust above it. It was
+    an important step toward the theory of plate tectonics.
+vocabulary:
+  - term: Convection
+    meaning: the movement of heat by a flowing liquid or gas.
+  - term: Density
+    meaning: mass divided by volume.
+  - term: Current
+    meaning: the flow of a liquid or gas.
+  - term: Fluid
+    meaning: "something that flows: a liquid or a gas."
+  - term: Mantle
+    meaning: the thick layer of hot rock under Earth's crust.
+pictures:
+  - file: companion-loops.tex
+    alt: A container with a hot spot under the middle. Arrows show water rising in the middle,
+      moving out along the top, sinking at the sides and returning along the bottom.
+    caption: The two loops in the container.
+  - file: companion-holmes.jpg
+    alt: An old photograph of Arthur Holmes as a young man.
+    caption: Arthur Holmes in 1912.
+    credit: Unknown author
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Arthurholmesin1912.jpg

@@ -1,0 +1,47 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Carbon dioxide dissolves and reacts with water: CO2 + H2O becomes H2CO3, carbonic
+    acid. It releases hydrogen ions, the pH drops, and the indicator changes from blue
+    through green to yellow."
+  - Seawater contains bicarbonate and carbonate, which take up hydrogen ions. That is a
+    buffer. So cup 3 needs more breath for the same change in color. But buffered does not
+    mean protected. It means that the change is slower.
+  - Shells and corals are made of calcium carbonate. The animals need carbonate ions to
+    build them, and the extra hydrogen ions turn carbonate into bicarbonate. There is less
+    building material left. If it falls far enough, shells begin to dissolve.
+  - 'Average surface pH has fallen from about 8.15 to 8.05 since 1950. That looks tiny,
+    but pH is logarithmic: a drop of 0.1 means about 26% more hydrogen ions. The ocean is
+    still basic. "Acidification" describes the direction, not the state.'
+connections:
+  - Oyster farms on the Pacific coast test their water, because young oysters can't form
+    shells when it is too acidic.
+  - Sparkling water has a pH of about 4 to 5, from carbon dioxide alone.
+  - Caves form when rain with dissolved carbon dioxide slowly dissolves limestone.
+history:
+  - In 1958 Charles David Keeling began to measure carbon dioxide at a station on Mauna
+    Loa, a volcano in Hawaii, far from cities and factories. The level rose from 315 parts
+    per million in 1958 to 380 in 2005, the year he died. The measurements still continue,
+    and the graph is called the Keeling Curve. It is the longest continuous record of its
+    kind.
+vocabulary:
+  - term: Carbonic acid
+    meaning: the weak acid formed by carbon dioxide in water.
+  - term: Buffer
+    meaning: a solution that resists changes in pH.
+  - term: Carbonate
+    meaning: the ion that many animals use to build shells.
+  - term: Logarithmic scale
+    meaning: a scale on which each step multiplies the value.
+  - term: Parts per million (ppm)
+    meaning: the number of units in a million units.
+pictures:
+  - file: companion-chain.tex
+    alt: "A chain of boxes: carbon dioxide, carbonic acid, hydrogen ions, less carbonate for
+      shells."
+    caption: From the air to a seashell.
+  - file: companion-keeling.jpg
+    alt: A photograph of Charles David Keeling, smiling, as a medal is held up beside him.
+    caption: Charles David Keeling receives the National Medal of Science.
+    credit: National Science Foundation
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Charles_David_Keeling_2001.jpg

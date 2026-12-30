@@ -3,6 +3,8 @@ title: Groundwater Contamination Model
 bands: [high]
 minutes: 30
 
+context: About half of all Americans get their drinking water from underground. It is out
+  of sight, and so is what gets into it. Today you will follow a spill to a well.
 objective: Track how pollution moves underground and reaches a well.
 
 materials:

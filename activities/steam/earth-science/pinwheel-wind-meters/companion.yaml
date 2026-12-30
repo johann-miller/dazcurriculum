@@ -1,0 +1,33 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Wind is moving air. When the wind hits the bent corners of your pinwheel, it pushes on
+    them. All the corners bend the same way, so all of them get pushed around in a circle.
+  - More wind means a harder push, so the pinwheel spins faster. If you count the turns,
+    you can tell which place has more wind.
+  - Buildings, trees and fences block the wind. Behind them it is calm. Out in the open,
+    nothing slows it down.
+connections:
+  - Wind turbines are giant pinwheels that make electricity.
+  - Dandelion seeds ride on the wind to new places.
+  - Pilots and sailors check the wind before they go.
+history:
+  - In 1805, a sailor named Francis Beaufort wanted everyone to talk about the wind in the
+    same way. He made a list with numbers. Zero means calm. Smoke goes straight up. As the
+    numbers get bigger, the wind gets stronger. Twelve is a hurricane. People still use
+    his list today.
+vocabulary:
+  - term: Wind
+    meaning: moving air.
+  - term: Calm
+    meaning: with no wind.
+  - term: Measure
+    meaning: to find out how much or how big something is.
+  - term: Hurricane
+    meaning: a giant storm with very strong wind.
+pictures:
+  - file: companion-beaufort.jpg
+    alt: Huge white waves crash over the front of a ship.
+    caption: "The strongest wind on the Beaufort scale: a hurricane at sea."
+    credit: NOAA
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Beaufort_scale_12_notext.jpg

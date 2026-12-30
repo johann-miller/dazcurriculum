@@ -3,6 +3,8 @@ title: Water Filter
 bands: [middle]
 minutes: 30
 
+context: You turn on the tap and clean water comes out. For most of history, that was not
+  so. Today you will design a filter, and find out what it can and cannot remove.
 objective: Design a filter and measure how well it cleans muddy water.
 
 materials:

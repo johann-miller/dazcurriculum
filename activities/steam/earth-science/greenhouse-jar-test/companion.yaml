@@ -1,0 +1,49 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The lamp's light passes through the plastic and warms the black paper. The paper warms
+    the air. In the open cup, warm air rises and is replaced by cool air. The plastic
+    stops this exchange, so the covered cup gets warmer.
+  - Both cups warm quickly at first and then level off. They level off when they lose
+    energy as fast as they gain it. The covered cup reaches that balance at a higher
+    temperature.
+  - The atmosphere works differently. Sunlight warms the ground, and the ground gives off
+    infrared radiation. Molecules such as carbon dioxide, water vapor and methane absorb
+    it and send some back down. Nitrogen and oxygen, which make up 99% of dry air, do not.
+  - So the balance idea is right and the mechanism is wrong. That is typical of models. To
+    judge one, ask which parts match reality and which question it was made to answer.
+connections:
+  - "A parked car heats up mostly like your covered cup: the windows let light in and keep
+    warm air from leaving."
+  - Clear nights are colder than cloudy ones, because clouds send infrared back to the
+    ground.
+  - Venus has a thick atmosphere of carbon dioxide. Its surface is hot enough to melt lead.
+history:
+  - In 1856 the American scientist Eunice Newton Foote put glass tubes filled with
+    different gases in the sun. The one with carbon dioxide became the hottest. She
+    concluded that more of this gas in the air would make Earth warmer. Her paper was soon
+    forgotten, and was only rediscovered about a hundred years later.
+  - In 1859 John Tyndall, working in London, measured how gases absorb infrared and found
+    the mechanism.
+vocabulary:
+  - term: Infrared
+    meaning: light with waves too long to see. Warm objects give it off.
+  - term: Greenhouse gas
+    meaning: a gas that absorbs infrared.
+  - term: Equilibrium
+    meaning: the state in which gains and losses are equal.
+  - term: Convection
+    meaning: the movement of heat by a flowing gas or liquid.
+  - term: Model
+    meaning: a simplified version of something, used to study it.
+pictures:
+  - file: companion-balance.tex
+    alt: Sunlight comes down through a layer of gas to the ground. Infrared goes up from the
+      ground, and part of it is sent back down.
+    caption: "The real greenhouse effect: gases absorb infrared from the ground and send some
+      of it back."
+  - file: companion-tyndall.jpg
+    alt: A portrait of John Tyndall, a man with a long beard.
+    caption: John Tyndall (1820-1893).
+    credit: Tucker Collection
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:John_Tyndall_portrait_mid_career.jpg
