@@ -3,9 +3,9 @@ title: Greenhouse Jar Test
 bands: [high]
 minutes: 30
 
-context: Without greenhouse gases, Earth's average temperature would be about -18 °C. With
-  them it is about 15 °C. Today you will test a simple model of this effect, and find out
-  where the model goes wrong.
+context: Earth is about 33 °C warmer than sunlight alone would make it. Greenhouse gases
+  are the reason, and without them the average would be far below freezing. Today you will
+  test a simple model of this effect, and find out where the model goes wrong.
 objective: Compare warming in open and covered containers, and evaluate the model.
 
 materials:
