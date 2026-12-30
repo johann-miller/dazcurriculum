@@ -10,35 +10,36 @@ objective: Draw orbits and find how eccentricity describes their shape.
 
 materials:
   - { item: cardboard-medium, qty: 1, reusable: false }
-  - { item: paper, qty: 2 }
+  - { item: paper, qty: 1 }
   - { item: pushpin, qty: 2 }
   - { item: string, qty: 30 }
   - { item: pencil, qty: 1 }
   - { item: ruler, qty: 1 }
 
 steps:
-  - Tie a loop of string about 24 cm around. Put 2 pins 2 cm apart through the paper.
-  - Keep the loop tight and draw the ellipse.
-  - Move the pins to 6 cm and 9 cm apart and draw again.
+  - Tie a loop of string 20 cm around. Lay the paper on the cardboard.
+  - Push 2 pins through the paper into the cardboard, 2 cm apart, with the middle of the paper halfway between them.
+  - Put the loop around the pins. Keep it tight with the pencil and draw the ellipse.
+  - On the same sheet, move both pins outward until they are 5 cm apart and draw again. Then do 7.5 cm.
   - Measure the longest width of each.
   - Eccentricity e = distance between pins divided by longest width.
 
 results:
   label: Pin distance (cm)
   columns: [Longest width (cm), e]
-  rows: [2, 6, 9]
+  rows: [2, 5, 7.5]
 
 questions:
   - What shape results when e = 0?
   - Earth's e is 0.017. Which drawing is closest?
   - Where on the orbit does a planet move fastest?
 
-notes: Put cardboard under the paper to protect the table from pins.
+notes: The cardboard holds the pins up and protects the table. All three ellipses fit on one sheet, one inside another.
 
 figure: A loop of string around two pins is held tight by a pencil that draws an ellipse. The longest width is marked.
 
 answers: >-
-  e is about 0.09, 0.33 and 0.60.
+  e is about 0.11, 0.33 and 0.60.
   Question 1: a circle.
   Question 2: the 2 cm drawing, although Earth's orbit is rounder still.
   Question 3: nearest the Sun.
