@@ -1,0 +1,33 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Each tiny square in a picture is called a pixel. A computer can't see a picture. It
+    keeps a number for each pixel. In your picture, 0 means white and 1 means colored.
+  - To send the picture, the computer sends the numbers in order, row by row. The other
+    computer reads them and colors the same squares. If both use the same rules, the
+    picture is the same.
+  - With only 25 squares, your picture looks blocky. With more and smaller squares, it
+    looks smooth. A phone picture has millions of pixels!
+  - "For more colors, we need more numbers. Computers use three numbers for each pixel:
+    how much red, how much green and how much blue."
+connections:
+  - Tile pictures and cross-stitch are made of small squares too.
+  - Old video games had big pixels because computers could not store many numbers.
+  - Pictures from Mars come to Earth as numbers sent by radio.
+history:
+  - In 1957, Russell Kirsch and his team made the first machine that could turn a
+    photograph into numbers for a computer. One of the first pictures was a photo of his
+    baby son. It had only 176 squares on each side. All the pictures on our phones and
+    computers came after that one.
+vocabulary:
+  - term: Pixel
+    meaning: one tiny square of a picture.
+  - term: Grid
+    meaning: lines that make rows of squares.
+  - term: Row
+    meaning: a line of things from side to side.
+  - term: Scan
+    meaning: to turn a picture into numbers.
+pictures:
+  - file: companion-blocky.tex
+    alt: The same circle drawn with large squares and with small squares.
+    caption: More squares make a smoother picture.

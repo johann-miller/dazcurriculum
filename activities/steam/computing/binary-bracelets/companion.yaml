@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - Inside a computer are tiny switches. Each one can be on or off. We write 1 for on and
+    0 for off. This way of writing is called binary.
+  - One switch can show only 2 things. But if you put more in a row, you can make many
+    patterns. Two switches make 4 patterns. Five switches make 32 patterns! That is enough
+    for all 26 letters.
+  - The order matters. Black, white, white is not the same as white, white, black. That is
+    why you put a color bead at the start, so you know where to begin.
+connections:
+  - Every photo, song and game on a phone is stored as ones and zeros.
+  - A light switch is binary. It is on or off.
+  - Braille letters are made from bumps that are there or not there.
+history:
+  - More than 300 years ago in Germany, Gottfried Wilhelm Leibniz wrote about counting
+    with only 0 and 1. There were no computers then. He just thought it was beautiful. In
+    1703 he shared his idea in a paper. A long time later, people used it to build
+    computers.
+vocabulary:
+  - term: Binary
+    meaning: a way to write with only 0 and 1.
+  - term: Code
+    meaning: a way to write something with signs or numbers.
+  - term: Computer
+    meaning: a machine that follows steps and works with numbers.
+  - term: Pattern
+    meaning: something with an order that you can see.
+pictures:
+  - file: companion-places.tex
+    alt: Five beads with the numbers 16, 8, 4, 2 and 1 above them. The beads under 8, 2 and 1
+      are black.
+    caption: "The letter K is number 11: 8 and 2 and 1."
+  - file: companion-leibniz.jpg
+    alt: A painting of a man with a long, dark, curly wig.
+    caption: Gottfried Wilhelm Leibniz loved numbers.
+    credit: Christoph Bernhard Francke
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg

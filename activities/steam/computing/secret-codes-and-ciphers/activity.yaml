@@ -3,6 +3,8 @@ title: Secret Codes and Ciphers
 bands: [middle]
 minutes: 30
 
+context: More than 2,000 years ago, Julius Caesar sent secret messages with a trick that
+  you can learn in one minute. Today you will use it, and then learn how to break it.
 objective: Encrypt a message, then break a code without the key.
 
 materials:

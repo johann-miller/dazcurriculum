@@ -3,6 +3,8 @@ title: Maze Algorithms
 bands: [middle]
 minutes: 30
 
+context: You are lost in a maze of hedges with no map. Is there a rule that always gets
+  you out? Today you will test two, and then build a maze that defeats one of them.
 objective: Write rules that solve any maze, and test where they fail.
 
 materials:

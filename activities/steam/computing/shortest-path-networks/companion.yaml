@@ -1,0 +1,48 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The string solves the problem physically. When you pull A and F apart, every possible
+    route is a chain between your hands. The shortest one goes tight first and stops the
+    others from being pulled any further.
+  - Dijkstra's algorithm builds the answer outward. Keep the best known distance to each
+    town. Always choose the closest unvisited town, mark it as final, and check whether it
+    offers a shorter way to its neighbors.
+  - Why can you mark it as final? Any other way there would have to pass through a town
+    that is already farther away. Going on from there can only add distance. This is true
+    only if no road has a negative length.
+  - A common mistake is to go from town to town as if you were walking. The algorithm
+    doesn't walk. It may jump from one side of the map to the other, because it always
+    takes the smallest total from A.
+connections:
+  - Internet routers use this algorithm to decide which way to send data.
+  - Airlines and delivery companies use it with cost or time in place of distance.
+  - Soap films also find short connections, because they pull themselves to the smallest
+    area.
+history:
+  - In 1956 Edsger Dijkstra, a programmer in Amsterdam, needed a problem to show what a
+    new computer, the ARMAC, could do. It had to be easy for everyone to understand. He
+    was resting at a café with his fiancée after shopping when he worked out the method in
+    his head, without pencil or paper.
+  - He published it three years later. He said that working without paper had forced him
+    to keep it simple.
+vocabulary:
+  - term: Graph
+    meaning: points joined by lines.
+  - term: Node
+    meaning: a point in a graph, such as a town.
+  - term: Edge
+    meaning: a line between two nodes, such as a road.
+  - term: Weight
+    meaning: the length or cost of an edge.
+  - term: Algorithm
+    meaning: a list of exact steps that solves a problem.
+pictures:
+  - file: companion-graph.tex
+    alt: "A small network: A to B is 2, A to C is 5, B to C is 1, B to D is 6, C to D is 2.
+      The route A, B, C, D is bold."
+    caption: The shortest route from A to D is A-B-C-D, with a total of 5.
+  - file: companion-dijkstra.jpg
+    alt: A photograph of Edsger Dijkstra, a man with a beard and glasses.
+    caption: Edsger W. Dijkstra (1930-2002).
+    credit: Hamilton Richards
+    license: CC BY-SA 3.0
+    source: https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg

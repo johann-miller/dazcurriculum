@@ -1,0 +1,46 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - To encrypt, you replace each letter with the one a fixed number of places later. The
+    number is the key. With a key of 3, A becomes D, and CAT becomes FDW. To decrypt, you
+    shift back.
+  - There are only 25 useful keys, so you can simply try them all. That is called a
+    brute-force attack. But there is a smarter way. The cipher hides the letters, but not
+    how often they appear. In English, E, T and A are the most common. The most common
+    letter in a long secret message is probably E.
+  - Short messages are harder to break, because there are too few letters to count. Single
+    letters and pairs such as LL are good clues.
+  - A stronger cipher uses a different shift for each letter. If the key is random, as
+    long as the message and never used again, the cipher can't be broken at all.
+connections:
+  - Whenever a web address starts with https, your data is encrypted.
+  - Messaging apps encrypt your words so that only the sender and the receiver can read
+    them.
+  - Biologists and codebreakers use some of the same counting methods to find patterns.
+history:
+  - The Roman writer Suetonius reported that Julius Caesar used a shift of three for
+    important messages. In the 800s, Al-Kindi, a scholar in the Arab world, wrote the
+    first known explanation of how to break ciphers by counting letters.
+  - Around 1470 the Italian architect Leon Battista Alberti built a disk with two rings,
+    very much like yours. He suggested turning it during the message, which makes counting
+    letters much less useful.
+vocabulary:
+  - term: Cipher
+    meaning: a method for hiding a message by changing its letters.
+  - term: Key
+    meaning: the secret that locks and unlocks a cipher.
+  - term: Encrypt
+    meaning: to turn a message into a secret form.
+  - term: Decrypt
+    meaning: to turn it back.
+  - term: Frequency analysis
+    meaning: breaking a cipher by counting letters.
+pictures:
+  - file: companion-shift.tex
+    alt: Two rows of letters. A lines up with D, B with E, C with F.
+    caption: "A shift of 3: A becomes D."
+  - file: companion-disk.jpg
+    alt: Two round disks, one on top of the other, with letters around the edges.
+    caption: A cipher disk.
+    credit: Hubert Berberich (HubiB)
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:CipherDisk2000.jpg

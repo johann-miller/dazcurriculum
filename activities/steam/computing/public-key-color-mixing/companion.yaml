@@ -1,0 +1,44 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The color version shows the idea. Mixing is easy, but un-mixing is not. Each of you
+    adds a secret to the public color, trades cups, and adds the same secret again. Both
+    cups then hold the same three things. A listener has seen both half-mixed cups, but
+    combining them gives the public color twice.
+  - With numbers, the easy step is raising 5 to a secret power and taking the remainder
+    after division by 23. If the secrets are a and b, you send 5^a and 5^b. Your partner
+    computes (5^b)^a and you compute (5^a)^b. Both equal 5^(ab).
+  - "The hard step is going back: given the remainder, find the power. This is the
+    discrete logarithm problem. For 23 you can try all the options. Real systems use
+    numbers with hundreds of digits, and no known method could finish in the lifetime of
+    the universe on ordinary computers."
+  - One weakness remains. If someone in the middle pretends to be each partner, both of
+    you share a secret with the wrong person. That is why web pages also need certificates
+    that prove who they are.
+connections:
+  - The small lock in your browser means that a key exchange like this one has taken place.
+  - Messaging apps use new keys all the time. If one is stolen, older messages stay safe.
+  - A large quantum computer could solve the hard step, so new methods are already being
+    introduced.
+history:
+  - For thousands of years, secret messages needed a key that both sides already had. In
+    1976 Whitfield Diffie and Martin Hellman published a way around it, building on ideas
+    by Ralph Merkle.
+  - Only later did it become known that Malcolm Williamson had found the same method a few
+    years earlier at GCHQ, a British intelligence agency. His work was secret, so he got
+    no credit at the time.
+vocabulary:
+  - term: Public key
+    meaning: information that everyone may see.
+  - term: Private key
+    meaning: information that never leaves its owner.
+  - term: Modulo
+    meaning: the remainder after division.
+  - term: One-way function
+    meaning: easy to compute but very hard to reverse.
+  - term: Encryption
+    meaning: turning a message into a form that only the key can open.
+pictures:
+  - file: companion-exchange.tex
+    alt: Two columns for the partners with secrets a and b. They send 5 to the a and 5 to the
+      b across, and both reach 5 to the ab.
+    caption: Only the values on the arrows are public.

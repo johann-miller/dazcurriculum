@@ -3,6 +3,9 @@ title: Shortest Path Networks
 bands: [high]
 minutes: 30
 
+context: A map app finds the fastest route among millions of roads in less than a second.
+  The method behind it was invented in about 20 minutes at a café. Today you will run it
+  by hand and check it with string.
 objective: Find the shortest route in a network with string, then with an algorithm.
 
 materials:

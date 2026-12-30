@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The right-hand rule sounds too simple, but there is a reason that it works. If all the
+    walls are connected to the outside wall, they form one long, folded boundary. With
+    your hand on it, you walk along the whole boundary, and the exit is part of it.
+  - If a wall is not connected, it is an island. If you start next to an island, you will
+    walk around it forever.
+  - The second rule adds memory. At a dead end you go back to the last choice and mark the
+    path, so you never try it twice. This is called backtracking. It needs marks, but it
+    also works in mazes with islands, as long as you mark every path you use.
+  - Neither rule finds the shortest path. For that you have to explore all directions
+    evenly, one step at a time. The first path to reach the exit is then the shortest.
+connections:
+  - Robot vacuums and rescue robots use rules like these to explore rooms.
+  - Navigation apps solve a maze of streets. They search for the shortest path.
+  - Video game characters use pathfinding to walk around walls.
+history:
+  - The hedges at Hampton Court Palace in England have confused visitors for more than 300
+    years. They were planted between 1689 and 1695, and no older hedge maze is left in
+    Britain. Most people need about 20 minutes to find the middle.
+  - In 1950 Claude Shannon and his wife, Betty, built Theseus, a mechanical mouse that
+    found its way through a maze by trial and error and remembered the way. It is named
+    after the hero of a Greek myth who escaped from a maze by following a thread.
+vocabulary:
+  - term: Algorithm
+    meaning: a list of exact steps that solves a problem.
+  - term: Dead end
+    meaning: a path that leads nowhere.
+  - term: Backtrack
+    meaning: to go back to the last choice.
+  - term: Loop
+    meaning: a path that returns to where it started.
+  - term: Boundary
+    meaning: the outer edge.
+pictures:
+  - file: companion-island.tex
+    alt: A maze with a square wall in the middle that is not connected to the outside. A
+      dashed path goes around it in a loop.
+    caption: If you follow an island, you walk in circles.
+  - file: companion-hampton.jpg
+    alt: A path between tall green hedges.
+    caption: The hedge maze at Hampton Court Palace.
+    credit: Kris Arnold
+    license: CC BY-SA 2.0
+    source: https://commons.wikimedia.org/wiki/File:Hampton_Court_hedge_maze.jpg

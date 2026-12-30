@@ -3,6 +3,9 @@ title: Neural Network Role Play
 bands: [high]
 minutes: 30
 
+context: "Programs that recognize faces, translate languages and write text all grew from
+  one simple idea: a unit that adds up weighted inputs and learns from its mistakes. Today
+  your group will be one."
 objective: Act as artificial neurons and train a network to recognize a pattern.
 
 materials:

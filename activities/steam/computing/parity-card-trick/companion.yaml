@@ -1,0 +1,42 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The extra cards do the work. They make the number of colored cards even in every row
+    and every column. An extra piece of information that makes a count even or odd is
+    called a parity bit.
+  - Flipping one card changes one row and one column from even to odd. The row tells you
+    how far down, and the column tells you how far across. They cross at the flipped card.
+  - What if two cards are flipped? In different rows and columns, you find two odd rows
+    and two odd columns, which cross at four places. You know that something is wrong, but
+    not where. If both are in the same row, that row looks even again, and only the
+    columns give a warning.
+  - So there is a cost and a limit. You added 11 cards to protect 25. Better codes need
+    fewer extra bits for longer messages.
+connections:
+  - The last digit of a bar code is a check digit. If the scanner misreads a digit, the
+    sum doesn't fit, and it doesn't beep.
+  - QR codes still work when part of them is dirty or torn, because they contain extra
+    information.
+  - Space probes send extra bits with their pictures, so errors can be repaired on Earth.
+history:
+  - One Friday in 1947, Richard Hamming left a computer running over the weekend. On
+    Monday he found that it had hit an error early on and stopped. He was annoyed. If the
+    machine could tell that there was an error, he thought, why couldn't it find the place
+    and fix it? He went on to invent codes that do exactly that.
+  - "The first product with today's bar code was scanned in Ohio: a pack of chewing gum at
+    a supermarket in Troy, on June 26, 1974."
+vocabulary:
+  - term: Bit
+    meaning: a single 0 or 1.
+  - term: Parity
+    meaning: whether a number is even or odd.
+  - term: Error detection
+    meaning: noticing that something is wrong.
+  - term: Error correction
+    meaning: finding and fixing the mistake.
+  - term: Check digit
+    meaning: an extra digit that helps catch errors.
+pictures:
+  - file: companion-grid.tex
+    alt: A grid of cards. One row and one column are marked odd, and the flipped card is where
+      they cross.
+    caption: The odd row and the odd column cross at the flipped card.

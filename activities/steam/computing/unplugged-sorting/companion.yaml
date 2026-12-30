@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - You can see all your toys at once and pick the biggest one. A computer can't. It looks
+    at two numbers, asks which one is smaller, and maybe swaps them. Then it does it
+    again, very fast.
+  - One good way is to start on the left and look at cards 1 and 2. Swap them if they are
+    in the wrong order. Then look at 2 and 3, and go on to the end. Now the biggest card
+    is at the end! Go back and start again.
+  - More cards need many more looks. For 5 cards you need 10 looks at most. For 10 cards
+    you need up to 45. So people try to find ways with fewer looks.
+connections:
+  - Libraries put books in order so that you can find them.
+  - Your phone sorts names from A to Z.
+  - Mail is sorted by machines that read the address.
+history:
+  - Every 10 years, the United States counts all its people. In 1880 it took years to add
+    up the answers by hand. Herman Hollerith had an idea. He put the answers on cards with
+    holes in them, and he built a machine that could read the holes. In 1890, his machines
+    made the work much faster.
+vocabulary:
+  - term: Sort
+    meaning: to put things in order.
+  - term: Compare
+    meaning: to look at two things and see how they are different.
+  - term: Swap
+    meaning: to trade places.
+  - term: Order
+    meaning: the way things follow each other, like 1, 2, 3.
+pictures:
+  - file: companion-pass.tex
+    alt: Four rows of cards. The biggest card moves to the right end, one swap at a time.
+    caption: The 4 moves to the end, one swap at a time.
+  - file: companion-hollerith.jpg
+    alt: An old photograph of Herman Hollerith, a man with a mustache.
+    caption: Herman Hollerith built machines that count and sort.
+    credit: Charles Milton Bell
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Hollerith.jpg

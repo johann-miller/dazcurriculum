@@ -3,6 +3,9 @@ title: Text Compression by Hand
 bands: [high]
 minutes: 30
 
+context: ZIP files, photos and music all take up far less space than they should. Part of
+  the reason is a method that a student found in order to get out of an exam. Today you
+  will do it by hand.
 objective: Build a Huffman code and measure how much space it saves.
 
 materials:

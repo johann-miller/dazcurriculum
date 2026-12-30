@@ -1,0 +1,45 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - The neuron multiplies each input by a weight and adds them up. If the total passes the
+    threshold, it says "car". A large weight means that the feature is strong evidence. A
+    negative one is evidence against.
+  - Learning is a rule for changing the weights. If the neuron misses a car, the weights
+    that took part are too low, so you raise them. If it says "car" by mistake, you lower
+    them. Weights of inputs that showed 0 stay the same, because they had no part in the
+    answer.
+  - Nobody tells the neuron what a car is. It finds weights that fit the examples, and it
+    knows nothing beyond them. It will call a bus a car, because a bus shows the same
+    three features. If the examples are biased or wrong, so is the network.
+  - A single neuron can only separate groups with a straight line. For example, it can't
+    learn "one or the other, but not both". Networks with many layers can, and modern ones
+    have billions of weights.
+connections:
+  - Spam filters learn from the messages that people mark as spam.
+  - Doctors test networks that look for signs of disease in X-rays. A person still has to
+    check, because the network can be confidently wrong.
+  - The nerve cells in your brain also add up signals and fire above a threshold, but they
+    are far more complicated.
+history:
+  - In 1957 Frank Rosenblatt, a psychologist at the Cornell Aeronautical Laboratory in
+    Buffalo, New York, developed the perceptron. His team built a machine that learned to
+    recognize simple shapes.
+  - In 1958 a newspaper reported on it as the beginning of a computer that would one day
+    walk, talk and be conscious. The claims caused a heated argument. Its limits soon
+    became clear, and interest faded. It returned decades later, when faster computers and
+    huge sets of examples made large networks practical.
+vocabulary:
+  - term: Neuron
+    meaning: a unit that adds weighted inputs and gives an output.
+  - term: Weight
+    meaning: a number that says how much an input counts.
+  - term: Threshold
+    meaning: the value that the total must pass.
+  - term: Training
+    meaning: adjusting the weights with examples.
+  - term: Bias (in data)
+    meaning: a one-sided set of examples that leads to unfair results.
+pictures:
+  - file: companion-neuron.tex
+    alt: Three inputs with weights go into a circle that adds them up and compares the total
+      with 3.
+    caption: The trained neuron. The answer is "car" if the total is above 3.

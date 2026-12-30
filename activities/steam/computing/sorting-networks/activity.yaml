@@ -3,6 +3,8 @@ title: Sorting Networks
 bands: [middle]
 minutes: 30
 
+context: "Computers sort things all the time: search results, prices, names. Often they do
+  many comparisons at once. Today you and your classmates will be the machine."
 objective: Sort numbers by following a fixed set of comparisons.
 
 materials:

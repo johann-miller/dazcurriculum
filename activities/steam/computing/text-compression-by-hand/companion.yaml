@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A code with equal lengths wastes space, because common symbols take as many bits as
+    rare ones. Huffman's idea was to give common symbols short codes. In BANANA BANDANA, A
+    appears 6 times out of 14 and gets a single bit.
+  - But then how do you know where one code ends? The answer is the tree. Symbols sit only
+    at the ends of branches, so no code is the beginning of another. You read bits and
+    walk down the tree. When you reach a symbol, you write it down and go back to the top.
+  - Joining the two smallest each time pushes rare symbols to the bottom of the tree,
+    where the codes are long. It can be proved that no other code of this kind does
+    better.
+  - Two warnings. You must also send the tree, or the receiver can't read the message, and
+    for a short text that may cost more than you save. And information has a lower limit,
+    its entropy. For this message it is about 27.8 bits, so 28 is almost perfect.
+connections:
+  - ZIP files, PNG and JPEG pictures and MP3 music all use codes of this kind as one of
+    their steps.
+  - "Morse code uses the same idea: E is a single dot, and Q is long."
+  - A file that is already compressed hardly shrinks a second time, because no pattern is
+    left.
+history:
+  - "Robert Fano, who taught at MIT, made his students an offer in 1951: skip the final
+    exam and write a paper about the most efficient code. He didn't mention that nobody
+    had solved the problem, neither he himself nor Claude Shannon."
+  - "David Huffman, a 25-year-old student, took the offer and got stuck, because he could
+    not prove that any code was the best. He had almost decided to take the exam after
+    all. Then it came to him: build the tree from the bottom up. He published it in 1952."
+vocabulary:
+  - term: Bit
+    meaning: a single 0 or 1.
+  - term: Compression
+    meaning: storing the same information in fewer bits.
+  - term: Prefix code
+    meaning: a code in which no symbol's code starts another's.
+  - term: Lossless
+    meaning: able to be restored exactly.
+  - term: Entropy
+    meaning: the smallest average number of bits per symbol that is possible.
+pictures:
+  - file: companion-tree.tex
+    alt: A Huffman tree. A is on the first branch, N on the second, B on the third, and D and
+      space at the bottom.
+    caption: One possible tree. Each left branch is 0 and each right branch is 1.

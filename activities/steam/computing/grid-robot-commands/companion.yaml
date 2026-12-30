@@ -1,0 +1,38 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - A list of steps for a computer is called a program. The computer does the steps one by
+    one, in order. It does not guess what you mean.
+  - That is why each step must be just right. If you turn left when you wanted to turn
+    right, the robot walks into a cup!
+  - A mistake in a program is called a bug. Finding it and fixing it is called debugging.
+    Everyone makes bugs, even the best programmers. The trick is to go slowly, one card at
+    a time, and look for the first step that goes wrong.
+connections:
+  - A recipe is like a program. If you bake the cake before you mix it, it does not work.
+  - Robot vacuum cleaners follow programs to move around the furniture.
+  - Traffic lights change by a program.
+history:
+  - Grace Hopper was in the navy and worked with some of the very first computers. They
+    were as big as a room! In 1947, the people she worked with found a real moth stuck
+    inside one. They taped it in their notebook. It was a real computer bug! She also
+    helped make it possible to write programs with words, not just numbers.
+vocabulary:
+  - term: Program
+    meaning: a list of steps for a computer.
+  - term: Robot
+    meaning: a machine that follows a program.
+  - term: Bug
+    meaning: a mistake in a program.
+  - term: Debug
+    meaning: to find a mistake and fix it.
+pictures:
+  - file: companion-grid.tex
+    alt: A small grid with a path from start to end. The cards forward, forward, turn right,
+      forward are listed beside it.
+    caption: A small program and the path it makes.
+  - file: companion-hopper.jpg
+    alt: A photograph of Grace Hopper in a navy uniform and hat.
+    caption: Grace Hopper worked with some of the first computers.
+    credit: James S. Davis
+    license: Public domain
+    source: https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg

@@ -1,0 +1,4 @@
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\foreach \x in {0,...,4} \foreach \y in {0,...,4} {\pgfmathparse{(\x-2)^2+(\y-2)^2<5.5?1:0} \ifnum\pgfmathresult=1 \fill[gray!70] (\x*0.48,\y*0.48) rectangle ++(0.48,0.48); \fi} \draw[step=0.48,gray] (0,0) grid (2.4,2.4);
+\begin{scope}[xshift=3.4cm] \foreach \x in {0,...,14} \foreach \y in {0,...,14} {\pgfmathparse{(\x-7)^2+(\y-7)^2<50?1:0} \ifnum\pgfmathresult=1 \fill[gray!70] (\x*0.16,\y*0.16) rectangle ++(0.16,0.16); \fi} \draw[step=0.16,gray,very thin] (0,0) grid (2.4,2.4); \end{scope}
+\end{tikzpicture}

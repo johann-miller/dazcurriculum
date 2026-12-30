@@ -1,0 +1,43 @@
+# Background reading for this activity. The fields are explained in README.md.
+background:
+  - "Each connection between two lanes is a comparator. It does just one thing: the
+    smaller number goes to the upper lane. The network never changes, whatever the numbers
+    are. That makes it different from most sorting methods, which decide what to do next
+    as they go."
+  - Why does it work? After step 1, each pair is in order. In step 2, the two smaller
+    numbers meet, and so do the two larger. The winner is the smallest of all, and the
+    other end is the largest. Only the middle two can still be wrong, and step 3 fixes
+    them.
+  - Two comparisons that use different lanes can happen at the same moment. So 5
+    comparisons take only 3 steps. Working on several things at once is called parallel
+    processing.
+  - To be sure that a network always works, you don't have to try all 24 orders. If it
+    sorts every row of 0s and 1s, it sorts everything. For 4 lanes that is just 16 cases.
+connections:
+  - Graphics chips use sorting networks because they can do thousands of comparisons at
+    the same moment.
+  - "A sports tournament works in rounds for the same reason: many games can be played at
+    the same time."
+  - Airports open several security lines so that people move in parallel.
+history:
+  - Sorting networks were first studied around 1954. In 1968 Ken Batcher found a way to
+    build fast networks of any size, and suggested using them to connect the parts of a
+    computer.
+  - Much of this happened in Ohio. Batcher designed computers for 28 years in Akron, at
+    Goodyear Aerospace, and taught at Kent State University.
+vocabulary:
+  - term: Network
+    meaning: a set of connected paths.
+  - term: Comparator
+    meaning: a part that compares two values and puts them in order.
+  - term: Parallel
+    meaning: happening at the same time.
+  - term: Algorithm
+    meaning: a list of exact steps that solves a problem.
+  - term: Efficient
+    meaning: using little time or effort.
+pictures:
+  - file: companion-example.tex
+    alt: A network of four lanes with the numbers 3, 1, 4, 2 entering at the left and leaving
+      as 1, 2, 3, 4.
+    caption: The numbers 3, 1, 4, 2 go through the network.

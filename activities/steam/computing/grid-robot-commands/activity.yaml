@@ -3,6 +3,8 @@ title: Grid Robot Commands
 bands: [elementary]
 minutes: 30
 
+context: Robots can't think for themselves. They do just what we tell them, even if it is
+  silly! Today you will write a program with cards and guide a human robot through a maze.
 objective: Give a robot exact steps to get through a maze.
 
 materials:

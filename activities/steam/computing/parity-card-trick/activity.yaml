@@ -3,6 +3,9 @@ title: Parity Card Trick
 bands: [middle]
 minutes: 30
 
+context: You can find one flipped card among 36 without having seen which one it was. It
+  looks like magic. It is mathematics, and it protects nearly every message sent between
+  computers.
 objective: Learn a trick that computers use to find errors.
 
 materials:

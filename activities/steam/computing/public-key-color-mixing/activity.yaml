@@ -3,6 +3,9 @@ title: Public Key Color Mixing
 bands: [high]
 minutes: 30
 
+context: Can two people agree on a secret while everyone listens to every word? It sounds
+  impossible, and until the 1970s most experts thought so. Your browser does it each time
+  you open a secure page. Today you will too.
 objective: Share a secret with a partner while others watch.
 
 materials:
