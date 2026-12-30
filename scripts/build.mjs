@@ -6,7 +6,7 @@ import { availableParallelism, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { imageSize } from 'image-size';
-import { BANDS, load } from './content.mjs';
+import { BANDS, licenseUrl, load } from './content.mjs';
 import { companion, document, figureDocument, topicName } from './latex.mjs';
 
 const run = promisify(execFile);
@@ -83,7 +83,7 @@ async function buildCompanion(a, dir) {
 	copyFileSync(join(dir, 'companion-.pdf'), join(dist, pdf));
 	const pictures = [];
 	for (const [i, { file, ...about }] of c.pictures.entries())
-		pictures.push({ ...about, ...(await publish(dir, file, `${a.slug}-companion-${i + 1}`)) });
+		pictures.push({ ...about, licenseUrl: licenseUrl(about.license), ...(await publish(dir, file, `${a.slug}-companion-${i + 1}`)) });
 	companions[a.slug] = { ...c, pictures };
 	return pdf;
 }

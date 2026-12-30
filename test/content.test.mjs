@@ -3,7 +3,7 @@ import { cpSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { label, load } from '../scripts/content.mjs';
+import { label, licenseUrl, load } from '../scripts/content.mjs';
 import { companion, document, escape, unsupported } from '../scripts/latex.mjs';
 
 const root = join(import.meta.dirname, '..');
@@ -103,7 +103,6 @@ connections: [Maple seeds spin as they fall.]
 history: [Someone tested this.]
 vocabulary: [{ term: Drag, meaning: the push of air against motion. }]
 pictures: [{ file: companion-seed.jpg, alt: A seed, caption: A seed., credit: Someone, license: CC BY-SA 4.0, source: "https://x.test/a" }]
-sources: ["https://x.test"]
 `;
 const withCompanion = (from = '', to = '', change = () => {}) => (dir) => {
 	assert.ok(COMPANION.includes(from));
@@ -134,7 +133,10 @@ test('a companion has every section, the credit, and the notes of its activity',
 		assert.ok(pdf.includes(`\\companionsection{${name}}`), name);
 	assert.ok(pdf.includes(escape(a.notes)));
 	assert.match(companion({ ...a, prepare: 'Boil the water.' }, 'STEAM'), /Advance preparation:\} Boil the water\./);
-	assert.match(pdf, /\\companioncredit\{.*Public domain/);
+	assert.match(pdf, /\\companioncredit\{Picture: .*, via \\href\{https:\/\/commons.*\}\{Wikimedia Commons\}\. Public domain\.\}/);
+	assert.equal(licenseUrl('Public domain'), undefined);
+	assert.equal(licenseUrl('CC BY-SA 4.0'), 'https://creativecommons.org/licenses/by-sa/4.0/');
+	assert.equal(licenseUrl('CC BY-SA 3.0 de'), 'https://creativecommons.org/licenses/by-sa/3.0/de/');
 	assert.ok(document(a, 'STEAM').includes(escape(a.context)));
 });
 

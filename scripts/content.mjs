@@ -15,10 +15,16 @@ const DUMMY_REQUIRED = ['id', 'title', 'bands'];
 const OPTIONAL = [
 	'dummy', 'context', 'materials', 'allergens', 'bonus', 'figure', 'results', 'questions', 'notes', 'prepare', 'answers'
 ];
-const COMPANION = ['background', 'connections', 'history', 'vocabulary', 'pictures', 'sources'];
+const COMPANION = ['background', 'connections', 'history', 'vocabulary', 'pictures'];
 const PICTURE = ['file', 'alt', 'caption', 'credit', 'license', 'source'];
 /** Licenses that let anyone publish a picture, if the credit is given. */
 const LICENSE = /^(Public domain|CC0|CC BY(-SA)? [1-4]\.\d( [a-z]{2})?)$/;
+/** The page with a license's terms. Public domain has none. */
+export function licenseUrl(license) {
+	if (license === 'CC0') return 'https://creativecommons.org/publicdomain/zero/1.0/';
+	const [, kind, version, country] = /^CC (BY(?:-SA)?) (\S+)(?: (\S+))?$/.exec(license) ?? [];
+	return kind && `https://creativecommons.org/licenses/${[kind.toLowerCase(), version, country].filter(Boolean).join('/')}/`;
+}
 /** What an activity may contain, if it says so. Peanuts, tree nuts, eggs and the like aren't used at all. */
 const ALLERGENS = ['milk', 'soy', 'wheat'];
 
@@ -287,8 +293,6 @@ function readCompanion(root, read, dir, errors) {
 	const listed = pictures.map((p) => p.file);
 	for (const f of readdirSync(dir))
 		if (/^companion-/.test(f) && !listed.includes(f)) bad(`${f} isn't listed under pictures`);
-	for (const s of c.sources)
-		if (!isText(s) || !/^https:\/\/\S+$/.test(s)) bad(`"${s}" in sources must be a link starting with https://`);
 	return { ...c, vocabulary, pictures };
 }
 

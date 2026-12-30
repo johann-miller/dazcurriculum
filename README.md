@@ -96,11 +96,10 @@ activity. Every field is a list, and all are required:
 | `history` | Paragraphs. Check every date and claim against a source |
 | `vocabulary` | `term` and `meaning` |
 | `pictures` | At least one: `file`, `alt` (for people who can't see it) and `caption` |
-| `sources` | Links to where the facts were checked |
 
 A picture's file is named `companion-` and what it shows: `.tex` for a TikZ drawing,
 or `.jpg` or `.png`. One that came from somewhere else also needs `credit`, `license`
-and `source` (its web page). Wikimedia Commons is a good place to look, but **not
+and `source` (its web page), which are printed under it. Wikimedia Commons is a good place to look, but **not
 everything on Wikipedia is free to use**: check the license on the picture's own page.
 Only public domain, CC0, CC BY and CC BY-SA are accepted.
 

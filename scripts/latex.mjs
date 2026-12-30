@@ -1,5 +1,5 @@
 // Turns plain text into LaTeX, and an activity into the document to print.
-import { BANDS } from './content.mjs';
+import { BANDS, licenseUrl } from './content.mjs';
 
 const SPECIAL = {
 	'\\': '\\textbackslash{}', '{': '\\{', '}': '\\}', $: '\\$', '&': '\\&', '#': '\\#',
@@ -12,7 +12,8 @@ const SPECIAL = {
 	'≈': '\\ensuremath{\\approx}', π: '\\ensuremath{\\pi}', µ: '\\ensuremath{\\mu}',
 	μ: '\\ensuremath{\\mu}', Ω: '\\ensuremath{\\Omega}', '→': '\\ensuremath{\\rightarrow}',
 	'½': '\\ensuremath{\\frac12}', '¼': '\\ensuremath{\\frac14}', '¾': '\\ensuremath{\\frac34}',
-	'¿': '?`', '¡': '!`', '\u00a0': '~'
+	'¿': '?`', '¡': '!`', '\u00a0': '~',
+	ø: '\\o{}', Ø: '\\O{}', ł: '\\l{}', Ł: '\\L{}'
 };
 const ACCENTS = { '\u0301': "'", '\u0300': '`', '\u0302': '^', '\u0308': '"', '\u0303': '~', '\u0327': 'c' };
 
@@ -106,6 +107,14 @@ ${parts.filter(Boolean).join('\n')}
 `;
 }
 
+const link = (url, text) => (url ? `\\href{${url.replace(/[%#&]/g, '\\$&')}}{${escape(text)}}` : escape(text));
+
+/** Who made a picture, where it is from and its license. The links work on a screen; the words also work on paper. */
+function pictureCredit({ credit, license, source }) {
+	const from = new URL(source).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : new URL(source).hostname;
+	return `Picture: ${escape(credit)}, via ${link(source, from)}. ${link(licenseUrl(license), license)}.`;
+}
+
 /** The background reading: one or two pages. The instructor's notes are the ones in activity.yaml. */
 export function companion(a, subjectName) {
 	const c = a.companion;
@@ -116,7 +125,7 @@ export function companion(a, subjectName) {
 		const image = p.file.endsWith('.tex')
 			? `\\input{${p.file}}`
 			: `\\includegraphics[width=\\linewidth,height=2.2in,keepaspectratio]{${p.file}}`;
-		const credit = p.file.endsWith('.tex') ? '' : `\\companioncredit{${escape(p.credit)}. ${escape(p.license)}.}`;
+		const credit = p.file.endsWith('.tex') ? '' : `\\companioncredit{${pictureCredit(p)}}`;
 		return `\\companionpicture{${image}}{${escape(p.caption)}}{${credit}}`;
 	};
 	// The sheet only has room to say that there is preparation. Here it is.
