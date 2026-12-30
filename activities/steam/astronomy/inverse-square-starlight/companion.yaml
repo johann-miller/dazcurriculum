@@ -18,13 +18,14 @@ connections:
   - Mars is about 1.5 times as far from the Sun as Earth is, so sunlight there is less
     than half as strong.
 history:
-  - In 1604 Johannes Kepler argued that light from a point spreads out by an
-    inverse-square law. The missing piece was knowing how bright any star truly is.
-  - 'Henrietta Swan Leavitt supplied it. She worked at Harvard as a "computer", measuring
-    stars on glass photographs. In 1912 she showed that certain pulsing stars, called
-    Cepheids, follow a pattern: the slower the pulse, the brighter the star. Time the
-    pulse, and you know the true brightness, and so the distance. After her death, Edwin
-    Hubble used her law to show that the Andromeda Nebula lies far outside our galaxy.'
+  - The inverse-square law for light is older than the telescope. Johannes Kepler
+    described it in 1604. The missing piece was knowing how bright any star truly is.
+  - 'Henrietta Swan Leavitt supplied it. Her job at Harvard was to be a "computer": a
+    person who measured the brightness of stars on glass photographs. In 1912 she showed
+    that certain pulsing stars, called Cepheids, follow a pattern: the slower the pulse,
+    the brighter the star. Time the pulse, and you know the true brightness, and so the
+    distance. After her death, Edwin Hubble used her law to show that the Andromeda Nebula
+    lies far outside our galaxy.'
 vocabulary:
   - term: Inverse-square law
     meaning: when distance doubles, strength falls to one quarter.

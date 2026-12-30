@@ -25,10 +25,10 @@ history:
   - Ancient Greek thinkers knew that if Earth moved, nearby stars should shift. No one
     could see a shift, and for centuries that was a strong argument that Earth stood
     still. The truth was that stars are far more distant than anyone had imagined.
-  - "In the 1830s three astronomers finally measured it. In 1838 Friedrich Bessel
-    published a distance for the star 61 Cygni: about 10 light-years, close to today's
-    value of 11.4. The Gaia spacecraft, which observed until January 2025, used the same
-    idea to map the distances of more than a billion stars."
+  - In the 1830s three astronomers finally measured it. Friedrich Bessel published first,
+    in 1838. He put the star 61 Cygni about 10 light-years away. Today's value is 11.4, so
+    he was not far off. The Gaia spacecraft, which observed until January 2025, used the
+    same idea to map the distances of more than a billion stars.
 vocabulary:
   - term: Parallax
     meaning: the shift in an object's apparent position when you look from two places.

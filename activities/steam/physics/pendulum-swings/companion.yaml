@@ -19,10 +19,11 @@ connections:
   - Some skyscrapers have a huge hanging weight near the top. It swings against the sway
     of the building in high wind.
 history:
-  - Galileo studied pendulums and saw how steady they were. In 1656 the Dutch scientist
-    Christiaan Huygens used one to control a clock. Before that, good clocks were off by
-    about 15 minutes a day. With a pendulum, the error fell to about 15 seconds a day.
-  - Pendulum clocks remained the most exact in the world until the 1930s.
+  - "Galileo studied pendulums and saw how steady they were. Clocks badly needed something
+    steady: most lost or gained about a quarter of an hour every day. In 1656 Christiaan
+    Huygens, in the Netherlands, let a pendulum set the pace. The error shrank to about 15
+    seconds."
+  - For almost 300 years after that, nothing kept time better.
 vocabulary:
   - term: Pendulum
     meaning: a weight that swings from a fixed point.

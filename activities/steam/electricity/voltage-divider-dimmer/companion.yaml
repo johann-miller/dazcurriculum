@@ -19,11 +19,11 @@ connections:
   - Voltage dividers waste energy as heat, so they are used for signals and not to power
     things.
 history:
-  - Willoughby Smith worked on telegraph cables under the sea. For his tests he needed
-    something with a high resistance, and he chose rods of selenium. The readings kept
-    changing. He could have thrown the rods away. When he investigated, he found that they
-    conducted far better in bright light. He reported it in 1873, and light sensors grew
-    out of that strange result.
+  - Willoughby Smith worked on telegraph cables under the sea. He was looking for a
+    material that current has a hard time passing through, and he tried selenium. The
+    readings kept changing. He could have thrown the rods away. When he investigated, he
+    found that they conducted far better in bright light. He reported it in 1873, and
+    light sensors grew out of that strange result.
 vocabulary:
   - term: Series
     meaning: connected one after the other, so the same current flows through each part.
