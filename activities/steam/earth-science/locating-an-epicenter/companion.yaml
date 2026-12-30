@@ -37,9 +37,11 @@ vocabulary:
     meaning: finding a position from distances to known points.
 pictures:
   - file: companion-circles.tex
+    kind: context
     alt: Three circles around stations A, B and C that cross at one point, marked with a dot.
     caption: Only one point is at the right distance from all three stations.
   - file: companion-lehmann.jpg
+    kind: history
     alt: A photograph of Inge Lehmann.
     caption: Inge Lehmann (1888-1993).
     credit: Even Neuhaus

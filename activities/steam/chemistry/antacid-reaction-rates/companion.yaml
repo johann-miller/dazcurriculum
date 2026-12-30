@@ -37,11 +37,13 @@ vocabulary:
     meaning: how much of a substance is in a given volume.
 pictures:
   - file: companion-energy.tex
+    kind: context
     alt: Two curves of number of particles against energy. The warm curve is lower and wider,
       and more of it lies beyond the line for activation energy.
     caption: The share of particles beyond the activation energy (Ea) is much larger when it
       is warm.
   - file: companion-arrhenius.jpg
+    kind: history
     alt: A photograph of Svante Arrhenius, a man with a mustache.
     caption: Svante Arrhenius (1859-1927).
     credit: Photogravure Meisenbach Riffarth & Co. Leipzig.

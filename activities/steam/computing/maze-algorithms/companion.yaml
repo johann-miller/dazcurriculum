@@ -34,10 +34,12 @@ vocabulary:
     meaning: the outer edge.
 pictures:
   - file: companion-island.tex
+    kind: context
     alt: A maze with a square wall in the middle that is not connected to the outside. A
       dashed path goes around it in a loop.
     caption: If you follow an island, you walk in circles.
   - file: companion-hampton.jpg
+    kind: history
     alt: A path between tall green hedges.
     caption: The hedge maze at Hampton Court Palace.
     credit: Kris Arnold

@@ -36,6 +36,7 @@ vocabulary:
     meaning: the outside layer of something.
 pictures:
   - file: companion-srn1.jpg
+    kind: history
     alt: A black and white photograph of a low, wide craft skimming over the water in a cloud
       of spray.
     caption: The SR.N1, the first practical hovercraft, in about 1963.

@@ -39,10 +39,12 @@ vocabulary:
     meaning: a measure of how spread out energy and matter are.
 pictures:
   - file: companion-levels.tex
+    kind: context
     alt: Two energy diagrams. In the exothermic one the products are lower than the reactants.
       In the endothermic one they are higher.
     caption: "Exothermic: energy goes out to the water. Endothermic: it comes in."
   - file: companion-ice-calorimeter.jpg
+    kind: history
     alt: A drawing of a metal container on tall legs, cut open to show its layers, with its
       parts beside it.
     caption: The ice calorimeter of Lavoisier and Laplace. The amount of ice that melted

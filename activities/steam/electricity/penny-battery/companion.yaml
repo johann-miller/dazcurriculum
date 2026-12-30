@@ -38,9 +38,11 @@ vocabulary:
     meaning: the resistance inside the battery itself.
 pictures:
   - file: companion-series.tex
+    kind: context
     alt: A graph of voltage against number of cells. The points rise along a straight line.
     caption: Each cell adds about 0.8 V. A red LED needs about 1.8 V.
   - file: companion-volta.jpg
+    kind: history
     alt: A portrait of Alessandro Volta in formal dress.
     caption: Alessandro Volta (1745-1827). The volt is named after him.
     credit: Unknown artist, via Wikimedia Commons

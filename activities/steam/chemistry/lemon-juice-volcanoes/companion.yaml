@@ -29,6 +29,7 @@ vocabulary:
     meaning: many tiny bubbles together.
 pictures:
   - file: companion-st-helens.jpg
+    kind: history
     alt: A huge gray cloud of ash rising from a mountain.
     caption: Mount St. Helens erupting on May 18, 1980.
     credit: Austin Post

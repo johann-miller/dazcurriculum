@@ -35,10 +35,12 @@ vocabulary:
     meaning: the push that moves a rocket.
 pictures:
   - file: companion-pressure.tex
+    kind: context
     alt: Two canisters. In the first, dots of gas push on the walls and lid. In the second,
       the canister flies up and the lid and water go down.
     caption: Pressure builds up, and then the lid gives way.
   - file: companion-goddard.jpg
+    kind: history
     alt: A photograph of Robert Goddard, a man with a small mustache.
     caption: Robert H. Goddard (1882-1945).
     credit: NASA

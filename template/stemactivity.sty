@@ -89,16 +89,11 @@
 \newcommand{\answerlines}[1]{\par\foreach \i in {1,...,#1}{\vspace{9pt}\noindent\rule{\linewidth}{0.4pt}\par}\vspace{2pt}}
 
 % ---------- the companion ----------
-% Two columns. The pictures are always at the top of the right one: they are a float,
-% and floats may not go at the top of the left one.
-\newenvironment{companionbody}{\raggedright\small\setlength{\parskip}{4pt}\suppressfloats[t]%
- \clubpenalty=10000 \widowpenalty=10000 }{}
-% The vocabulary starts under the pictures, unless the text before it already reached that column.
-\newcommand{\vocabularycolumn}{\par\if@firstcolumn\newpage\fi}
-\newenvironment{companionpictures}{\begin{figure}[t]}{\end{figure}}
-\renewcommand{\topfraction}{0.95}
-\renewcommand{\textfraction}{0.05}
-\setlength{\textfloatsep}{6pt}
+% Two columns. Each picture is part of the text of its section, not a float.
+% No heading or single line is left alone at the end of a column. A list would undo
+% that for the text after it, and allow a break before its first item: hence the two with @.
+\newenvironment{companionbody}{\raggedright\small\setlength{\parskip}{4pt}%
+ \clubpenalty=10000 \@clubpenalty=10000 \widowpenalty=10000 \@beginparpenalty=10000 }{}
 \newcommand{\companionsection}[1]{\par\vspace{5pt}\noindent{\normalsize\bfseries #1}\par\nopagebreak}
 \newcommand{\companionpicture}[3]{\par\noindent\begin{minipage}{\linewidth}\centering #1\par\vspace{3pt}%
  \raggedright\footnotesize\textit{#2}#3\par\end{minipage}\par\vspace{6pt}}

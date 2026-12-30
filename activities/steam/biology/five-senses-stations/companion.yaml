@@ -28,9 +28,11 @@ vocabulary:
     meaning: letters made of bumps that you can feel.
 pictures:
   - file: companion-senses.tex
+    kind: context
     alt: An eye, ear, hand, nose and tongue, each with an arrow to a brain.
     caption: Your senses send messages to your brain.
   - file: companion-braille.jpg
+    kind: history
     alt: A drawing of Louis Braille.
     caption: Louis Braille.
     credit: Henri Thiriat

@@ -28,9 +28,11 @@ vocabulary:
     meaning: the way things follow each other, like 1, 2, 3.
 pictures:
   - file: companion-pass.tex
+    kind: context
     alt: Four rows of cards. The biggest card moves to the right end, one swap at a time.
     caption: The 4 moves to the end, one swap at a time.
   - file: companion-hollerith.jpg
+    kind: history
     alt: An old photograph of Herman Hollerith, a man with a mustache.
     caption: Herman Hollerith built machines that count and sort.
     credit: Charles Milton Bell

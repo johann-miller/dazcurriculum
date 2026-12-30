@@ -38,10 +38,12 @@ vocabulary:
     meaning: the imaginary line around the middle of Earth.
 pictures:
   - file: companion-seasons.tex
+    kind: context
     alt: The Sun in the middle, with Earth on each side. The axis is tilted the same way both
       times, so the northern half leans toward the Sun in June and away in December.
     caption: The axis points the same way all year. N marks the northern half. (Not to scale.)
   - file: companion-serpent-mound.jpg
+    kind: history
     alt: A long, winding, grass-covered earth mound in the shape of a snake, seen from above.
     caption: Serpent Mound in Adams County, Ohio, seen from the air.
     credit: Timothy A. Price and Nichole I., via Wikimedia Commons

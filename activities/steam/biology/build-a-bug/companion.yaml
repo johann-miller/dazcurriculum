@@ -30,6 +30,7 @@ vocabulary:
     meaning: a young butterfly or moth, before it has wings.
 pictures:
   - file: companion-merian.jpg
+    kind: history
     alt: A painting of a woman with a white collar.
     caption: Maria Sibylla Merian, who painted insects.
     credit: Jacob Marrel

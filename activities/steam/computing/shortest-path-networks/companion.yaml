@@ -37,10 +37,12 @@ vocabulary:
     meaning: a list of exact steps that solves a problem.
 pictures:
   - file: companion-graph.tex
+    kind: context
     alt: "A small network: A to B is 2, A to C is 5, B to C is 1, B to D is 6, C to D is 2.
       The route A, B, C, D is bold."
     caption: The shortest route from A to D is A-B-C-D, with a total of 5.
   - file: companion-dijkstra.jpg
+    kind: history
     alt: A photograph of Edsger Dijkstra, a man with a beard and glasses.
     caption: Edsger W. Dijkstra (1930-2002).
     credit: Hamilton Richards

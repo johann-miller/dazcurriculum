@@ -37,11 +37,13 @@ vocabulary:
     meaning: how far a part may differ from its stated value.
 pictures:
   - file: companion-share.tex
+    kind: context
     alt: Three bars show how 9 volts is shared between R1 and R2. Half and half for equal
       resistors, about a third and two thirds for 2.2 kilohms, and a small and a large
       part for 10 kilohms.
     caption: How 9 V is shared when R1 is 1 kilohm. The dark part is R2.
   - file: companion-smith.jpg
+    kind: history
     alt: A portrait of Willoughby Smith, a man with a beard.
     caption: Willoughby Smith (1828-1891).
     credit: Unknown author

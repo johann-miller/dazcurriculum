@@ -30,11 +30,13 @@ vocabulary:
     meaning: to bounce light back, as a mirror does.
 pictures:
   - file: companion-phases.tex
+    kind: context
     alt: Earth in the middle and the Moon at four places around it. The side of each Moon that
       faces the Sun is bright.
     caption: The side facing the Sun is always the bright side. What we see depends on where
       the Moon is.
   - file: companion-full-moon.jpg
+    kind: context
     alt: The full Moon against a black sky, with light and dark areas.
     caption: A full Moon. The dark patches are flat plains of old lava.
     credit: Achituv

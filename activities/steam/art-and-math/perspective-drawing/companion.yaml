@@ -38,9 +38,11 @@ vocabulary:
     meaning: one number divided by another.
 pictures:
   - file: companion-similar.tex
+    kind: context
     alt: Four posts between two lines that meet at a vanishing point.
     caption: "Similar triangles: the ratio of height to distance is the same for each post."
   - file: companion-brunelleschi.jpg
+    kind: history
     alt: "A detail of an old wall painting: the head of a man with dark hair, seen from the
       side."
     caption: Filippo Brunelleschi (1377-1446), painted by Masaccio.

@@ -38,9 +38,11 @@ vocabulary:
     meaning: the point where the sides of an angle meet.
 pictures:
   - file: companion-envelope.tex
+    kind: context
     alt: Straight lines between two sides of a right angle. Together they outline a curve.
     caption: Twelve straight lines outline a parabola.
   - file: companion-boole.jpg
+    kind: history
     alt: A photograph of Mary Everest Boole.
     caption: Mary Everest Boole (1832-1916).
     credit: Unknown author

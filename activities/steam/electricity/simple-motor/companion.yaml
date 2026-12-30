@@ -38,11 +38,13 @@ vocabulary:
     meaning: a machine that turns motion into electricity.
 pictures:
   - file: companion-torque.tex
+    kind: context
     alt: The coil seen from the end, above a magnet. The force pushes the top wire one way and
       the bottom wire the other way.
     caption: The coil seen from the side. Current flows into the page at the top (x) and out
       at the bottom (dot).
   - file: companion-faraday.jpg
+    kind: history
     alt: A photograph of Michael Faraday, an older man with white hair.
     caption: Michael Faraday (1791-1867).
     credit: Unknown author

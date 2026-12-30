@@ -37,6 +37,7 @@ vocabulary:
     meaning: the process in which living things that fit their surroundings leave more young.
 pictures:
   - file: companion-moth.jpg
+    kind: context
     alt: A white moth with small black spots.
     caption: A peppered moth in its light form.
     credit: Chiswick Chap

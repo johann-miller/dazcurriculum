@@ -38,10 +38,12 @@ vocabulary:
     meaning: in a right triangle, the opposite side divided by the adjacent side.
 pictures:
   - file: companion-forces.tex
+    kind: context
     alt: A block on a slope with arrows for gravity straight down, the normal force out from
       the board, and friction up the slope.
     caption: The three forces just before the block slides.
   - file: companion-coulomb.jpg
+    kind: history
     alt: A portrait of Charles-Augustin de Coulomb in a dark coat with a medal.
     caption: Charles-Augustin de Coulomb (1736-1806), in a portrait from 1894.
     credit: Louis Hierle

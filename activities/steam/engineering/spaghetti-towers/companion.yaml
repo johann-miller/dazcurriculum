@@ -34,10 +34,12 @@ vocabulary:
     meaning: a piece added to stop a frame from leaning.
 pictures:
   - file: companion-buckle.tex
+    kind: context
     alt: A short strand holds up a weight. A long strand under the same weight bows out
       sideways.
     caption: The same weight on a short strand and on a long one.
   - file: companion-kite.jpg
+    kind: history
     alt: A kite made of many small pyramids.
     caption: A tetrahedral kite is a light, stiff frame of triangles.
     credit: G Furtado at English Wikipedia

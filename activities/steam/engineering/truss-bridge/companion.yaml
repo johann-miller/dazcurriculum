@@ -32,10 +32,12 @@ vocabulary:
     meaning: one piece of a structure.
 pictures:
   - file: companion-forces.tex
+    kind: context
     alt: A truss of three triangles. The top bar is thick and labeled squeezed. The bottom
       bars are labeled stretched.
     caption: A truss with a load in the middle.
   - file: companion-whipple.jpg
+    kind: history
     alt: An old portrait of Squire Whipple.
     caption: Squire Whipple (1804-1888).
     credit: Unknown author

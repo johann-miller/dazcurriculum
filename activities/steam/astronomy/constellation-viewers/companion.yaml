@@ -32,6 +32,7 @@ vocabulary:
     meaning: a star that stays above the north all night.
 pictures:
   - file: companion-orion.tex
+    kind: context
     alt: The main stars of Orion. Two stars are his shoulders, three in a row are his belt and
       two are his feet.
     caption: Orion, the hunter. Look for the three stars in a row. They are his belt.

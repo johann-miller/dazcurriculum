@@ -36,10 +36,12 @@ vocabulary:
     meaning: the number of units in a million units.
 pictures:
   - file: companion-chain.tex
+    kind: context
     alt: "A chain of boxes: carbon dioxide, carbonic acid, hydrogen ions, less carbonate for
       shells."
     caption: From the air to a seashell.
   - file: companion-keeling.jpg
+    kind: history
     alt: A photograph of Charles David Keeling, smiling, as a medal is held up beside him.
     caption: Charles David Keeling receives the National Medal of Science.
     credit: National Science Foundation

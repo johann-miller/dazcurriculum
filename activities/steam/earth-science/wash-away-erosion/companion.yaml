@@ -27,6 +27,7 @@ vocabulary:
     meaning: lots of small stones.
 pictures:
   - file: companion-dust.jpg
+    kind: history
     alt: An old photograph of a farmer and two children walking past a small building in a
       storm of dust.
     caption: A farmer and his sons in a dust storm in Oklahoma, in 1936.

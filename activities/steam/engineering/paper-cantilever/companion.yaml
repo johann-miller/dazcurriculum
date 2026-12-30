@@ -36,10 +36,12 @@ vocabulary:
     meaning: sideways bending under compression.
 pictures:
   - file: companion-inside.tex
+    kind: context
     alt: A deep beam fixed at the left. The top is marked tension and the bottom compression.
       The load is at the tip.
     caption: The forces inside a cantilever.
   - file: companion-forth.jpg
+    kind: history
     alt: A long red steel railway bridge with three large diamond-shaped frames.
     caption: The Forth Bridge in Scotland.
     credit: MrMasterKeyboard

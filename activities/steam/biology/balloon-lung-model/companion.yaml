@@ -37,10 +37,12 @@ vocabulary:
     meaning: something simple that shows how a real thing works.
 pictures:
   - file: companion-breath.tex
+    kind: context
     alt: Two chests. In one the diaphragm is down and air goes in. In the other it is up and
       air goes out.
     caption: Breathing in and breathing out.
   - file: companion-iron-lung.jpg
+    kind: history
     alt: A large metal tube, pulled open to show a flat bed inside. One end has a hole for the
       head.
     caption: An iron lung. The patient's head stays outside.

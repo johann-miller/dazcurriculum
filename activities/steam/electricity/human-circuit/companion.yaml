@@ -31,10 +31,12 @@ vocabulary:
     meaning: something that opens and closes a circuit.
 pictures:
   - file: companion-circle.tex
+    kind: context
     alt: Dots for people joined in a ring with the stick at the top. One ring is closed. The
       other has a gap.
     caption: "Closed loop: it lights. A gap: it stops."
   - file: companion-nollet.jpg
+    kind: history
     alt: A painting of a man in a white wig and a dark coat.
     caption: Jean-Antoine Nollet, a teacher who loved electric tricks.
     credit: Maurice Quentin de La Tour

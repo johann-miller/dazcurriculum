@@ -29,10 +29,12 @@ vocabulary:
     meaning: a part of the world where all the clocks show the same time.
 pictures:
   - file: companion-day-night.tex
+    kind: context
     alt: Earth with sunlight coming from the left. The left half is bright and labeled day.
       The right half is dark and labeled night.
     caption: Half of Earth is always in the light. The arrow shows which way Earth turns.
   - file: companion-terminator.jpg
+    kind: context
     alt: Part of Earth seen from space. Clouds are lit on one side, and the other side fades
       to black.
     caption: Earth seen by the Apollo 11 astronauts. You can see the line between day and night.

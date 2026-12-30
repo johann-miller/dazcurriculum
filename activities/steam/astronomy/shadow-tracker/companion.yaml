@@ -28,10 +28,12 @@ vocabulary:
     meaning: where the Sun comes up, and where it goes down.
 pictures:
   - file: companion-shadows.tex
+    kind: context
     alt: Two pictures of a pencil. When the Sun is low, the shadow is long. When the Sun is
       high, the shadow is short.
     caption: A low Sun makes a long shadow. A high Sun makes a short one.
   - file: companion-sundial.jpg
+    kind: history
     alt: A sundial on a building. A metal rod casts a shadow on a dial with hour marks.
     caption: This sundial is on a very old building in England.
     credit: Wilson44691

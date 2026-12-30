@@ -27,10 +27,12 @@ vocabulary:
     meaning: the main body of a ship.
 pictures:
   - file: companion-float.tex
+    kind: context
     alt: A wide foil boat in the water carrying pennies. Arrows show the pennies pushing down
       and the water pushing up.
     caption: The pennies push down. The water pushes up.
   - file: companion-great-britain.jpg
+    kind: history
     alt: A big old ship with a black and white side and tall masts.
     caption: The SS Great Britain. Today it is a museum.
     credit: mattbuck

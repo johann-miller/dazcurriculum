@@ -30,11 +30,13 @@ vocabulary:
     meaning: the hard mouth of a bird.
 pictures:
   - file: companion-balance.tex
+    kind: context
     alt: Two rulers on a point. One has even ends and balances in the middle. The other has a
       penny on one end, and its balance point is closer to the penny.
     caption: A ruler balances in the middle. Add a penny, and the balance point moves toward
       the penny.
   - file: companion-blondin.jpg
+    kind: history
     alt: An old photograph of Charles Blondin.
     caption: Charles Blondin, the tightrope walker.
     credit: Unknown photographer

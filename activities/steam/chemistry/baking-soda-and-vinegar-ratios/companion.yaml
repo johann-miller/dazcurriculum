@@ -36,10 +36,12 @@ vocabulary:
     meaning: working out the amounts in a chemical reaction.
 pictures:
   - file: companion-graph.tex
+    kind: context
     alt: A graph of gas against baking soda. It rises in a straight line and then becomes
       flat.
     caption: The gas stops increasing when the vinegar runs out.
   - file: companion-richter.jpg
+    kind: history
     alt: An old portrait of Jeremias Benjamin Richter.
     caption: Jeremias Benjamin Richter (1762-1807).
     credit: Dr. Manuel at German Wikipedia

@@ -41,9 +41,11 @@ vocabulary:
     meaning: the sinking of one plate under another.
 pictures:
   - file: companion-subduction.tex
+    kind: context
     alt: An ocean plate slides under a continent. Above it, magma rises to a volcano.
     caption: "Subduction: the dense ocean plate sinks, and volcanoes form above it."
   - file: companion-tharp.jpg
+    kind: history
     alt: A photograph of Marie Tharp, who wears glasses and looks down at an instrument in her
       hands.
     caption: Marie Tharp aboard the ship USNS Kane in 1968.

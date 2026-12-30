@@ -26,6 +26,7 @@ vocabulary:
     meaning: a cloud that is on the ground.
 pictures:
   - file: companion-rise.tex
+    kind: context
     alt: Water rises from the warm water at the bottom of a jar and turns into drops near the
       ice at the top.
     caption: Warm at the bottom, cold at the top, and a cloud in between.

@@ -28,10 +28,12 @@ vocabulary:
     meaning: the cold place around the North Pole.
 pictures:
   - file: companion-blubber.tex
+    kind: context
     alt: A hand in water with thick fat around it. Only a small arrow of heat gets out. A bare
       hand has big arrows of heat going out.
     caption: "No fat: lots of heat gets out. With fat: only a little gets out."
   - file: companion-henson.jpg
+    kind: history
     alt: A photograph of Matthew Henson in a thick fur coat and hood.
     caption: Matthew Henson in warm fur clothes.
     credit: Unknown author

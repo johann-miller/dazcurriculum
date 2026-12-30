@@ -31,6 +31,7 @@ vocabulary:
     meaning: someone who designs buildings.
 pictures:
   - file: companion-cathedral.jpg
+    kind: history
     alt: A tall building shaped like a triangle with colored glass at the front.
     caption: The Cardboard Cathedral in Christchurch, New Zealand.
     credit: Tony Hisgett from Birmingham, UK

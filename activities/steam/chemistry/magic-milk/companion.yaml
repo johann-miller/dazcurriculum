@@ -28,10 +28,12 @@ vocabulary:
     meaning: to move around in circles.
 pictures:
   - file: companion-soap.tex
+    kind: context
     alt: A drop of soap in the middle of the milk. Arrows point out from the soap in all
       directions.
     caption: The skin of the milk pulls away from the soap.
   - file: companion-pockels.jpg
+    kind: history
     alt: An old photograph of Agnes Pockels.
     caption: Agnes Pockels (1862-1935).
     credit: Unknown author

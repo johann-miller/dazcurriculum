@@ -30,10 +30,12 @@ vocabulary:
     meaning: small white grains that also help water carry electricity.
 pictures:
   - file: companion-paths.tex
+    kind: context
     alt: Two pictures. When the dough balls are apart, the path goes through the light. When
       they touch, the path goes straight through the dough.
     caption: "Apart: the path goes through the light. Touching: the path skips it."
   - file: companion-leds.jpg
+    kind: context
     alt: Three small lights shining red, green and blue.
     caption: Red, green and blue LEDs.
     credit: PiccoloNamek

@@ -34,10 +34,12 @@ vocabulary:
     meaning: how much something holds back the current.
 pictures:
   - file: companion-water.tex
+    kind: context
     alt: Two diagrams. In series, one path runs through both bulbs. In parallel, the path
       splits in two, with one bulb on each branch.
     caption: Follow the arrows. In series there is one path. In parallel there are two.
   - file: companion-pearl.jpg
+    kind: history
     alt: A drawing of a brick building with tall chimneys and a horse-drawn carriage in front.
     caption: The Pearl Street Station in New York City.
     credit: Earl Morter

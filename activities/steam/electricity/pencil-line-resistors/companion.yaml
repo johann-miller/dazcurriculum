@@ -39,10 +39,12 @@ vocabulary:
     meaning: resistance where two conductors touch.
 pictures:
   - file: companion-bars.tex
+    kind: context
     alt: Two bars of the same length. The wide one has two current arrows and the narrow one
       has one.
     caption: Twice the width, twice the room for current, half the resistance.
   - file: companion-ohm.jpg
+    kind: history
     alt: A portrait of Georg Ohm.
     caption: Georg Simon Ohm (1789-1854).
     credit: Unknown artist

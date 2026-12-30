@@ -28,6 +28,7 @@ vocabulary:
     meaning: a solid shape with triangles that meet at the top.
 pictures:
   - file: companion-biosphere.jpg
+    kind: context
     alt: A giant round building made of many small triangles.
     caption: A big dome made of triangles in Montreal, Canada.
     credit: Eberhard von Nellenburg

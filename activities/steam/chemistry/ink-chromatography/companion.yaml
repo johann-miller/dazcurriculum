@@ -37,10 +37,12 @@ vocabulary:
     meaning: a colored substance that dissolves.
 pictures:
   - file: companion-strip.tex
+    kind: context
     alt: A paper strip with a start line, two spots at different heights and the water line at
       the top.
     caption: Rf = dye distance divided by water distance.
   - file: companion-tsvet.jpg
+    kind: history
     alt: A photograph of Mikhail Tsvet, a man with a beard.
     caption: Mikhail Tsvet (1872-1919).
     credit: Unknown author

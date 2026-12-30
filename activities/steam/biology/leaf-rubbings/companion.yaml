@@ -27,10 +27,12 @@ vocabulary:
     meaning: the gas in the air that we need to breathe.
 pictures:
   - file: companion-kitchen.tex
+    kind: context
     alt: A leaf with arrows. Sunlight and air go in, water comes up the stem, and oxygen goes
       out.
     caption: What goes in and out of a leaf.
   - file: companion-ingenhousz.jpg
+    kind: history
     alt: An old portrait of Jan Ingenhousz.
     caption: Jan Ingenhousz found out that leaves need light.
     credit: Unknnown

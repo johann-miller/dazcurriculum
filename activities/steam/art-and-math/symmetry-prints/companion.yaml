@@ -26,10 +26,12 @@ vocabulary:
     meaning: to bend paper over on itself.
 pictures:
   - file: companion-letters.tex
+    kind: context
     alt: The letter A with a line down the middle, the letter B with a line across, and the
       letter H with both lines.
     caption: A has one line, B has one line, and H has two.
   - file: companion-bentley.jpg
+    kind: history
     alt: An old photograph of Wilson Bentley at work.
     caption: Wilson Bentley took photos of snowflakes.
     credit: Unknown author

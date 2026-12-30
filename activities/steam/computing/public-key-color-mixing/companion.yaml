@@ -39,6 +39,7 @@ vocabulary:
     meaning: turning a message into a form that only the key can open.
 pictures:
   - file: companion-exchange.tex
+    kind: context
     alt: Two columns for the partners with secrets a and b. They send 5 to the a and 5 to the
       b across, and both reach 5 to the ab.
     caption: Only the values on the arrows are public.

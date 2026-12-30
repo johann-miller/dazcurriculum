@@ -35,9 +35,11 @@ vocabulary:
     meaning: to take something out of a mixture.
 pictures:
   - file: companion-helix.tex
+    kind: context
     alt: A twisted ladder with short rungs.
     caption: DNA is shaped like a twisted ladder.
   - file: companion-franklin.jpg
+    kind: history
     alt: A photograph of Rosalind Franklin looking into a microscope.
     caption: Rosalind Franklin (1920-1958).
     credit: MRC Laboratory of Molecular Biology

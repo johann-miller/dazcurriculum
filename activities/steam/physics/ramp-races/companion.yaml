@@ -28,11 +28,13 @@ vocabulary:
     meaning: what makes things move or change.
 pictures:
   - file: companion-speedup.tex
+    kind: context
     alt: A ball rolling down a ramp, shown at four times. The spaces between the balls get
       bigger toward the bottom.
     caption: A rolling ball, shown again and again after equal times. The spaces grow because
       it is speeding up.
   - file: companion-galileo.jpg
+    kind: history
     alt: A painting of Galileo Galilei, an old man with a gray beard.
     caption: Galileo Galilei used ramps too.
     credit: Justus Sustermans

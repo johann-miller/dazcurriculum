@@ -27,6 +27,7 @@ vocabulary:
     meaning: a line that turns back and forth.
 pictures:
   - file: companion-switchback.jpg
+    kind: history
     alt: An old drawing of people riding a small train car on a wavy wooden track.
     caption: The Switchback Railway, one of the first roller coasters in the United States.
     credit: Unknown author

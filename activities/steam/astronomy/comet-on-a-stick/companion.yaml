@@ -39,10 +39,12 @@ vocabulary:
     meaning: a streak of light made by a bit of dust or rock burning up in the air.
 pictures:
   - file: companion-tail.tex
+    kind: context
     alt: A comet at three places on its curved path around the Sun. At each place its tail
       points straight away from the Sun.
     caption: The tail points away from the Sun everywhere on the path.
   - file: companion-hale-bopp.jpg
+    kind: context
     alt: A comet with a wide pale tail and a narrow blue tail, against stars.
     caption: Comet Hale-Bopp in 1997. The narrow blue tail is gas, and the wide pale one is dust.
     credit: E. Kolmhofer and H. Raab, Johannes-Kepler-Observatory, via Wikimedia Commons

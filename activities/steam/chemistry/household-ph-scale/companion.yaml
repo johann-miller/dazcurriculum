@@ -35,10 +35,12 @@ vocabulary:
     meaning: something that changes color with pH.
 pictures:
   - file: companion-scale.tex
+    kind: context
     alt: A pH scale from 0 to 14. Lemon juice is at 2, vinegar at 3, water at 7, baking soda
       at 8 to 9 and bleach at about 12 to 13.
     caption: The pH scale. Never test bleach yourself.
   - file: companion-sorensen.jpg
+    kind: history
     alt: A photograph of S. P. L. Sørensen.
     caption: S. P. L. Sørensen (1868-1939).
     credit: Unknown author

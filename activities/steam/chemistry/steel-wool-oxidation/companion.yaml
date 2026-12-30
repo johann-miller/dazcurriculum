@@ -40,10 +40,12 @@ vocabulary:
     meaning: the slow damage of a metal by its surroundings.
 pictures:
   - file: companion-curves.tex
+    kind: context
     alt: A graph of temperature against time. The line for the vinegar pad rises and levels
       off. The line for the dry pad stays nearly flat.
     caption: What to expect from the two pads.
   - file: companion-lavoisier.jpg
+    kind: history
     alt: Part of a painting of Antoine Lavoisier, who looks up to one side.
     caption: Antoine Lavoisier (1743-1794), painted by Jacques-Louis David.
     credit: Jacques-Louis David

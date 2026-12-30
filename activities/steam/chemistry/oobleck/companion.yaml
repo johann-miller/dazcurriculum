@@ -28,6 +28,7 @@ vocabulary:
     meaning: a very small, hard bit of something.
 pictures:
   - file: companion-grains.tex
+    kind: context
     alt: Two pictures of grains in water. With a slow push, the grains have space between
       them. With a fast push, they are jammed together.
     caption: "Slow push: the grains slide apart. Fast tap: they get stuck."

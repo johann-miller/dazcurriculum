@@ -16,7 +16,9 @@ const OPTIONAL = [
 	'dummy', 'context', 'materials', 'allergens', 'bonus', 'figure', 'results', 'questions', 'notes', 'prepare', 'answers'
 ];
 const COMPANION = ['background', 'connections', 'history', 'vocabulary', 'pictures'];
-const PICTURE = ['file', 'alt', 'caption', 'credit', 'license', 'source'];
+const PICTURE = ['file', 'kind', 'alt', 'caption', 'credit', 'license', 'source'];
+/** Which section a picture belongs to: context is Background, history is History. */
+const KINDS = ['context', 'history'];
 /** Licenses that let anyone publish a picture, if the credit is given. */
 const LICENSE = /^(Public domain|CC0|CC BY(-SA)? [1-4]\.\d( [a-z]{2})?)$/;
 /** The page with a license's terms. Public domain has none. */
@@ -278,6 +280,7 @@ function readCompanion(root, read, dir, errors) {
 	const pictures = entries('pictures', PICTURE);
 	pictures.forEach((p, i) => {
 		const name = `picture ${i + 1}`;
+		if (!KINDS.includes(p.kind)) bad(`${name}: kind must be ${KINDS.join(' or ')}`);
 		text(p.alt, `${name}: alt`);
 		text(p.caption, `${name}: caption`);
 		if (!isText(p.file) || !/^companion-[a-z0-9-]+\.(tex|jpg|png)$/.test(p.file))

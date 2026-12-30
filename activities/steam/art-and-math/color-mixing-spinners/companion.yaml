@@ -29,9 +29,11 @@ vocabulary:
     meaning: to mix so well that you see only one thing.
 pictures:
   - file: companion-wheel.tex
+    kind: context
     alt: "A wheel with six slices: red, orange, yellow, green, blue and purple."
     caption: The six colors, in the same order as a rainbow.
   - file: companion-maxwell.jpg
+    kind: history
     alt: A portrait of James Clerk Maxwell, a man with a big beard.
     caption: James Clerk Maxwell used spinning tops to study color.
     credit: Unknown author

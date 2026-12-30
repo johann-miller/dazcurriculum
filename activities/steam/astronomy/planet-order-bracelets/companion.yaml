@@ -33,6 +33,7 @@ vocabulary:
     meaning: a tool that makes faraway things look bigger and brighter.
 pictures:
   - file: companion-herschel.jpg
+    kind: history
     alt: A painting of William Herschel, a man with white hair and a dark coat.
     caption: William Herschel, who discovered Uranus.
     credit: Lemuel Francis Abbott

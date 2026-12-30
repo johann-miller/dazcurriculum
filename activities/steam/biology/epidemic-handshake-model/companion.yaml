@@ -39,9 +39,11 @@ vocabulary:
     meaning: protection for everyone when enough people are immune.
 pictures:
   - file: companion-tree.tex
+    kind: context
     alt: A branching diagram. One case becomes two, then four, then eight.
     caption: The most cups that can be infected after each round.
   - file: companion-jenner.jpg
+    kind: history
     alt: A painting of Edward Jenner in a dark coat.
     caption: Edward Jenner (1749-1823).
     credit: James Northcote

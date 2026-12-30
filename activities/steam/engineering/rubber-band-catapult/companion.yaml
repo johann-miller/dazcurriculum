@@ -33,6 +33,7 @@ vocabulary:
     meaning: the curved path of a projectile.
 pictures:
   - file: companion-angles.tex
+    kind: context
     alt: "Three curved paths from the same point: 30, 45 and 60 degrees. The 45 degree path
       goes farthest, and the other two land in the same place."
     caption: Paths at the same speed, without air.

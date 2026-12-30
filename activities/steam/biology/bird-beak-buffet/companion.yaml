@@ -27,6 +27,7 @@ vocabulary:
     meaning: a small bird that often eats seeds.
 pictures:
   - file: companion-finches.jpg
+    kind: history
     alt: A drawing of four bird heads. Each has a beak of a different size.
     caption: Four finches from the Galápagos Islands. Look at their beaks!
     credit: John Gould

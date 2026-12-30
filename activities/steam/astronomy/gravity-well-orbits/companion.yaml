@@ -41,6 +41,7 @@ vocabulary:
     meaning: a place where gravity is so strong that not even light can escape.
 pictures:
   - file: companion-einstein.jpg
+    kind: history
     alt: A black and white portrait of Albert Einstein with white hair and a mustache.
     caption: Albert Einstein (1879-1955).
     credit: Oren Jack Turner

@@ -39,10 +39,12 @@ vocabulary:
     meaning: the pull along a stretched string or spring.
 pictures:
   - file: companion-parts.tex
+    kind: context
     alt: A standing wave with two humps between fixed ends. Nodes are at the ends and the
       middle, and one wavelength spans both humps.
     caption: Two humps make one full wavelength.
   - file: companion-slinky.jpg
+    kind: context
     alt: A metal coil spring toy.
     caption: A metal Slinky.
     credit: Roger McLassus

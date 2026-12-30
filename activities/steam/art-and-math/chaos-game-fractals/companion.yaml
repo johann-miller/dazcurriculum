@@ -36,10 +36,12 @@ vocabulary:
     meaning: a number that tells how a shape fills space.
 pictures:
   - file: companion-triangle.tex
+    kind: context
     alt: "A Sierpinski triangle: a triangle divided again and again, with the middle triangle
       removed each time."
     caption: The Sierpinski triangle after four steps.
   - file: companion-mandelbrot.jpg
+    kind: history
     alt: A photograph of Benoit Mandelbrot.
     caption: Benoit Mandelbrot (1924-2010).
     credit: Steve Jurvetson

@@ -27,10 +27,12 @@ vocabulary:
     meaning: to find a mistake and fix it.
 pictures:
   - file: companion-grid.tex
+    kind: context
     alt: A small grid with a path from start to end. The cards forward, forward, turn right,
       forward are listed beside it.
     caption: A small program and the path it makes.
   - file: companion-hopper.jpg
+    kind: history
     alt: A photograph of Grace Hopper in a navy uniform and hat.
     caption: Grace Hopper worked with some of the first computers.
     credit: James S. Davis

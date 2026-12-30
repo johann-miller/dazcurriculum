@@ -37,10 +37,12 @@ vocabulary:
     meaning: the spreading cloud of pollution in groundwater.
 pictures:
   - file: companion-cone.tex
+    kind: context
     alt: A cross section with a well. The water table dips down around the well, and pollution
       at the surface moves toward it.
     caption: Pumping pulls down the water table and draws pollution to the well.
   - file: companion-snow.jpg
+    kind: history
     alt: A photograph of John Snow.
     caption: John Snow (1813-1858).
     credit: Unknown author

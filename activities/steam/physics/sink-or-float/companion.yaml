@@ -30,10 +30,12 @@ vocabulary:
     meaning: empty on the inside.
 pictures:
   - file: companion-boat.tex
+    kind: context
     alt: A clay ball at the bottom of the water, and the same clay shaped like a bowl floating
       at the top.
     caption: The same clay, two shapes. The boat pushes more water out of the way.
   - file: companion-archimedes.jpg
+    kind: history
     alt: A painting of an old man thinking at a table with papers, a globe and tools.
     caption: Archimedes, painted in 1620. No one knows what he really looked like.
     credit: Domenico Fetti

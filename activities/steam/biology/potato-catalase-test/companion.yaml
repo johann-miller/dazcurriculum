@@ -38,10 +38,12 @@ vocabulary:
     meaning: the condition at which something works best.
 pictures:
   - file: companion-temperature.tex
+    kind: context
     alt: A graph of enzyme activity against temperature. It rises slowly to a peak near body
       temperature and then falls steeply.
     caption: Enzymes speed up as it gets warmer, until they lose their shape.
   - file: companion-buchner.jpg
+    kind: history
     alt: A photograph of Eduard Buchner, a man with a mustache.
     caption: Eduard Buchner (1860-1917), in 1907.
     credit: Unknown author

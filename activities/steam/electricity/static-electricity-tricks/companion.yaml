@@ -29,10 +29,12 @@ vocabulary:
     meaning: to push away.
 pictures:
   - file: companion-charges.tex
+    kind: context
     alt: Two balloons with minus signs push apart. A balloon with minus signs and a cloth with
       plus signs pull together.
     caption: "Same charge: they push apart. Different charge: they pull together."
   - file: companion-thales.jpg
+    kind: history
     alt: A stone head of a man with a beard.
     caption: An old stone head that is said to show Thales.
     credit: Sailko

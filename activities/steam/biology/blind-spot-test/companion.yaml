@@ -32,11 +32,13 @@ vocabulary:
     meaning: something that looks different from what it really is.
 pictures:
   - file: companion-eye.tex
+    kind: context
     alt: An eye from above. Light from the X lands at the center of the retina, and light from
       the dot lands where the optic nerve leaves.
     caption: The right eye, seen from above. Light from the dot lands where the nerve leaves
       the eye.
   - file: companion-mariotte.jpg
+    kind: history
     alt: An old portrait of Edme Mariotte.
     caption: Edme Mariotte, who found the blind spot.
     credit: Unknown author

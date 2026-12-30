@@ -34,6 +34,7 @@ vocabulary:
     meaning: energy that moves from warmer things to colder ones.
 pictures:
   - file: companion-heat.tex
+    kind: context
     alt: A small bag of cream inside a large bag of salty ice. Arrows show heat moving from
       the cream to the ice.
     caption: Heat moves out of the cream and melts the ice.

@@ -26,6 +26,7 @@ vocabulary:
     meaning: to push something out of its shape.
 pictures:
   - file: companion-catapult.jpg
+    kind: history
     alt: A drawing of a wooden machine with a long throwing arm.
     caption: A drawing of a big old catapult.
     credit: Rpanjwani3

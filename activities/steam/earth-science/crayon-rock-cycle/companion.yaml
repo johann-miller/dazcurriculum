@@ -38,10 +38,12 @@ vocabulary:
     meaning: the wearing away and carrying off of rock and soil.
 pictures:
   - file: companion-cycle.tex
+    kind: context
     alt: "Three boxes in a triangle: sedimentary, metamorphic and igneous, with arrows labeled
       heat and pressure, melting, and wearing down."
     caption: Any rock can turn into another kind.
   - file: companion-hutton.jpg
+    kind: history
     alt: A painting of James Hutton sitting beside a table with stones and papers.
     caption: James Hutton (1726-1797).
     credit: Henry Raeburn

@@ -44,11 +44,13 @@ vocabulary:
     meaning: the points of an orbit nearest to the Sun and farthest from it.
 pictures:
   - file: companion-orbit.tex
+    kind: context
     alt: An ellipse with the Sun at one focus, an empty second focus, and a planet close to
       the Sun at one end and far from it at the other.
     caption: An orbit with e = 0.6, like your most stretched drawing. Real planet orbits are
       much rounder.
   - file: companion-portrait.jpg
+    kind: history
     alt: A painting of Johannes Kepler, a man with a dark beard and a wide white ruffled
       collar.
     caption: Johannes Kepler (1571-1630). This picture was painted in 1910, long after he died.

@@ -35,10 +35,12 @@ vocabulary:
     meaning: the difference from the true value, as a percentage of the true value.
 pictures:
   - file: companion-parabola.tex
+    kind: context
     alt: Two marbles shown at equal times. One drops straight down. The other moves sideways
       and curves, but both are at the same height each time.
     caption: Equal times. The dropped marble and the launched one are always at the same height.
   - file: companion-bounce.jpg
+    kind: context
     alt: Many images of one ball in a single photograph. Together they show a series of
       arches.
     caption: One bouncing ball, photographed 25 times per second. Each arch is a parabola.

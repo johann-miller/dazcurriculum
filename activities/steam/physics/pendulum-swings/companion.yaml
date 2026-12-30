@@ -37,10 +37,12 @@ vocabulary:
     meaning: the pull between masses, such as Earth's pull on the washer.
 pictures:
   - file: companion-lengths.tex
+    kind: context
     alt: Two pendulums side by side. One is 15 cm long and takes 0.8 seconds. The other is 60
       cm long and takes 1.6 seconds.
     caption: Four times the length, twice the time.
   - file: companion-huygens.jpg
+    kind: history
     alt: A painting of Christiaan Huygens, a man with long curly hair and a lace collar.
     caption: Christiaan Huygens (1629-1695), painted in 1671.
     credit: Caspar Netscher

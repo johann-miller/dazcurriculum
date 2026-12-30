@@ -36,6 +36,7 @@ vocabulary:
     meaning: how much matter something has. More mass means more inertia.
 pictures:
   - file: companion-newton.jpg
+    kind: history
     alt: A painting of Isaac Newton, a man with long gray hair.
     caption: Isaac Newton in 1689, two years after he published his laws of motion.
     credit: Godfrey Kneller

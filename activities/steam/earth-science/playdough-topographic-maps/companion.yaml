@@ -36,10 +36,12 @@ vocabulary:
     meaning: a map that shows the shape of the land.
 pictures:
   - file: companion-profile.tex
+    kind: context
     alt: A hill seen from the side with level lines, and the contour map below. The lines are
       close together on the steep left side.
     caption: The same hill from the side and from above.
   - file: companion-schiehallion.jpg
+    kind: history
     alt: A mountain with an even, pointed shape behind trees and a green field.
     caption: Schiehallion, a mountain in Scotland.
     credit: Andrew2606 at English Wikipedia

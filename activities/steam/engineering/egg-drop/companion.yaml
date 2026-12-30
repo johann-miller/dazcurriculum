@@ -36,10 +36,12 @@ vocabulary:
     meaning: a part designed to crush in a crash.
 pictures:
   - file: companion-impact.tex
+    kind: context
     alt: A graph of force against time. A tall narrow peak is labeled hard floor and a low
       wide hump is labeled cushion.
     caption: The same fall, two landings. The cushion spreads out the force.
   - file: companion-pathfinder.jpg
+    kind: history
     alt: Workers in white suits around a spacecraft in a clean room.
     caption: Workers prepare the Mars Pathfinder lander.
     credit: NASA

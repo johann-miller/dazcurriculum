@@ -39,10 +39,12 @@ vocabulary:
     meaning: an atom or group of atoms with a charge.
 pictures:
   - file: companion-cell.tex
+    kind: context
     alt: A piece of lemon with a zinc nail and a copper strip in it. Electrons move through
       the wire from the nail to the copper.
     caption: Electrons go through the wire from zinc to copper. Ions move through the juice.
   - file: companion-galvani.jpg
+    kind: history
     alt: A painting of Luigi Galvani, a man with gray hair.
     caption: Luigi Galvani (1737-1798), whose frogs led to the battery.
     credit: Unidentified painter

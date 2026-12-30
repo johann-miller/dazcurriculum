@@ -36,6 +36,7 @@ vocabulary:
     meaning: a state in which a reaction and its reverse run at the same rate.
 pictures:
   - file: companion-curve.tex
+    kind: context
     alt: A graph of pH against drops of vinegar. Water drops steeply at once and levels off
       near 3. The buffer falls only slightly.
     caption: What to expect from your graph.

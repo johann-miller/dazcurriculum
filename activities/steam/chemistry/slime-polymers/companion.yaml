@@ -36,10 +36,12 @@ vocabulary:
     meaning: thick and slow to flow.
 pictures:
   - file: companion-links.tex
+    kind: context
     alt: Three wavy chains with no links on the left, and the same chains joined by short bars
       on the right.
     caption: Long chains, before and after they are linked.
   - file: companion-staudinger.jpg
+    kind: history
     alt: A photograph of Hermann Staudinger.
     caption: Hermann Staudinger (1881-1965).
     credit: Nobel Foundation

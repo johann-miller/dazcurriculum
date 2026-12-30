@@ -28,9 +28,11 @@ vocabulary:
     meaning: to put things into groups.
 pictures:
   - file: companion-hardness.tex
+    kind: context
     alt: A line from soft to hard with fingernail, penny, nail and diamond.
     caption: From soft to hard.
   - file: companion-mohs.jpg
+    kind: context
     alt: An open wooden box with ten small stones in two rows.
     caption: Ten minerals, from the softest to the hardest.
     credit: Hannes Grobe

@@ -37,9 +37,11 @@ vocabulary:
     meaning: breaking before it bends.
 pictures:
   - file: companion-damper.tex
+    kind: context
     alt: A tower leaning to the right. A heavy ball hanging near the top swings to the left.
     caption: A hanging weight swings against the sway and calms the tower.
   - file: companion-san-francisco.jpg
+    kind: history
     alt: An old photograph of a city in ruins, with a few tall buildings still standing.
     caption: San Francisco after the earthquake and fires of 1906.
     credit: Chadwick, H. D

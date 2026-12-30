@@ -28,10 +28,12 @@ vocabulary:
     meaning: a long, wide stream of water.
 pictures:
   - file: companion-shed.tex
+    kind: context
     alt: A hill with rain on top. Arrows show water running down one side to a lake and down
       the other side to a river.
     caption: Rain runs down both sides of a hill.
   - file: companion-cuyahoga.jpg
+    kind: history
     alt: A river bending through a city with bridges and tall buildings.
     caption: The Cuyahoga River in Cleveland, Ohio.
     credit: Tim Evanson

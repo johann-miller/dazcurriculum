@@ -26,6 +26,7 @@ vocabulary:
     meaning: a giant storm with very strong wind.
 pictures:
   - file: companion-beaufort.jpg
+    kind: context
     alt: Huge white waves crash over the front of a ship.
     caption: "The strongest wind on the Beaufort scale: a hurricane at sea."
     credit: NOAA

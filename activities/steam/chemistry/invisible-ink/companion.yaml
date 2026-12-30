@@ -26,9 +26,11 @@ vocabulary:
     meaning: a smooth, slippery material that keeps water out.
 pictures:
   - file: companion-wax.tex
+    kind: context
     alt: Paint on paper. The paint soaks in, except where there is wax.
     caption: The paint soaks into the paper, but not where there is wax.
   - file: companion-tallmadge.jpg
+    kind: history
     alt: A painting of a man in a chair with a young boy beside him.
     caption: Benjamin Tallmadge ran a spy ring for George Washington.
     credit: Ralph Earl

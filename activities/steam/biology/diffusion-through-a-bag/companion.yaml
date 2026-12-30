@@ -40,10 +40,12 @@ vocabulary:
     meaning: separating molecules by size with a membrane.
 pictures:
   - file: companion-membrane.tex
+    kind: context
     alt: A bag with large coils inside. Small dots outside cross the wall, but the coils stay
       in.
     caption: Small iodine molecules cross the plastic. Large starch molecules cannot.
   - file: companion-graham.jpg
+    kind: history
     alt: A photograph of Thomas Graham.
     caption: Thomas Graham (1805-1869).
     credit: Unknown author

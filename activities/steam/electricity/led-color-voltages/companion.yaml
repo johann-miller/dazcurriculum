@@ -37,10 +37,12 @@ vocabulary:
     meaning: a material that conducts better than an insulator but not as well as a metal.
 pictures:
   - file: companion-gap.tex
+    kind: context
     alt: Two energy diagrams. An electron falls across a small gap and gives red light. An
       electron falls across a large gap and gives blue light.
     caption: A bigger energy gap makes photons with more energy.
   - file: companion-nakamura.jpg
+    kind: history
     alt: A photograph of Shuji Nakamura.
     caption: Shuji Nakamura, one of three winners of the 2014 Nobel Prize in Physics.
     credit: MEXT (Japan), via Wikimedia Commons

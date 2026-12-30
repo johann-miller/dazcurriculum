@@ -37,5 +37,6 @@ vocabulary:
     meaning: living things made of a single cell. Some cause disease.
 pictures:
   - file: companion-layers.tex
+    kind: context
     alt: "Layers in a filter from top to bottom: gravel, sand, charcoal and cotton."
     caption: Coarse layers on top, fine layers below.

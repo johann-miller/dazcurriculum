@@ -27,10 +27,12 @@ vocabulary:
     meaning: how much space a flat shape covers.
 pictures:
   - file: companion-two.tex
+    kind: context
     alt: Two small triangles put together in three ways to make a square, a bigger triangle
       and a parallelogram.
     caption: Two small triangles can make three shapes.
   - file: companion-tangram.jpg
+    kind: context
     alt: A set of seven tangram pieces.
     caption: A tangram set.
     credit: Nevit Dilmen

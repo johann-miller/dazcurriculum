@@ -40,6 +40,7 @@ vocabulary:
     meaning: a one-sided set of examples that leads to unfair results.
 pictures:
   - file: companion-neuron.tex
+    kind: context
     alt: Three inputs with weights go into a circle that adds them up and compares the total
       with 3.
     caption: The trained neuron. The answer is "car" if the total is above 3.

@@ -33,10 +33,12 @@ vocabulary:
     meaning: the space around a magnet where it can pull.
 pictures:
   - file: companion-domains.tex
+    kind: context
     alt: Two nails with small arrows inside. When the current is off, the arrows point in
       random directions. When it is on, they all point the same way.
     caption: The tiny magnetic regions in the iron, with the current off and on.
   - file: companion-henry.jpg
+    kind: history
     alt: An old photograph of Joseph Henry, an older man in a dark suit.
     caption: Joseph Henry (1797-1878), who made electromagnets much stronger.
     credit: Mathew Brady or Levin Handy

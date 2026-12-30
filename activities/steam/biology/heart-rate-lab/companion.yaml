@@ -38,10 +38,12 @@ vocabulary:
     meaning: the return to the resting state.
 pictures:
   - file: companion-loop.tex
+    kind: context
     alt: A figure eight. Blood goes from the right side of the heart to the lungs, back to the
       left side, out to the body and back.
     caption: Blood travels in two loops, one through the lungs and one through the body.
   - file: companion-laennec.jpg
+    kind: history
     alt: A portrait of René Laennec.
     caption: René Laennec (1781-1826), who invented the stethoscope.
     credit: Unknown author

@@ -38,10 +38,12 @@ vocabulary:
     meaning: speed in a certain direction.
 pictures:
   - file: companion-compare.tex
+    kind: context
     alt: A table of bars. One marble at full speed has momentum 1 and energy 1. Two marbles at
       half speed have momentum 1 but energy one half.
     caption: Both choices conserve momentum. Only the first conserves energy.
   - file: companion-chatelet.jpg
+    kind: history
     alt: A painting of Émilie du Châtelet at a desk with a book and a compass.
     caption: A portrait believed to show Émilie du Châtelet (1706-1749).
     credit: Maurice Quentin de La Tour, via Wikimedia Commons

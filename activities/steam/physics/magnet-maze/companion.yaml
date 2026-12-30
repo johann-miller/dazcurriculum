@@ -28,10 +28,12 @@ vocabulary:
     meaning: a tool with a needle that points north.
 pictures:
   - file: companion-field.tex
+    kind: context
     alt: A bar magnet with curved lines going from one end to the other.
     caption: We cannot see a magnetic field, but we can draw it with lines. The pull is
       strongest near the ends.
   - file: companion-gilbert.jpg
+    kind: history
     alt: An old picture of William Gilbert in a tall hat and a wide ruffled collar.
     caption: William Gilbert, a doctor who studied magnets.
     credit: Unknown artist

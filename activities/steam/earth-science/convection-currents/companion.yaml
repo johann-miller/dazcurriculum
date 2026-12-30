@@ -37,10 +37,12 @@ vocabulary:
     meaning: the thick layer of hot rock under Earth's crust.
 pictures:
   - file: companion-loops.tex
+    kind: context
     alt: A container with a hot spot under the middle. Arrows show water rising in the middle,
       moving out along the top, sinking at the sides and returning along the bottom.
     caption: The two loops in the container.
   - file: companion-holmes.jpg
+    kind: history
     alt: An old photograph of Arthur Holmes as a young man.
     caption: Arthur Holmes in 1912.
     credit: Unknown author

@@ -37,9 +37,11 @@ vocabulary:
     meaning: the shift in an object's apparent position when you look from a different place.
 pictures:
   - file: companion-drops.tex
+    kind: context
     alt: A falling ball at equal times beside a scale. It is at 0, 5, 20, 44, 78 and 123 cm.
     caption: A falling ball every 0.1 s. The gaps keep growing.
   - file: companion-scott.jpg
+    kind: history
     alt: A blurry television image of an astronaut on the Moon with a hammer and a feather
       falling beside him.
     caption: David Scott drops a hammer and a feather on the Moon, August 2, 1971.

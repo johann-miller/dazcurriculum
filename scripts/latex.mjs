@@ -128,6 +128,11 @@ export function companion(a, subjectName) {
 		const credit = p.file.endsWith('.tex') ? '' : `\\companioncredit{${pictureCredit(p)}}`;
 		return `\\companionpicture{${image}}{${escape(p.caption)}}{${credit}}`;
 	};
+	/** A section's paragraphs, with its pictures after the first one. */
+	const illustrated = (list, kind) =>
+		[paragraphs(list.slice(0, 1)), ...c.pictures.filter((p) => p.kind === kind).map(picture), paragraphs(list.slice(1))]
+			.filter(Boolean)
+			.join('\n');
 	// The sheet only has room to say that there is preparation. Here it is.
 	const notes = [a.prepare && `\\textbf{Advance preparation:} ${escape(a.prepare)}`, a.notes && escape(a.notes)]
 		.filter(Boolean)
@@ -139,11 +144,9 @@ export function companion(a, subjectName) {
 ${environment(
 	'companionbody',
 	[
-		environment('companionpictures', c.pictures.map(picture).join('\n')),
-		section('Background', paragraphs(c.background)),
+		section('Background', illustrated(c.background, 'context')),
 		section('In real life', environment('companionlist', items(c.connections.map(escape)))),
-		section('History', paragraphs(c.history)),
-		'\\vocabularycolumn',
+		section('History', illustrated(c.history, 'history')),
 		section(
 			'Vocabulary',
 			environment('vocabulary', c.vocabulary.map((v) => `\\item[${escape(v.term)}] ${escape(v.meaning)}`).join('\n'))

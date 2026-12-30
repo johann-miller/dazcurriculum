@@ -37,10 +37,12 @@ vocabulary:
     meaning: something that takes your attention away.
 pictures:
   - file: companion-path.tex
+    kind: context
     alt: "A chain of five boxes joined by arrows: eye, brain sees, brain decides, spinal cord,
       hand."
     caption: The path of the signal. Most of the time is spent in the brain.
   - file: companion-helmholtz.jpg
+    kind: history
     alt: A portrait of Hermann von Helmholtz.
     caption: Hermann von Helmholtz (1821-1894).
     credit: Unknown author

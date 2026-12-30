@@ -30,10 +30,12 @@ vocabulary:
     meaning: a path that skips the bulb. It can get hot.
 pictures:
   - file: companion-loop.tex
+    kind: context
     alt: A battery standing up with a bulb on top. A wire goes from the bottom of the battery
       to the side of the bulb. Arrows show the loop.
     caption: One way that works. Follow the arrows around the loop.
   - file: companion-latimer.jpg
+    kind: history
     alt: An old photograph of Lewis Latimer, a man with glasses.
     caption: Lewis Latimer (1848-1928) made better light bulbs.
     credit: Unknown author

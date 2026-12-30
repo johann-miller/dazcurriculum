@@ -35,10 +35,12 @@ vocabulary:
     meaning: what you expect to happen, before you test it.
 pictures:
   - file: companion-density.tex
+    kind: context
     alt: A scale of density. Ice is 0.92, water 1.00, sea water about 1.03, dish soap about
       1.05 and corn syrup about 1.4.
     caption: Typical densities, in grams per cubic centimeter. Brands of soap and syrup vary.
   - file: companion-plimsoll.jpg
+    kind: history
     alt: A white circle with a line through it, the letters L and R, and the letters F W
       painted on the side of a ship.
     caption: A load line on the ship Cutty Sark. FW stands for fresh water, where a ship sits

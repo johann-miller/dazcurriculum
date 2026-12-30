@@ -43,11 +43,13 @@ vocabulary:
     meaning: the hot, dense beginning of the universe as we know it.
 pictures:
   - file: companion-hubble.tex
+    kind: context
     alt: A graph of speed against distance. The points lie near a straight line that starts at
       zero.
     caption: "Hubble's law: twice the distance, twice the speed. Your graph should have the
       same shape."
   - file: companion-lemaitre.jpg
+    kind: history
     alt: A black and white photograph of Georges Lemaître in a priest's collar and round
       glasses.
     caption: Georges Lemaître (1894-1966) in about 1930.

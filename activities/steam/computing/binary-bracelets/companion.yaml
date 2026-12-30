@@ -27,10 +27,12 @@ vocabulary:
     meaning: something with an order that you can see.
 pictures:
   - file: companion-places.tex
+    kind: context
     alt: Five beads with the numbers 16, 8, 4, 2 and 1 above them. The beads under 8, 2 and 1
       are black.
     caption: "The letter K is number 11: 8 and 2 and 1."
   - file: companion-leibniz.jpg
+    kind: history
     alt: A painting of a man with a long, dark, curly wig.
     caption: Gottfried Wilhelm Leibniz loved numbers.
     credit: Christoph Bernhard Francke

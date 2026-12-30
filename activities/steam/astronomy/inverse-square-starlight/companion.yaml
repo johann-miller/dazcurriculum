@@ -39,10 +39,12 @@ vocabulary:
     meaning: an object whose true brightness is known, used to measure distance.
 pictures:
   - file: companion-spread.tex
+    kind: context
     alt: Light from a point passes through one square at distance 1, four squares at distance
       2 and nine squares at distance 3.
     caption: The same light covers 1, 4 and then 9 squares.
   - file: companion-leavitt.jpg
+    kind: history
     alt: An old photograph of Henrietta Swan Leavitt with her hair up and a high collar.
     caption: Henrietta Swan Leavitt (1868-1921), in about 1898.
     credit: Unknown photographer, via Wikimedia Commons

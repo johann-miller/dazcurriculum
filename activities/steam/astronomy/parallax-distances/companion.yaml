@@ -42,10 +42,12 @@ vocabulary:
     meaning: finding a distance or position from angles in a triangle.
 pictures:
   - file: companion-parallax.tex
+    kind: context
     alt: Earth at two places in its orbit, six months apart. Lines from each to a nearby star
       reach different places among the distant stars.
     caption: Seen six months apart, a nearby star shifts against the distant ones. (Not to scale.)
   - file: companion-bessel.jpg
+    kind: history
     alt: A painted portrait of Friedrich Bessel in a dark coat with a medal.
     caption: Friedrich Bessel, painted in 1839, the year after he published his star distance.
     credit: Christian Albrecht Jensen

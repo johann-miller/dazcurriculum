@@ -36,10 +36,12 @@ vocabulary:
     meaning: resistance to bending or stretching.
 pictures:
   - file: companion-parts.tex
+    kind: context
     alt: One tower with cables to the deck on one side and a back cable to an anchor on the
       other.
     caption: The forces on one tower. The back cable balances the pull of the deck cables.
   - file: companion-changtai.jpg
+    kind: context
     alt: A bridge with very tall towers and many straight cables fanning out to the deck.
     caption: The Changtai Yangtze River Bridge in China.
     credit: Glabb

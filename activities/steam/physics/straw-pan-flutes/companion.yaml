@@ -30,9 +30,11 @@ vocabulary:
     meaning: something you use to make music.
 pictures:
   - file: companion-straws.tex
+    kind: context
     alt: Three straws, long, medium and short, labeled low, middle and high.
     caption: Long straws make low sounds. Short straws make high sounds.
   - file: companion-old-flute.jpg
+    kind: history
     alt: A copy of a bone flute with finger holes.
     caption: A copy of an Ice Age flute that was found in a cave in Germany.
     credit: José-Manuel Benito

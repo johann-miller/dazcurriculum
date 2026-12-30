@@ -28,9 +28,11 @@ vocabulary:
     meaning: how tall something is.
 pictures:
   - file: companion-shapes.tex
+    kind: context
     alt: A square that has leaned over, and a triangle that has not changed.
     caption: Push on a square, and it leans. Push on a triangle, and it keeps its shape.
   - file: companion-eiffel.jpg
+    kind: history
     alt: The Eiffel Tower, wide at the bottom and thin at the top.
     caption: The Eiffel Tower. How many triangles can you find?
     credit: Benh LIEU SONG

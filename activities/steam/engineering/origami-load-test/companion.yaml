@@ -35,9 +35,11 @@ vocabulary:
     meaning: the point where a structure can no longer do its job.
 pictures:
   - file: companion-sections.tex
+    kind: context
     alt: "Four outlines seen from above: circle, triangle, square and zigzag."
     caption: The four columns seen from above. Each uses the same length of paper.
   - file: companion-corrugated.jpg
+    kind: context
     alt: The edge of corrugated cardboard, showing a wavy layer between flat sheets.
     caption: "Corrugated cardboard: flat sheets held apart by a wavy one."
     credit: Richard Wheeler (Zephyris)

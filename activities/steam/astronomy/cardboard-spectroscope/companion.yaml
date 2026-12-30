@@ -43,10 +43,12 @@ vocabulary:
     meaning: a dark line where a gas has removed one color.
 pictures:
   - file: companion-spectra.tex
+    kind: context
     alt: Three strips. The first is evenly shaded, the second is dark with a few bright lines,
       and the third is bright with dark lines in the same places.
     caption: The same element makes bright lines when it glows and dark lines when it absorbs.
   - file: companion-payne.jpg
+    kind: history
     alt: A black and white photograph of Cecilia Payne-Gaposchkin.
     caption: Cecilia Payne-Gaposchkin (1900-1979).
     credit: Smithsonian Institution/Science Service, restored by Adam Cuerden, via Wikimedia

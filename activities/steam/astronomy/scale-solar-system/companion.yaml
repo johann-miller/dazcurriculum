@@ -34,10 +34,12 @@ vocabulary:
     meaning: a round object that orbits the Sun but shares its path with others, such as Pluto.
 pictures:
   - file: companion-scale.tex
+    kind: context
     alt: A line from the Sun to Pluto. Jupiter, Saturn, Uranus, Neptune and Pluto are spread
       out, and Mercury to Mars are crowded at the left end.
     caption: True distances from the Sun, in AU. The four inner planets all fit in the small box.
   - file: companion-pluto.jpg
+    kind: history
     alt: Pluto against black space, with a large pale heart-shaped plain.
     caption: Pluto, photographed by New Horizons in 2015.
     credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research

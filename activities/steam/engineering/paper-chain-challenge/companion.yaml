@@ -27,9 +27,11 @@ vocabulary:
     meaning: people who work together.
 pictures:
   - file: companion-strips.tex
+    kind: context
     alt: One sheet of paper cut into 4 wide strips, and one cut into 12 thin strips.
     caption: "The same paper: 4 wide strips or 12 thin ones."
   - file: companion-assembly.jpg
+    kind: history
     alt: A large airplane being built in a big hall.
     caption: Workers building an airplane. Each team has its own job.
     credit: DearEdward from New York, NY, USA

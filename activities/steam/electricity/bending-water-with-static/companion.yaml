@@ -30,9 +30,11 @@ vocabulary:
     meaning: water that flows in a line.
 pictures:
   - file: companion-bend.tex
+    kind: context
     alt: A stream of water falls from a cup and bends toward a comb with minus signs.
     caption: The charged comb pulls the water toward it.
   - file: companion-franklin.jpg
+    kind: history
     alt: A painting of Benjamin Franklin, a man with long gray hair and a gray coat.
     caption: Benjamin Franklin studied electricity and lightning.
     credit: Joseph-Siffred Duplessis

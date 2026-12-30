@@ -34,10 +34,12 @@ vocabulary:
     meaning: a corner point.
 pictures:
   - file: companion-corners.tex
+    kind: context
     alt: "Around a point: six triangles, four squares and three hexagons fit. Three pentagons
       leave a gap."
     caption: Three regular pentagons leave a gap of 36 degrees.
   - file: companion-tiles.jpg
+    kind: context
     alt: A wall covered with small colored tiles in a star pattern.
     caption: Ceramic tiles in Marrakech, Morocco.
     credit: Ian Alexander

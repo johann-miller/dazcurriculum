@@ -35,11 +35,13 @@ vocabulary:
     meaning: the darkest part of a shadow.
 pictures:
   - file: companion-tilt.tex
+    kind: context
     alt: The Sun, Earth and the Moon's tilted path. The new Moon is above the line from the
       Sun to Earth, so its shadow misses.
     caption: Seen from the side. In most months the new Moon passes above or below the line,
       and its shadow misses Earth. (Not to scale.)
   - file: companion-eclipse.jpg
+    kind: context
     alt: The black disk of the Moon covers the Sun, with a white glow around it.
     caption: The total solar eclipse of April 8, 2024. The glow is the corona, the Sun's outer
       atmosphere.

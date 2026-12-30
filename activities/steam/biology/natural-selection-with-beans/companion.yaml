@@ -41,9 +41,11 @@ vocabulary:
     meaning: a trait that helps a living thing survive in its environment.
 pictures:
   - file: companion-graph.tex
+    kind: context
     alt: A graph of three lines over generations. One rises and two fall.
     caption: A typical result. The matching color takes over.
   - file: companion-wallace.jpg
+    kind: history
     alt: A photograph of Alfred Russel Wallace, an old man with a white beard and glasses.
     caption: Alfred Russel Wallace (1823-1913), in about 1895.
     credit: London Stereoscopic and Photographic Company

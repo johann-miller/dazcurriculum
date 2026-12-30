@@ -38,6 +38,7 @@ vocabulary:
     meaning: the smallest average number of bits per symbol that is possible.
 pictures:
   - file: companion-tree.tex
+    kind: context
     alt: A Huffman tree. A is on the first branch, N on the second, B on the third, and D and
       space at the bottom.
     caption: One possible tree. Each left branch is 0 and each right branch is 1.

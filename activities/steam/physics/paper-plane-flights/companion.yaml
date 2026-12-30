@@ -31,10 +31,12 @@ vocabulary:
     meaning: to try something and see what happens.
 pictures:
   - file: companion-forces.tex
+    kind: context
     alt: "A paper plane from the side with four arrows: lift up, gravity down, push forward
       and drag back."
     caption: Four things act on your plane. Drag is the air slowing it down.
   - file: companion-first-flight.jpg
+    kind: history
     alt: A black and white photograph of an early airplane just above the sand, with a man
       standing beside it.
     caption: The first flight, on December 17, 1903. Orville is flying, and Wilbur is beside

@@ -33,6 +33,7 @@ vocabulary:
     meaning: without a simple, even shape.
 pictures:
   - file: companion-jumper.tex
+    kind: context
     alt: A high jumper bent backward over a bar like an arch. The center of mass, marked with
       a cross, is just below the bar.
     caption: In a good jump, the center of mass (x) can pass under the bar while the body goes

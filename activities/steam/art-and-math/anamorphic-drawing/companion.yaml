@@ -32,10 +32,12 @@ vocabulary:
     meaning: something that looks different from what it really is.
 pictures:
   - file: companion-eye.tex
+    kind: context
     alt: An eye looks at a flat drawing at a low angle. The lines from the eye to equal steps
       on an upright picture hit the table at growing distances.
     caption: Equal steps in the picture you see become longer and longer steps on the table.
   - file: companion-ambassadors.jpg
+    kind: history
     alt: A painting of two men beside a table with instruments. A long stretched gray shape
       lies across the floor.
     caption: The Ambassadors (1533) by Hans Holbein. The stretched shape at the bottom is a

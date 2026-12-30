@@ -38,11 +38,13 @@ vocabulary:
     meaning: how stiff a spring is.
 pictures:
   - file: companion-area.tex
+    kind: context
     alt: A graph of force against stretch. The line rises from zero, and the shaded triangle
       under it is the stored energy.
     caption: The stored energy is the shaded area. Double the stretch, and the triangle has
       four times the area.
   - file: companion-flea.jpg
+    kind: history
     alt: A very detailed old drawing of a flea.
     caption: Hooke's drawing of a flea, from his book Micrographia (1665). Fleas jump with
       energy stored in a springy material.

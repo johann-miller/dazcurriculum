@@ -38,10 +38,12 @@ vocabulary:
     meaning: how many there are in a given area.
 pictures:
   - file: companion-guard.tex
+    kind: context
     alt: An open and a closed stoma. In the open one, two swollen bean-shaped cells bend
       apart. In the closed one, they lie together.
     caption: Open and closed. Swollen guard cells bend and open the pore.
   - file: companion-stoma.jpg
+    kind: context
     alt: A close-up of one oval pore between two cells on a green leaf surface.
     caption: A stoma on a tomato leaf, seen with an electron microscope. The color was added.
     credit: Photohound

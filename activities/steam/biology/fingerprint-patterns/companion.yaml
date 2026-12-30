@@ -29,9 +29,11 @@ vocabulary:
     meaning: the only one of its kind.
 pictures:
   - file: companion-patterns.tex
+    kind: context
     alt: "Three patterns side by side: a loop, a whorl and an arch."
     caption: Loop, whorl and arch.
   - file: companion-vucetich.jpg
+    kind: history
     alt: An old photograph of Juan Vucetich, a man with a short gray beard, sitting in a
       chair.
     caption: Juan Vucetich.

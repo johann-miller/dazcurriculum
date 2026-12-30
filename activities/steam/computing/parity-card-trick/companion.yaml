@@ -37,6 +37,7 @@ vocabulary:
     meaning: an extra digit that helps catch errors.
 pictures:
   - file: companion-grid.tex
+    kind: context
     alt: A grid of cards. One row and one column are marked odd, and the flipped card is where
       they cross.
     caption: The odd row and the odd column cross at the flipped card.

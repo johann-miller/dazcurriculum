@@ -29,5 +29,6 @@ vocabulary:
     meaning: to turn a picture into numbers.
 pictures:
   - file: companion-blocky.tex
+    kind: context
     alt: The same circle drawn with large squares and with small squares.
     caption: More squares make a smoother picture.

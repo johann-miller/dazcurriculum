@@ -39,10 +39,12 @@ vocabulary:
     meaning: a test that shows what happens without the effect being studied.
 pictures:
   - file: companion-rings.tex
+    kind: context
     alt: A magnet falling in a pipe. A ring of current below it pushes up and a ring above it
       pulls up.
     caption: Currents in the pipe, below and above the magnet, both hold it back.
   - file: companion-lenz.jpg
+    kind: history
     alt: A portrait of Emil Lenz.
     caption: Emil Lenz (1804-1865).
     credit: Unknown author

@@ -34,10 +34,12 @@ vocabulary:
     meaning: how much space something takes up.
 pictures:
   - file: companion-diver.tex
+    kind: context
     alt: Two divers. The one in the bottle that is not squeezed has a large bubble and floats.
       In the squeezed bottle the bubble is small and the diver is at the bottom.
     caption: Squeezing makes the bubble smaller and lets water in.
   - file: companion-drebbel.jpg
+    kind: history
     alt: An old print of Cornelis Drebbel, a man with a beard and a ruffled collar.
     caption: Cornelis Drebbel, in a print from about 1631.
     credit: Christoffel van Sichem II

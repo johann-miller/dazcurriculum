@@ -36,9 +36,11 @@ vocabulary:
     meaning: breaking a cipher by counting letters.
 pictures:
   - file: companion-shift.tex
+    kind: context
     alt: Two rows of letters. A lines up with D, B with E, C with F.
     caption: "A shift of 3: A becomes D."
   - file: companion-disk.jpg
+    kind: history
     alt: Two round disks, one on top of the other, with letters around the edges.
     caption: A cipher disk.
     credit: Hubert Berberich (HubiB)

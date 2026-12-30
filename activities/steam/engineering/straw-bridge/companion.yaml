@@ -27,10 +27,12 @@ vocabulary:
     meaning: hard to break or bend.
 pictures:
   - file: companion-bend.tex
+    kind: context
     alt: A bridge that sags in the middle. The top is labeled squeezed and the bottom is
       labeled stretched.
     caption: What happens when a bridge bends.
   - file: companion-ironbridge.jpg
+    kind: history
     alt: A dark red iron bridge shaped like half a circle over a river.
     caption: The Iron Bridge in England. It is more than 240 years old.
     credit: Tk420

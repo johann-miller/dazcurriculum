@@ -26,10 +26,12 @@ vocabulary:
     meaning: to look at how things are the same or different.
 pictures:
   - file: companion-colors.tex
+    kind: context
     alt: A line from pink on the left to purple in the middle to green on the right. Lemon and
       vinegar are at the pink end and baking soda is toward the green end.
     caption: What the colors tell you.
   - file: companion-hydrangea.jpg
+    kind: context
     alt: A bush with round clusters of blue flowers.
     caption: Hydrangea flowers can be blue or pink. It depends on the soil.
     credit: belvedere04

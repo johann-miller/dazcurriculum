@@ -34,10 +34,12 @@ vocabulary:
     meaning: what makes things move or change.
 pictures:
   - file: companion-parts.tex
+    kind: context
     alt: A crater from the side. The hole is in the middle, a raised rim is on each side, and
       thrown-out sand lies beyond the rim.
     caption: A crater from the side. Can you find these parts in your sand?
   - file: companion-meteor-crater.jpg
+    kind: history
     alt: Meteor Crater seen from above, a round hole in flat desert.
     caption: Meteor Crater in Arizona, seen from above.
     credit: U.S. Geological Survey National Map, via Wikimedia Commons

@@ -32,6 +32,7 @@ vocabulary:
     meaning: a path for electricity that goes all the way around.
 pictures:
   - file: companion-wire.tex
+    kind: context
     alt: A wire cut open. The metal in the middle is labeled conductor, and the plastic around
       it is labeled insulator.
     caption: Inside a wire. The metal carries electricity, and the plastic keeps it in.

@@ -36,9 +36,11 @@ vocabulary:
     meaning: a folded paper hexagon with hidden faces.
 pictures:
   - file: companion-strip.tex
+    kind: context
     alt: A strip of ten triangles. Folding it gives a hexagon with three faces.
     caption: 9 triangles x 2 sides = 18 = 3 faces of 6.
   - file: companion-hexahexaflexagon.jpg
+    kind: context
     alt: Two paper hexagons made of triangles, with small dancing figures drawn on them.
     caption: Two sides of a larger flexagon that has six faces.
     credit: Anna Frodesiak

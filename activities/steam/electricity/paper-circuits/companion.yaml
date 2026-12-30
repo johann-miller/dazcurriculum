@@ -37,6 +37,7 @@ vocabulary:
     meaning: to let electricity flow.
 pictures:
   - file: companion-board.jpg
+    kind: context
     alt: A green circuit board covered with small parts and thin lines.
     caption: The circuit board of a DVD player.
     credit: Raimond Spekking

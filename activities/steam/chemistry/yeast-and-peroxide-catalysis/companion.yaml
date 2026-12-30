@@ -37,10 +37,12 @@ vocabulary:
     meaning: the least energy a collision needs to cause a reaction.
 pictures:
   - file: companion-barrier.tex
+    kind: context
     alt: An energy diagram. The path without a catalyst goes over a high hill. The path with a
       catalyst goes over a low one. Both start and end at the same levels.
     caption: A catalyst lowers the hill. The start and the end stay the same.
   - file: companion-berzelius.jpg
+    kind: history
     alt: A portrait of Jöns Jacob Berzelius.
     caption: Jöns Jacob Berzelius (1779-1848), in 1826.
     credit: John Way [1]

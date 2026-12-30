@@ -37,11 +37,13 @@ vocabulary:
     meaning: how much smaller a model is than the real thing.
 pictures:
   - file: companion-side.tex
+    kind: context
     alt: The seven stars placed by distance from Earth. Five are in a group near 80
       light-years, Alkaid is at 104 and Dubhe is at 123.
     caption: The Big Dipper sorted by distance from Earth, in light-years. Five stars travel
       together.
   - file: companion-hipparcos.jpg
+    kind: history
     alt: A satellite in a large round test chamber lit by bright lamps.
     caption: The Hipparcos satellite being tested before launch.
     credit: Michael Perryman

@@ -33,10 +33,12 @@ vocabulary:
     meaning: a part that turns electricity into sound.
 pictures:
   - file: companion-game.tex
+    kind: context
     alt: A curved wire path with a loop around it. The battery and buzzer connect the path and
       the loop.
     caption: The circuit is complete only when the loop touches the path.
   - file: companion-game-photo.jpg
+    kind: context
     alt: A man guides a small loop along a bent wire while two people watch.
     caption: A wire loop game at a conference.
     credit: visualpun.ch

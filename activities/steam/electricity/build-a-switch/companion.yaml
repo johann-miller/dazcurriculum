@@ -36,10 +36,12 @@ vocabulary:
     meaning: a first version, made to be tested.
 pictures:
   - file: companion-mat.tex
+    kind: context
     alt: Two pictures of a pressure mat. With no weight, a sponge keeps two sheets of foil
       apart. With a foot on it, the foil touches through a hole.
     caption: A pressure mat from the side. A step closes the gap.
   - file: companion-key.jpg
+    kind: history
     alt: A metal lever with a round black knob on a small base.
     caption: A telegraph key is a switch for sending messages.
     credit: Wikimedia Commons

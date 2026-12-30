@@ -95,7 +95,13 @@ activity. Every field is a list, and all are required:
 | `connections` | Where this shows up in real life |
 | `history` | Paragraphs. Check every date and claim against a source |
 | `vocabulary` | `term` and `meaning` |
-| `pictures` | At least one: `file`, `alt` (for people who can't see it) and `caption` |
+| `pictures` | At least one: `file`, `kind`, `alt` (for people who can't see it) and `caption` |
+
+A picture's `kind` decides where it goes, in the PDF and on the web page:
+
+- `context` explains the activity or its science, and goes in Background.
+- `history` is a portrait, or a person, object, place or event from the past that the
+  `history` text is about, and goes in History.
 
 A picture's file is named `companion-` and what it shows: `.tex` for a TikZ drawing,
 or `.jpg` or `.png`. One that came from somewhere else also needs `credit`, `license`

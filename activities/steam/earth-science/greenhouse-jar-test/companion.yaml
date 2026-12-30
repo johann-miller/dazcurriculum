@@ -37,11 +37,13 @@ vocabulary:
     meaning: a simplified version of something, used to study it.
 pictures:
   - file: companion-balance.tex
+    kind: context
     alt: Sunlight comes down through a layer of gas to the ground. Infrared goes up from the
       ground, and part of it is sent back down.
     caption: "The real greenhouse effect: gases absorb infrared from the ground and send some
       of it back."
   - file: companion-tyndall.jpg
+    kind: history
     alt: A portrait of John Tyndall, a man with a long beard.
     caption: John Tyndall (1820-1893).
     credit: Tucker Collection

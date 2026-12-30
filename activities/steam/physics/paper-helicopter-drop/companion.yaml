@@ -35,11 +35,13 @@ vocabulary:
     meaning: something that can change in an experiment.
 pictures:
   - file: companion-top.tex
+    kind: context
     alt: The helicopter seen from above. The two wings point in opposite directions, and
       curved arrows show it spinning.
     caption: Seen from above. The wings sweep out a circle. Half the wing length makes a much
       smaller circle.
   - file: companion-samara.jpg
+    kind: context
     alt: Pairs of winged maple seeds hanging among green leaves.
     caption: Winged seeds on a vine maple.
     credit: Walter Siegmund

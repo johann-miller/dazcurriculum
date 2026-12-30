@@ -41,9 +41,11 @@ vocabulary:
     meaning: not affected by earlier results.
 pictures:
   - file: companion-punnett.tex
+    kind: context
     alt: A two by two Punnett square for Tt crossed with Tt.
     caption: The Punnett square for Tt x Tt.
   - file: companion-mendel.jpg
+    kind: history
     alt: A portrait of Gregor Mendel, a man with glasses.
     caption: Gregor Mendel (1822-1884).
     credit: Unknown author

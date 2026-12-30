@@ -38,10 +38,12 @@ vocabulary:
     meaning: the loss of electrons.
 pictures:
   - file: companion-steps.tex
+    kind: context
     alt: Three cups. In the first, iodine is used up and the cup is clear. In the second, one
       more drop. In the third, the cup is dark.
     caption: While vitamin C is left, the cup stays clear. After that, one drop turns it dark.
   - file: companion-lind.jpg
+    kind: history
     alt: A portrait of James Lind in a wig and a dark coat.
     caption: James Lind (1716-1794).
     credit: George Chalmers

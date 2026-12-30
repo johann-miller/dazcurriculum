@@ -102,7 +102,7 @@ const COMPANION = `background: [The wings push on the air.]
 connections: [Maple seeds spin as they fall.]
 history: [Someone tested this.]
 vocabulary: [{ term: Drag, meaning: the push of air against motion. }]
-pictures: [{ file: companion-seed.jpg, alt: A seed, caption: A seed., credit: Someone, license: CC BY-SA 4.0, source: "https://x.test/a" }]
+pictures: [{ file: companion-seed.jpg, kind: context, alt: A seed, caption: A seed., credit: Someone, license: CC BY-SA 4.0, source: "https://x.test/a" }]
 `;
 const withCompanion = (from = '', to = '', change = () => {}) => (dir) => {
 	assert.ok(COMPANION.includes(from));
@@ -118,6 +118,8 @@ test('companions', () => {
 	assert.match(after('history:', 'histroy:'), /"histroy" isn't a known field/);
 	assert.match(after('[Someone tested this.]', 'Someone tested this.'), /history must be a list/);
 	assert.match(after('meaning: the', 'means: the'), /"means" isn't a known field/);
+	assert.match(after('kind: context, ', ''), /kind must be context or history/);
+	assert.match(after('kind: context', 'kind: portrait'), /kind must be context or history/);
 	assert.match(after('CC BY-SA 4.0', 'Fair use'), /license must be/);
 	assert.match(after('credit: Someone, ', ''), /credit must be text/);
 	assert.match(after('source: "https://x.test/a"', 'source: a book'), /source must be a link/);
@@ -131,6 +133,9 @@ test('a companion has every section, the credit, and the notes of its activity',
 	const pdf = companion(a, 'STEAM');
 	for (const name of ['Background', 'In real life', 'History', 'Vocabulary', "Instructor's notes"])
 		assert.ok(pdf.includes(`\\companionsection{${name}}`), name);
+	const order = ['{Background}', 'companion-orbit.tex', '{In real life}', '{History}', 'companion-portrait.jpg', '{Vocabulary}'].map((s) => pdf.indexOf(s));
+	assert.ok(order[0] >= 0);
+	assert.deepEqual(order, order.toSorted((x, y) => x - y), 'each picture is in the section of its kind');
 	assert.ok(pdf.includes(escape(a.notes)));
 	assert.match(companion({ ...a, prepare: 'Boil the water.' }, 'STEAM'), /Advance preparation:\} Boil the water\./);
 	assert.match(pdf, /\\companioncredit\{Picture: .*, via \\href\{https:\/\/commons.*\}\{Wikimedia Commons\}\. Public domain\.\}/);

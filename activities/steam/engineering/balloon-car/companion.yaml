@@ -35,9 +35,11 @@ vocabulary:
     meaning: the equal push in the opposite direction.
 pictures:
   - file: companion-push.tex
+    kind: context
     alt: A car with a balloon. The air goes back and the car goes forward.
     caption: The air goes one way, and the car goes the other.
   - file: companion-stapp.jpg
+    kind: history
     alt: A photograph of John Stapp in uniform, wearing glasses.
     caption: John Stapp (1910-1999).
     credit: US Air Force

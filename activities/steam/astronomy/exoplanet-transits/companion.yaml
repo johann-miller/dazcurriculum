@@ -38,10 +38,12 @@ vocabulary:
     meaning: a comparison of two amounts by division.
 pictures:
   - file: companion-transit.tex
+    kind: context
     alt: Above, a planet at three positions as it crosses a star. Below, a graph of brightness
       that dips while the planet is in front.
     caption: A transit and its light curve. The deeper the dip, the larger the planet.
   - file: companion-kepler.jpg
+    kind: history
     alt: "A space telescope: a long tube with solar panels around it."
     caption: An illustration of the Kepler space telescope.
     credit: NASA

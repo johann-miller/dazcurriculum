@@ -37,10 +37,12 @@ vocabulary:
     meaning: the share of the energy that is turned into the useful form.
 pictures:
   - file: companion-angle.tex
+    kind: context
     alt: "A blade seen from its tip at three angles to the plane of rotation: 15, 45 and 75
       degrees. The wind comes from below."
     caption: Blades seen from the tip. Angles are measured from the plane of rotation.
   - file: companion-brush.jpg
+    kind: history
     alt: A portrait of Charles F. Brush, an older man with a mustache.
     caption: Charles F. Brush (1849-1929), in about 1920.
     credit: Unknown author

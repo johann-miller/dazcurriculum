@@ -27,10 +27,12 @@ vocabulary:
     meaning: something like air that spreads out to fill a space.
 pictures:
   - file: companion-push.tex
+    kind: context
     alt: A balloon with an arrow showing air going left and an arrow showing the balloon going
       right.
     caption: The air is pushed one way. The balloon is pushed the other way.
   - file: companion-launch.jpg
+    kind: history
     alt: A tall white rocket rises above orange flames.
     caption: This rocket took the first people to land on the Moon, in 1969.
     credit: NASA

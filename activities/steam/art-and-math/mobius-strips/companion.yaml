@@ -36,6 +36,7 @@ vocabulary:
     meaning: what you expect to happen, before you test it.
 pictures:
   - file: companion-strip.jpg
+    kind: context
     alt: A strip of paper joined into a loop with a half twist.
     caption: A Möbius strip made of paper.
     credit: David Benbennick

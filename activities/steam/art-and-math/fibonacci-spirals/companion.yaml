@@ -39,9 +39,11 @@ vocabulary:
     meaning: a value that is close but not exact.
 pictures:
   - file: companion-spiral.tex
+    kind: context
     alt: Squares with sides 1, 1, 2, 3, 5 and 8 with a spiral of quarter circles through them.
     caption: Squares with sides 1, 1, 2, 3, 5 and 8.
   - file: companion-fibonacci.jpg
+    kind: history
     alt: A statue of a man in a long robe and a hood.
     caption: A statue of Fibonacci in Pisa, Italy. No picture from his lifetime is known.
     credit: Taty2007
